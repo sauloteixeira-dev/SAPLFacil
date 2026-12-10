@@ -1,0 +1,240 @@
+"""Organiza os dados brutos do SAPL em um único arquivo para o site.
+
+Uso: python scripts/processar.py raw/ site/dados.json [url_da_versao_publicada]
+
+Nada aqui cria dado novo: só conta, agrupa e liga cada número ao registro oficial.
+Regras de prudência (veja a página "De onde vêm os números"):
+- Presença é mostrada como "presente em X de Y sessões com presença lançada".
+  Nunca "faltas". Só conta sessões que têm pelo menos uma presença lançada.
+- Se o período no cargo informado pela API parecer não bater com os registros,
+  o site mostra só o número de presenças, sem calcular sessões sem presença.
+- Antes de publicar, confere se os totais não caíram de forma estranha em relação
+  à versão já publicada. Se caíram, para com erro e o site fica como está.
+"""
+import json
+import os
+import sys
+import time
+import urllib.request
+from collections import Counter, defaultdict
+
+SAPL = "https://sapl.alfenas.mg.leg.br"
+SEQUENCIA_SUSPEITA = 10  # sessões seguidas sem presença no início ou fim do período
+
+
+def carregar(pasta, nome):
+    return json.load(open(os.path.join(pasta, nome + ".json"), encoding="utf-8"))
+
+
+def main():
+    pasta = sys.argv[1] if len(sys.argv) > 1 else "raw"
+    saida = sys.argv[2] if len(sys.argv) > 2 else "site/dados.json"
+    publicado = sys.argv[3] if len(sys.argv) > 3 else None
+
+    hoje = time.strftime("%Y-%m-%d")
+    legs = carregar(pasta, "legislaturas")
+    leg = [l for l in legs if l["data_inicio"] <= hoje <= l["data_fim"]][0]
+
+    parl = {p["id"]: p for p in carregar(pasta, "parlamentares")}
+    partidos = {p["id"]: p for p in carregar(pasta, "partidos")}
+    filiacoes = carregar(pasta, "filiacoes")
+    mandatos = [m for m in carregar(pasta, "mandatos") if m["legislatura"] == leg["id"]]
+    tipos_sessao = {t["id"]: t["nome"] for t in carregar(pasta, "tipos_sessao")}
+    sessoes = {s["id"]: s for s in carregar(pasta, "sessoes")
+               if s["legislatura"] == leg["id"] and s["data_inicio"] <= hoje}
+    justificativas = carregar(pasta, "justificativas")
+
+    # ---------- presença ----------
+    presentes = defaultdict(set)
+    for r in carregar(pasta, "presencas"):
+        if r["sessao_plenaria"] in sessoes:
+            presentes[r["sessao_plenaria"]].add(r["parlamentar"])
+    com_presenca = sorted([s for s in sessoes.values() if presentes.get(s["id"])],
+                          key=lambda s: (s["data_inicio"], s["id"]))
+    sem_lancamento = sorted([s for s in sessoes.values() if not presentes.get(s["id"])],
+                            key=lambda s: s["data_inicio"])
+
+    # ---------- votos ----------
+    registros = {r["id"]: r for r in carregar(pasta, "registros_votacao")}
+    votos_leg = [v for v in carregar(pasta, "votos") if (v.get("data_hora") or "") >= leg["data_inicio"]]
+    por_votacao = defaultdict(Counter)
+    for v in votos_leg:
+        por_votacao[v["votacao"]][v["voto"]] += 1
+    divergentes = []
+    for vid, c in por_votacao.items():
+        r = registros.get(vid)
+        if r and (r["numero_votos_sim"] != c["Sim"] or r["numero_votos_nao"] != c["Não"]):
+            divergentes.append({"descricao": limpar_votacao(r["__str__"]),
+                                "link": f"{SAPL}/materia/{r['materia']}",
+                                "registro": f"Sim {r['numero_votos_sim']}, Não {r['numero_votos_nao']}",
+                                "individuais": f"Sim {c['Sim']}, Não {c['Não']}"})
+
+    # ---------- mesa diretora ----------
+    sls = {s["id"]: s for s in carregar(pasta, "sessoes_legislativas")}
+    mesas = {m["id"]: m for m in carregar(pasta, "mesas")}
+    cargos = {c["id"]: c["descricao"] for c in carregar(pasta, "cargos_mesa")}
+    mesa_por_ano = defaultdict(list)
+    for c in carregar(pasta, "composicao_mesa"):
+        sl = sls.get(mesas.get(c["mesa_diretora"], {}).get("sessao_legislativa"))
+        if sl and sl["legislatura"] == leg["id"]:
+            mesa_por_ano[sl["data_inicio"][:4]].append(
+                {"cargo": cargos.get(c["cargo"], ""), "parlamentar": c["parlamentar"]})
+    anos_leg = [str(a) for a in range(int(leg["data_inicio"][:4]), int(hoje[:4]) + 1)]
+
+    # ---------- matérias ----------
+    autores = {a["id"]: a for a in carregar(pasta, "autores")}
+    tipos_mat = {t["id"]: t for t in carregar(pasta, "tipos_materia")}
+    materias = carregar(pasta, "materias")
+
+    def nome_autor(aid):
+        a = autores.get(aid)
+        if not a:
+            return "?"
+        if a["tipo"] == 2 and a["object_id"] in parl:
+            return parl[a["object_id"]]["nome_parlamentar"]
+        return a["nome"]
+
+    busca = []
+    mat_por_parl = defaultdict(lambda: defaultdict(list))
+    for m in materias:
+        t = tipos_mat[m["tipo"]]
+        item = {"id": m["id"], "tipo": t["sigla"], "numero": m["numero"], "ano": m["ano"],
+                "data": m["data_apresentacao"], "ementa": (m["ementa"] or "").strip(),
+                "autores": [nome_autor(a) for a in m["autores"]]}
+        busca.append(item)
+        for a in m["autores"]:
+            au = autores.get(a)
+            if au and au["tipo"] == 2:
+                mat_por_parl[au["object_id"]][t["sigla"]].append(m["id"])
+
+    # ---------- fichas ----------
+    fichas = []
+    for m in mandatos:
+        p = parl[m["parlamentar"]]
+        pid = p["id"]
+        inicio = m["data_inicio_mandato"] or leg["data_inicio"]
+        fim = min(m["data_fim_mandato"] or leg["data_fim"], hoje)
+        no_periodo = [s for s in com_presenca if inicio <= s["data_inicio"] <= fim]
+        presente_em = [s for s in com_presenca if pid in presentes[s["id"]]]
+        sem = [s for s in no_periodo if pid not in presentes[s["id"]]]
+
+        motivos = []
+        if not p.get("ativo"):
+            motivos.append("não consta como em exercício no sistema da Câmara")
+        if m.get("tipo_afastamento") and p.get("ativo"):
+            motivos.append("o período no cargo informado pelo sistema tem alteração registrada")
+        flags = [pid in presentes[s["id"]] for s in no_periodo]
+        if flags and (not any(flags[:SEQUENCIA_SUSPEITA]) or not any(flags[-SEQUENCIA_SUSPEITA:])):
+            motivos.append("há uma sequência longa sem presença no início ou no fim do período informado")
+        confiavel = not motivos
+
+        fil = [f for f in filiacoes if f["parlamentar"] == pid and not f.get("data_desfiliacao")]
+        partido = partidos.get(fil[-1]["partido"], {}).get("sigla", "") if fil else ""
+
+        vs = [v for v in votos_leg if v["parlamentar"] == pid]
+        cont = Counter(v["voto"] for v in vs)
+        nao_abst = []
+        for v in sorted(vs, key=lambda v: v["data_hora"]):
+            if v["voto"] in ("Não", "Abstenção"):
+                r = registros.get(v["votacao"], {})
+                nao_abst.append({"voto": v["voto"], "data": v["data_hora"][:10],
+                                 "descricao": limpar_votacao(r.get("__str__", "")),
+                                 "link": f"{SAPL}/materia/{r.get('materia')}" if r.get("materia") else ""})
+
+        mats = {sig: sorted(ids, key=lambda i: -i) for sig, ids in mat_por_parl[pid].items()}
+
+        fichas.append({
+            "id": pid,
+            "nome": p["nome_parlamentar"],
+            "nome_completo": p["nome_completo"],
+            "partido": partido,
+            "em_exercicio": bool(p.get("ativo")),
+            "titular": bool(m.get("titular")),
+            "periodo_api": [m["data_inicio_mandato"], m["data_fim_mandato"]],
+            "telefone_gabinete": p.get("telefone") or "",
+            "email": p.get("email") or "",
+            "link": f"{SAPL}/parlamentar/{pid}",
+            "cargos_mesa": [{"ano": ano, "cargo": c["cargo"]} for ano in anos_leg
+                            for c in mesa_por_ano.get(ano, []) if c["parlamentar"] == pid],
+            "presenca": {
+                "presente": len(presente_em),
+                "primeira": presente_em[0]["data_inicio"] if presente_em else None,
+                "ultima": presente_em[-1]["data_inicio"] if presente_em else None,
+                "periodo_confiavel": confiavel,
+                "motivos": motivos,
+                "sessoes_no_periodo": len(no_periodo) if confiavel else None,
+                "sem_presenca": [{"data": s["data_inicio"], "sessao": s["__str__"],
+                                  "link": f"{SAPL}/sessao/{s['id']}"} for s in sem] if confiavel else None,
+            },
+            "votos": {k: cont.get(k, 0) for k in ("Sim", "Não", "Abstenção", "Não Votou")},
+            "votos_nao_abstencao": nao_abst,
+            "materias": mats,
+        })
+    fichas.sort(key=lambda f: (not f["em_exercicio"], f["nome"]))
+
+    dados = {
+        "gerado_em": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "coleta": carregar(pasta, "coleta"),
+        "fonte": SAPL,
+        "legislatura": {"numero": leg["numero"], "inicio": leg["data_inicio"], "fim": leg["data_fim"]},
+        "sessoes": {
+            "total": len(sessoes),
+            "com_presenca": len(com_presenca),
+            "sem_lancamento": [{"data": s["data_inicio"], "sessao": s["__str__"],
+                                "tipo": tipos_sessao.get(s["tipo"], ""),
+                                "link": f"{SAPL}/sessao/{s['id']}"} for s in sem_lancamento],
+            "por_tipo": dict(Counter(tipos_sessao.get(s["tipo"], "") for s in com_presenca)),
+        },
+        "justificativas_registradas": len(justificativas),
+        "mesa": {ano: [{"cargo": c["cargo"], "nome": parl[c["parlamentar"]]["nome_parlamentar"]}
+                       for c in mesa_por_ano.get(ano, [])] for ano in anos_leg},
+        "votacoes": {"total": len(por_votacao), "votos": len(votos_leg), "divergentes": divergentes},
+        "tipos_materia": {t["sigla"]: t["descricao"] for t in tipos_mat.values()},
+        "fichas": fichas,
+        "materias": sorted(busca, key=lambda x: (x["data"] or "", x["id"]), reverse=True),
+    }
+
+    validar(dados, publicado)
+    os.makedirs(os.path.dirname(saida) or ".", exist_ok=True)
+    json.dump(dados, open(saida, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(f"ok: {len(fichas)} fichas, {len(busca)} matérias, {len(com_presenca)} sessões com presença, "
+          f"{len(por_votacao)} votações")
+
+
+def limpar_votacao(s):
+    # "Ordem: Ordem do Dia/Expediente: 36 - Projeto de Lei ... - Votação: Aprovada por todos"
+    s = s.split(" - Parlamentar:")[0]
+    if " - " in s:
+        s = s.split(" - ", 1)[1]
+    return s
+
+
+def validar(dados, url_publicado):
+    """Bloqueia a publicação se os dados vierem incompletos ou estranhos."""
+    erros = []
+    em_ex = [f for f in dados["fichas"] if f["em_exercicio"]]
+    if len(em_ex) < 9:
+        erros.append(f"só {len(em_ex)} vereadores em exercício")
+    if dados["sessoes"]["com_presenca"] < 1:
+        erros.append("nenhuma sessão com presença")
+    if not dados["materias"]:
+        erros.append("nenhuma matéria")
+    if url_publicado:
+        try:
+            with urllib.request.urlopen(url_publicado, timeout=60) as r:
+                antigo = json.loads(r.read().decode("utf-8"))
+            for nome, novo, velho in [
+                ("matérias", len(dados["materias"]), len(antigo["materias"])),
+                ("sessões com presença", dados["sessoes"]["com_presenca"], antigo["sessoes"]["com_presenca"]),
+                ("votos", dados["votacoes"]["votos"], antigo["votacoes"]["votos"]),
+            ]:
+                if novo < velho * 0.95:
+                    erros.append(f"{nome} caiu de {velho} para {novo}")
+        except Exception as e:
+            print(f"aviso: não consegui ler a versão publicada ({e}); seguindo só com as outras checagens")
+    if erros:
+        raise SystemExit("NÃO PUBLICAR: " + "; ".join(erros))
+
+
+if __name__ == "__main__":
+    main()

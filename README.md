@@ -1,0 +1,35 @@
+# SAPL Fácil · Câmara de Alfenas em linguagem simples
+
+Site cívico independente que organiza os dados públicos da Câmara Municipal de Alfenas-MG.
+Todos os números vêm da API pública do SAPL (https://sapl.alfenas.mg.leg.br) e têm link para o registro oficial.
+
+## Como funciona
+
+- `scripts/coletar.py` baixa os dados da API (devagar, com nova tentativa e conferência de totais).
+- `scripts/processar.py` organiza tudo em `site/dados.json` e **bloqueia a publicação** se os dados vierem incompletos
+  ou se algum total cair mais de 5% em relação à versão publicada.
+- `site/index.html` é a página (HTML puro, sem servidor).
+- `.github/workflows/atualizar.yml` roda duas vezes por dia (06:17 e 18:17, horário de Brasília) e publica no GitHub Pages.
+
+## Regras que o site segue
+
+- Só dado oficial. Nada digitado à mão.
+- Presença aparece como "presente em X de Y sessões com presença registrada". Nunca "faltas":
+  o sistema da Câmara não registra justificativas de ausência.
+- Sessões sem nenhuma presença lançada ficam fora da conta.
+- Quando o período no cargo informado pelo sistema não combina com os registros, o site mostra só o número de presenças.
+- Mesma régua para todos. Sem nota, ranking ou opinião.
+- Só contato público de gabinete.
+
+## Lição técnica importante
+
+A paginação da API do SAPL **perde e repete registros** se não houver ordenação fixa.
+Toda consulta paginada usa `o=id` e confere a quantidade com `total_entries`.
+
+## Rodar localmente
+
+```
+python scripts/coletar.py raw
+python scripts/processar.py raw site/dados.json
+cd site && python -m http.server
+```
