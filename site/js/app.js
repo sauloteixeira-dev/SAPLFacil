@@ -241,7 +241,7 @@ function buscar(){
 }
 
 function anel(pct, c){
-  return `<div class="anel" style="background:radial-gradient(closest-side,var(--card) 76%,transparent 77% 100%),conic-gradient(${c} ${pct}%, var(--track) 0)">${pct}%</div>`;
+  return `<div class="anel" style="background:radial-gradient(closest-side,var(--card) 76%,transparent 77% 100%),conic-gradient(${c} ${pct}%, var(--track) 0)"><span>${pct}<small>%</small></span></div>`;
 }
 
 function crachas(){
