@@ -41,7 +41,7 @@ fetch("status.json", {cache:"no-cache"}).then(r => r.ok ? r.json() : null).catch
   .then(st => { STATUS = st; return fetch("dados.json", {cache:"no-cache"}); })
   .then(r => { if(!r.ok) throw 0; return r.json(); })
   .then(d => { D = d; D.materias.forEach(m => m._t = norm(m.ementa + " " + (m.resumo || "") + " " + m.autores.join(" "))); IDX = Object.fromEntries(D.materias.map(m => [m.id, m])); iniciar(); })
-  .catch(() => { $("pilula").textContent = "Os dados não carregaram"; $("qres").innerHTML = '<p class="falha">Recarregue a página. Se você abriu o arquivo direto do computador, rode um servidor local (veja o README).</p>'; });
+  .catch(err => { console.error(err); $("pilula").textContent = "Os dados não carregaram"; $("qres").innerHTML = '<p class="falha">Recarregue a página. Se você abriu o arquivo direto do computador, rode um servidor local (veja o README).</p>'; });
 
 function contar(t){ return D.materias.filter(m => m.tipo === t).length; }
 
@@ -84,7 +84,6 @@ function iniciar(){
   $("vpartido").innerHTML += partidos.map(p => `<option>${esc(p)}</option>`).join("");
   $("vnome").oninput = crachas; $("vpartido").onchange = crachas;
   $("crachas").onclick = cliqueCracha;
-  crachaPrefeitura();
   repetidos();
   $("resumo-cidade").onclick = cliqueResumo;
   crachas();
@@ -270,7 +269,6 @@ function cracha(f){
   </article>`;
 }
 
-const EXPLICA_PREF = {PLO:"Propostas de lei enviadas pelo prefeito para a Câmara votar.",PLC:"Propostas de lei complementar enviadas pelo prefeito.",MSG:"Ofícios do prefeito que encaminham projetos e outros assuntos à Câmara.",RESP:"Respostas da Prefeitura a pedidos dos vereadores.",VETO:"Leis aprovadas pela Câmara que o prefeito barrou, no todo ou em parte."};
 const ORDEM_PREF = ["PLO","PLC","VETO","MSG","RESP"];
 
 let limiteRep = 9;
@@ -293,28 +291,6 @@ function repetidos(){
   };
 }
 
-function crachaPrefeitura(){
-  const p = D.prefeitura; if(!p || !Object.keys(p.materias).length){ $("prefeitura").hidden = true; return; }
-  const mats = Object.entries(p.materias).sort((a,b) => (ORDEM_PREF.indexOf(a[0]) + 99) % 99 - (ORDEM_PREF.indexOf(b[0]) + 99) % 99);
-  const total = mats.reduce((s,[,ids]) => s + ids.length, 0);
-  const nome = p.nomes[0] || "Prefeitura Municipal de Alfenas";
-  $("cracha-prefeitura").innerHTML = `<article class="cracha">
-    <div class="cab" style="background:#EEF1F4">
-      <div class="pessoa"><div class="avatar" style="color:#34495E" aria-hidden="true">${esc(iniciais(nome))}</div>
-        <div><h3>${esc(nome)}</h3><small>Prefeito de Alfenas</small></div></div>
-      <div class="selos"><span class="selo">Poder Executivo</span></div>
-    </div>
-    <div class="corpo">
-      <p class="titulo-bloco" style="margin-top:0">O que enviou à Câmara desde a posse (${n(total)})</p>
-      <ul class="lista-tipos">${mats.map(([t,ids]) => `<li><button data-acao="pref" data-t="${t}"><i style="background:${cor(t)}"></i><span>${esc(PLURAL[t] || t)}</span><b>${n(ids.length)}</b><span class="seta">›</span></button></li>`).join("")}</ul>
-      <p class="alerta mini"><b>Não contamos pedidos respondidos:</b> nem toda resposta cita o número do pedido.</p>
-    </div></article>`;
-  $("cracha-prefeitura").onclick = e => {
-    const b = e.target.closest("[data-acao=pref]"); if(!b) return;
-    const t = b.dataset.t, itens = p.materias[t].map(id => IDX[id]).filter(Boolean);
-    abrir(`${PLURAL[t] || t} da Prefeitura`, `${n(itens.length)} desde a posse. ${EXPLICA_PREF[t] || ""}`, itens);
-  };
-}
 
 function cliqueCracha(e){
   const b = e.target.closest("[data-acao]"); if(!b) return;

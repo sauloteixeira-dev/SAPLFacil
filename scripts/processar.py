@@ -337,7 +337,6 @@ def main():
 
     dados = {
         "resumo": resumo,
-        "prefeitura": prefeitura,
         "gerado_em": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "coleta": carregar(pasta, "coleta"),
         "fonte": SAPL,
