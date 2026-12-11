@@ -37,4 +37,4 @@ cd site && python -m http.server
 ## Ajustes com fonte (`ajustes.json`)
 
 Quando o sistema da Câmara não registra um fato (posse de suplente, morte, cargo atual), ele entra em `ajustes.json`
-**sempre com link de fonte pública**. O site mostra a nota e o link no crachá. Não coloque nada sem fonte.
+**sempre com link de fonte pública**. A fonte fica registrada no arquivo; o site mostra só o necessário (data de entrada, selo). Não coloque nada sem fonte.
