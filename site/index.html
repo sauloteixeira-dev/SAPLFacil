@@ -91,6 +91,12 @@
 
   <section id="acidentes" class="faixa-escura" aria-labelledby="acid-titulo">
     <div class="faixa-dentro">
+      <div class="cid-abas" role="tablist" aria-label="Assuntos da cidade">
+        <button role="tab" id="aba-transito" aria-controls="painel-transito" aria-selected="true">Trânsito</button>
+        <button role="tab" id="aba-seguranca" aria-controls="painel-seguranca" aria-selected="false">Segurança</button>
+        <button role="tab" id="aba-incendios" aria-controls="painel-incendios" aria-selected="false">Incêndios</button>
+      </div>
+      <div id="painel-transito" role="tabpanel" aria-labelledby="aba-transito">
       <p class="acid-sobre">Trânsito em Alfenas</p>
       <h2 id="acid-titulo">Onde acontecem os acidentes</h2>
       <p class="sub">Acidentes com vítima registrados pela polícia em Alfenas. Cada ponto do mapa é um boletim de ocorrência. Os mesmos locais aparecem de novo e de novo.</p>
@@ -119,6 +125,21 @@
         </div>
       </div>
       <p class="acid-nota" id="acid-nota"></p>
+      </div>
+      <div id="painel-seguranca" role="tabpanel" aria-labelledby="aba-seguranca" hidden>
+        <p class="acid-sobre">Segurança em Alfenas</p>
+        <h2>Quantos crimes foram registrados</h2>
+        <p class="sub">Ocorrências registradas pelas polícias em Alfenas, mês a mês. Os arquivos públicos não trazem endereço, por isso não há mapa.</p>
+        <p class="alerta escuro mini" id="seg-aviso"></p>
+        <div class="cid-painel" id="seg-conteudo"><p class="acid-carregando">Carregando…</p></div>
+      </div>
+      <div id="painel-incendios" role="tabpanel" aria-labelledby="aba-incendios" hidden>
+        <p class="acid-sobre">Incêndios em Alfenas</p>
+        <h2>Quantos incêndios os Bombeiros atenderam</h2>
+        <p class="sub">Ocorrências de incêndio e explosão atendidas pelo Corpo de Bombeiros em Alfenas, mês a mês.</p>
+        <p class="alerta escuro mini" id="fogo-aviso"></p>
+        <div class="cid-painel" id="fogo-conteudo"><p class="acid-carregando">Carregando…</p></div>
+      </div>
     </div>
   </section>
 
@@ -144,5 +165,6 @@
 <script src="js/glossario.js" defer></script>
 <script src="js/app.js" defer></script>
 <script src="js/acidentes.js" defer></script>
+<script src="js/cidade.js" defer></script>
 </body>
 </html>

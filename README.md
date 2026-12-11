@@ -82,3 +82,10 @@ O robô roda isso uma vez por dia. O mapa usa Leaflet e o mapa do OpenStreetMap,
 ## Tema escuro
 
 Botão no topo. Segue o tema do aparelho na primeira visita e lembra a escolha depois.
+
+## Segurança e incêndios
+
+`scripts/cidade.py` baixa dos dados abertos de MG (dados.mg.gov.br) os números de Alfenas por mês:
+crimes violentos, homicídios, lesão corporal e furtos (Sejusp-MG), violência contra a mulher (só total do ano)
+e incêndios (Corpo de Bombeiros). Esses arquivos não têm endereço, então o site mostra gráficos, não mapa.
+Saída: `site/cidade.json`. O robô roda uma vez por dia.
