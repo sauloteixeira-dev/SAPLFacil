@@ -207,6 +207,7 @@ def main():
                   key=lambda x: -x["total"])
     indicacoes = [m for m in busca if m["tipo"] == "IND"]
     temas = {nome: [] for nome, _ in TEMAS}
+    temas_do = defaultdict(list)  # id da indicação -> temas
     sem_tema = []
     for m in indicacoes:
         t = locais.norm(m["ementa"]) + " "
@@ -215,6 +216,7 @@ def main():
         for nome, palavras in TEMAS:
             if any(w in t_bruto or w in t for w in palavras):
                 temas[nome].append(m["id"])
+                temas_do[m["id"]].append(nome)
                 achou = True
         if not achou:
             sem_tema.append(m["id"])
@@ -278,7 +280,37 @@ def main():
         if local:
             m["local"] = local
 
+    # ---------- o problema que não some: mesmo tipo de pedido, mesma rua ----------
+    por_rua_tema = defaultdict(list)
+    nome_rua = {}
+    for m in indicacoes:
+        ruas_m = {}
+        for tipo_r, nome_r, _ in locais.extrair(m["ementa"])["ruas"]:
+            chave = (tipo_r, locais.norm(nome_r))
+            ruas_m.setdefault(chave, f"{tipo_r} {nome_r}")
+        for chave, rotulo in ruas_m.items():
+            nome_rua.setdefault(chave, rotulo)
+            for tema in temas_do.get(m["id"], []):
+                por_rua_tema[(chave, tema)].append(m)
+    repetidos = []
+    for (chave, tema), ms in por_rua_tema.items():
+        if len(ms) < 3:
+            continue
+        ms = sorted(ms, key=lambda x: (x["data"] or "", x["id"]))
+        bairros_r = Counter(b for x in ms for b in x.get("local", {}).get("bairros", []))
+        vereadores = {a for x in ms for a in x["autores"]}
+        repetidos.append({
+            "rua": nome_rua[chave], "tema": tema, "vezes": len(ms),
+            # só mostra bairro se todos os pedidos apontam o mesmo (avenida longa passa por vários)
+            "bairro": next(iter(bairros_r)) if len(bairros_r) == 1 else "",
+            "vereadores": len(vereadores),
+            "de": ms[0]["data"], "ate": ms[-1]["data"],
+            "ids": [x["id"] for x in reversed(ms)],
+        })
+    repetidos.sort(key=lambda r: (-r["vezes"], r["rua"]))
+
     resumo = {
+        "repetidos": repetidos,
         "quem": quem,
         "temas": [{"nome": nome, "ids": ids} for nome, ids in sorted(temas.items(), key=lambda x: -len(x[1]))],
         "sem_tema": sem_tema,

@@ -20,16 +20,24 @@ const iniciais = nome => nome.split(/\s+/).filter(p => /^[A-ZÁÉÍÓÚÂÊÔÃ�
 
 let D, IDX, tipo = "", autor = "", limite = 8;
 
-fetch("dados.json", {cache:"no-cache"}).then(r => { if(!r.ok) throw 0; return r.json(); })
+let STATUS = null;
+fetch("status.json", {cache:"no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null)
+  .then(st => { STATUS = st; return fetch("dados.json", {cache:"no-cache"}); })
+  .then(r => { if(!r.ok) throw 0; return r.json(); })
   .then(d => { D = d; D.materias.forEach(m => m._t = norm(m.ementa + " " + (m.resumo || "") + " " + m.autores.join(" "))); IDX = Object.fromEntries(D.materias.map(m => [m.id, m])); iniciar(); })
   .catch(() => { $("pilula").textContent = "Os dados não carregaram"; $("qres").innerHTML = '<p class="falha">Recarregue a página. Se você abriu o arquivo direto do computador, rode um servidor local (veja o README).</p>'; });
 
 function contar(t){ return D.materias.filter(m => m.tipo === t).length; }
 
 function iniciar(){
-  const coleta = (D.coleta && D.coleta.coletado_em) || D.gerado_em;
+  const coleta = (STATUS && STATUS.conferido_em) || (D.coleta && D.coleta.coletado_em) || D.gerado_em;
   const hora = coleta.slice(11,16);
   $("pilula").textContent = `Dados conferidos em ${dataBR(coleta)}${hora ? " às " + hora : ""}`;
+  const dias = Math.floor((Date.now() - new Date(coleta.slice(0,10) + "T12:00:00")) / 864e5);
+  if(dias >= 3){
+    $("pilula").parentElement.classList.add("velho");
+    $("pilula").textContent = `Dados de ${dataBR(coleta)}. O robô não conseguiu atualizar desde então; os números podem estar desatualizados.`;
+  }
   $("coleta").textContent = `Desde a posse, em ${dataBR(D.legislatura.inicio)}. O robô volta ao sistema da Câmara duas vezes por dia. Toque em um número para ver a lista.`;
   $("rodape-coleta").textContent = `Coleta de ${dataCurta(coleta)}.`;
 
@@ -61,6 +69,7 @@ function iniciar(){
   $("vnome").oninput = crachas; $("vpartido").onchange = crachas;
   $("crachas").onclick = cliqueCracha;
   crachaPrefeitura();
+  repetidos();
   $("resumo-cidade").onclick = cliqueResumo;
   crachas();
   metodo();
@@ -248,6 +257,26 @@ function cracha(f){
 const EXPLICA_PREF = {PLO:"Propostas de lei enviadas pelo prefeito para a Câmara votar.",PLC:"Propostas de lei complementar enviadas pelo prefeito.",MSG:"Ofícios do prefeito que encaminham projetos e outros assuntos à Câmara.",RESP:"Respostas da Prefeitura a pedidos dos vereadores.",VETO:"Leis aprovadas pela Câmara que o prefeito barrou, no todo ou em parte."};
 const ORDEM_PREF = ["PLO","PLC","VETO","MSG","RESP"];
 
+let limiteRep = 9;
+function repetidos(){
+  const lista = (D.resumo && D.resumo.repetidos) || [];
+  if(!lista.length){ $("repetidos").hidden = true; return; }
+  const mesAno2 = d => d ? `${MESES[+d.slice(5,7)-1]} ${d.slice(0,4)}` : "";
+  $("repetidos-lista").innerHTML = lista.slice(0, limiteRep).map((r,i) => `<article class="rep">
+      <div class="rep-num"><b>${n(r.vezes)}</b><span>vezes</span></div>
+      <div class="rep-txt"><h3>${esc(r.rua)}</h3>${r.bairro ? `<small>${esc(r.bairro)}</small>` : ""}
+        <p class="rep-meta"><span class="etq-tema">${esc(r.tema)}</span> ${r.vereadores === 1 ? "1 vereador pediu" : `${n(r.vereadores)} vereadores pediram`}, ${r.de.slice(0,7) === r.ate.slice(0,7) ? `em ${mesAno2(r.de)}` : `de ${mesAno2(r.de)} a ${mesAno2(r.ate)}`}</p>
+        <button class="linkbtn" data-i="${i}">Ver os pedidos</button></div></article>`).join("");
+  $("repetidos-mais").hidden = lista.length <= limiteRep;
+  $("repetidos-mais").textContent = `Mostrar mais ruas (${n(lista.length - limiteRep)} na fila)`;
+  $("repetidos-mais").onclick = () => { limiteRep += 9; repetidos(); };
+  $("repetidos-lista").onclick = e => {
+    const b = e.target.closest("[data-i]"); if(!b) return;
+    const r = lista[+b.dataset.i];
+    abrir(`${r.rua}: ${r.tema}`, `${n(r.vezes)} indicações com esse tipo de pedido. Pedido repetido não prova que a Prefeitura ignorou: pode ser outro trecho da mesma rua.`, r.ids.map(id => IDX[id]).filter(Boolean));
+  };
+}
+
 function crachaPrefeitura(){
   const p = D.prefeitura; if(!p || !Object.keys(p.materias).length){ $("prefeitura").hidden = true; return; }
   const mats = Object.entries(p.materias).sort((a,b) => (ORDEM_PREF.indexOf(a[0]) + 99) % 99 - (ORDEM_PREF.indexOf(b[0]) + 99) % 99);
@@ -307,6 +336,7 @@ function metodo(){
     ["Propostas", "Usamos a classificação oficial da Câmara. Uma proposta com mais de um autor conta para cada um. O texto aparece exatamente como está no sistema."],
     ["Bairros e temas", `O bairro vem do texto da indicação. Quando o texto só cita a rua, buscamos a rua no cadastro de CEP dos Correios; nas ruas que passam por vários bairros, usamos o número da casa, se houver. Conferimos esse método com indicações que trazem rua e bairro: ele erra em cerca de 1 a cada 8. Os temas são separados por palavras do texto e também podem errar.`],
     ["Palavras simples e glossário", "Em projetos de lei, vetos e resoluções, escrevemos abaixo do texto oficial um resumo \"em palavras simples\". Cada resumo foi conferido para não trazer número, nome ou valor que não esteja no texto oficial. Termos técnicos sublinhados mostram uma explicação ao tocar. Na dúvida, vale sempre o texto oficial."],
+    ["O problema que não some", "Agrupamos indicações que citam a mesma rua e caem no mesmo tipo de pedido. Só aparecem ruas com 3 ou mais. O bairro só aparece quando todos os pedidos apontam o mesmo bairro. Pedido repetido não prova que a Prefeitura ignorou."],
     ["Pedido não é obra feita", "Uma indicação é um pedido. O sistema da Câmara não informa se a Prefeitura atendeu."],
     ["Só esta legislatura", `Os dados começam na posse dos eleitos em 2024, em ${dataBR(D.legislatura.inicio)}. O robô consulta o sistema duas vezes por dia e não publica se a coleta vier incompleta.`],
     ["Achou um erro?", `Abra a ficha oficial pelo link do crachá e compare. Se a Câmara corrigir o registro, o número daqui muda na atualização seguinte. <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Avise aqui</a>.`],

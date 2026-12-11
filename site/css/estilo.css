@@ -157,3 +157,16 @@ section{scroll-margin-top:12px}
 @media (max-width:700px){
   .termo:hover::after,.termo:focus::after{position:fixed;left:12px;right:12px;bottom:16px;top:auto;width:auto;font-size:14px;padding:12px 14px}
 }
+
+/* o problema que não some */
+.repetidos{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.rep{display:grid;grid-template-columns:auto 1fr;gap:14px;border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.rep-num{text-align:center;min-width:56px}
+.rep-num b{display:block;font-size:40px;font-weight:900;line-height:1;color:#B03A2E;letter-spacing:-.03em}
+.rep-num span{font-size:11px;font-weight:800;color:var(--muted);letter-spacing:.06em}
+.rep h3{margin:0;font-size:17px;font-weight:800;line-height:1.25}
+.rep small{display:block;color:var(--muted);font-size:13px;margin-top:2px}
+.rep-meta{font-size:13px;color:var(--muted);margin:8px 0 6px}
+.etq-tema{display:inline-block;background:#E8F1FB;color:#0B5FA5;font-weight:700;font-size:12px;border-radius:6px;padding:1px 7px;margin-right:4px}
+.pilula.velho{background:#FFF1D6;color:#6B4600}
+.pilula.velho i{background:#D9822B}

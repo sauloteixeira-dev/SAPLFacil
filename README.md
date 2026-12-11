@@ -61,3 +61,12 @@ python scripts/locais.py raw/materias.json dados_fixos/ruas_viacep.json
 
 Se a Câmara registrar uma data que ainda não chegou (erro de digitação), o site mostra a data como está e marca
 "data futura, provável erro no sistema da Câmara".
+
+## O que pode dar errado (e o que já está previsto)
+
+- **A Câmara mudar o sistema:** a coleta falha ou os totais caem, o robô não salva nada e o site fica com os dados antigos.
+  O site mostra "o robô não conseguiu atualizar" se a última conferência tiver 3 dias ou mais (`site/status.json`).
+  O GitHub avisa por e-mail quando uma rodada falha.
+- **A Câmara bloquear o robô:** ele se identifica, espera 1,5 s entre chamadas e, se a Câmara responder 403/429/503,
+  espera mais (respeitando o pedido de espera do servidor) antes de tentar de novo.
+- **Muito tráfego:** cada visita baixa cerca de 300 KB compactados. O limite do GitHub Pages é de cerca de 100 GB por mês.

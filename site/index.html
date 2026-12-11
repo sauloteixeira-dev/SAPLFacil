@@ -19,7 +19,7 @@
     <p class="lema"><b>Câmara de Alfenas-MG.</b> O que cada vereador fez desde a posse, direto do sistema oficial.</p>
     <p class="faixa-indep">Projeto independente feito por morador, sem vínculo com a Câmara, a Prefeitura ou partidos. Cada número tem link para o registro oficial. <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Achou um erro? Avise.</a></p>
     <nav class="atalhos" aria-label="Ir para">
-      <a href="#busca">Sua rua</a><a href="#tipos">O que a Câmara apresentou</a><a href="#prefeitura">Prefeitura</a><a href="#vereadores">Vereadores</a><a href="#metodo">De onde vêm os números</a>
+      <a href="#busca">Sua rua</a><a href="#repetidos">Problemas que não somem</a><a href="#tipos">O que a Câmara apresentou</a><a href="#prefeitura">Prefeitura</a><a href="#vereadores">Vereadores</a><a href="#metodo">De onde vêm os números</a>
     </nav>
     <div class="tiles" id="tiles"></div>
     <p class="coleta" id="coleta"></p>
@@ -42,6 +42,14 @@
       <button class="mais" id="qmais" hidden>Mostrar mais</button>
     </div>
     <p class="aviso">Pedido não é obra feita: o sistema da Câmara não mostra se a Prefeitura atendeu. A busca procura a palavra no texto oficial, então o mesmo nome pode ser de lugares diferentes, e nem todo pedido cita o local.</p>
+  </section>
+
+  <section id="repetidos">
+    <h2>O problema que não some</h2>
+    <p class="sub">Quando o mesmo tipo de pedido volta várias vezes para a mesma rua, pode ser sinal de que o problema continua. O site da Câmara mostra cada pedido sozinho; aqui eles são cruzados.</p>
+    <div class="repetidos" id="repetidos-lista"></div>
+    <button class="mais" id="repetidos-mais" hidden>Mostrar mais ruas</button>
+    <p class="aviso">Pedido repetido não prova que a Prefeitura ignorou: pode ser outro trecho da mesma rua, um pedido novo depois de o primeiro ter sido atendido, ou vereadores diferentes pedindo a mesma coisa. O tipo de pedido é separado por palavras do texto e pode errar. Abra o cartão e leia os pedidos.</p>
   </section>
 
   <section id="tipos">

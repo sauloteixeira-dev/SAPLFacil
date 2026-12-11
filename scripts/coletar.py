@@ -11,14 +11,17 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.request
 
 BASE = "https://sapl.alfenas.mg.leg.br/api/"
 UA = "SAPLFacil/1.0 (projeto civico independente; github.com/sauloteixeira-dev/SAPLFacil)"
-PAUSA = 1.0
+PAUSA = 1.5  # segundos entre chamadas, para não pesar no servidor da Câmara
 
 
 def get(url, tentativas=6):
+    """Busca uma página da API. Se a Câmara pedir para esperar (429/503) ou recusar (403),
+    espera mais a cada tentativa. Se continuar recusando, para com uma mensagem clara."""
     url = url if url.startswith("http") else BASE + url
     url = url.replace("http://", "https://")
     erro = None
@@ -29,9 +32,21 @@ def get(url, tentativas=6):
                 dados = json.loads(r.read().decode("utf-8"))
             time.sleep(PAUSA)
             return dados
-        except Exception as e:  # rede instável ou servidor ocupado: espera e tenta de novo
+        except urllib.error.HTTPError as e:
+            erro = e
+            if e.code in (403, 429, 503):
+                espera = int(e.headers.get("Retry-After") or 0) or 30 * (i + 1)
+                print(f"aviso: a Câmara respondeu {e.code}; esperando {espera}s antes de tentar de novo")
+                time.sleep(min(espera, 300))
+                continue
+            if e.code == 404:
+                raise RuntimeError(f"Endereço não existe mais na API ({url}). A Câmara pode ter mudado o sistema.")
+            time.sleep(3 + 3 * i)
+        except Exception as e:  # rede instável: espera e tenta de novo
             erro = e
             time.sleep(3 + 3 * i)
+    if isinstance(erro, urllib.error.HTTPError) and erro.code in (403, 429):
+        raise RuntimeError(f"A Câmara está recusando o robô ({erro.code}). Os dados antigos foram mantidos.")
     raise RuntimeError(f"Falha ao acessar {url}: {erro}")
 
 

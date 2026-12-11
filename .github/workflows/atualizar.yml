@@ -42,14 +42,18 @@ jobs:
           cp site/dados.json /tmp/dados_anterior.json
           python scripts/processar.py raw site/dados.json /tmp/dados_anterior.json
 
-      - name: Salvar no repositório se os dados mudaram
+      - name: Salvar no repositório
         run: |
-          if python scripts/mudou.py /tmp/dados_anterior.json site/dados.json || ! git diff --quiet -- dados_fixos; then
-            git config user.name "robo-saplfacil"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add site/dados.json dados_fixos
+          # status.json: hora da última conferência que deu certo (o site usa para avisar se os dados ficaram velhos)
+          echo "{\"conferido_em\": \"$(date '+%Y-%m-%dT%H:%M:%S%z')\"}" > site/status.json
+          git config user.name "robo-saplfacil"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/status.json dados_fixos
+          if python scripts/mudou.py /tmp/dados_anterior.json site/dados.json; then
+            git add site/dados.json
             git commit -m "Dados atualizados em $(date '+%d/%m/%Y %H:%M')"
-            git push
           else
             echo "Nada novo na Câmara desde a última coleta."
+            git commit -m "Conferência sem novidades em $(date '+%d/%m/%Y %H:%M')" || true
           fi
+          git push
