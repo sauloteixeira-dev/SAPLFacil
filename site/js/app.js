@@ -20,6 +20,22 @@ const iniciais = nome => nome.split(/\s+/).filter(p => /^[A-ZÁÉÍÓÚÂÊÔÃ�
 
 let D, IDX, tipo = "", autor = "", limite = 8;
 
+// ---------- tema claro / escuro ----------
+(function(){
+  const btn = document.getElementById("tema-btn"); if(!btn) return;
+  const aplicar = t => {
+    document.documentElement.setAttribute("data-tema", t);
+    btn.setAttribute("aria-checked", t === "escuro");
+    document.getElementById("theme-color").setAttribute("content", t === "escuro" ? "#0F171C" : "#ffffff");
+  };
+  aplicar(document.documentElement.getAttribute("data-tema") || "claro");
+  btn.onclick = () => {
+    const t = document.documentElement.getAttribute("data-tema") === "escuro" ? "claro" : "escuro";
+    aplicar(t);
+    try{ localStorage.setItem("tema", t); }catch(e){}
+  };
+})();
+
 let STATUS = null;
 fetch("status.json", {cache:"no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null)
   .then(st => { STATUS = st; return fetch("dados.json", {cache:"no-cache"}); })
@@ -58,7 +74,7 @@ function iniciar(){
   const soma = principais.reduce((s,t) => s + cont[t], 0);
   $("tipos-sub").textContent = `${n(soma)} propostas apresentadas na Câmara desde ${dataBR(D.legislatura.inicio)}, por vereadores e pela Prefeitura. Usamos a classificação oficial da Câmara. Toque em um tipo para ler uma por uma.`;
   $("barra").innerHTML = principais.map(t => `<i style="flex:${cont[t]};background:${cor(t)}"></i>`).join("");
-  $("tipos-cards").innerHTML = principais.map(t => `<button class="tipo-card" data-t="${t}" style="background:color-mix(in srgb, ${cor(t)} 12%, white)">
+  $("tipos-cards").innerHTML = principais.map(t => `<button class="tipo-card" data-t="${t}" style="background:color-mix(in srgb, ${cor(t)} 12%, var(--card))">
       <b style="color:${cor(t)}">${n(cont[t])}</b><strong>${PLURAL[t]}</strong><span>${EXPLICA[t] || ""}</span><em style="color:${cor(t)}">Ver todas</em></button>`).join("");
   $("tipos-cards").onclick = e => { const b = e.target.closest(".tipo-card"); if(b) irParaBusca(b.dataset.t); };
 
@@ -127,7 +143,7 @@ function glossar(html){
 function cartao(m, termos){
   return `<article class="prop"><i class="bolinha" style="background:${cor(m.tipo)}"></i>
     <p>${m.ementa ? glossar(destacar(m.ementa, termos || [])) : "<em>Sem resumo no sistema</em>"}</p>
-    ${m.resumo ? `<div class="simples"><b>Em palavras simples:</b> ${glossar(destacar(m.resumo, termos || []))} <span class="simples-aviso">Resumo nosso, para facilitar a leitura. Vale o texto oficial acima.</span></div>` : ""}
+    ${m.resumo ? `<div class="simples"><b>Em palavras simples:</b> ${glossar(destacar(m.resumo, termos || []))} <span class="simples-aviso">Resumo nosso. Vale o texto oficial.</span></div>` : ""}
     <div class="meta"><span class="etq" style="background:${cor(m.tipo)}">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}${m.data_futura ? ` <span class="data-suspeita" title="Esta data ainda não chegou. Provável erro de digitação no sistema da Câmara; mostramos como está registrado.">(data futura, provável erro no sistema da Câmara)</span>` : ""}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>${localTxt(m)}
     <a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`;
 }
@@ -155,14 +171,14 @@ function resumoCidade(autorSel){
   if(!autorSel){
     const quem = r.quem.slice(0,5), maxQ = quem[0] ? quem[0].total : 1;
     quemCol = `<div><h3>Quem mais propôs</h3><ul class="ranking">${quem.map(q => linhaRanking("quem", q.id, q.nome, q.partido, q.total, maxQ, "var(--brand)")).join("")}</ul>
-      <p class="rodape-col">Conta quantidade, não qualidade: uma indicação para trocar lâmpada conta igual a um projeto de lei. Os outros ${D.fichas.length - quem.length} estão nos crachás, mais abaixo.</p></div>`;
+      <p class="alerta mini"><b>Quantidade, não qualidade.</b> Trocar uma lâmpada conta igual a um projeto de lei.</p><p class="rodape-col">Os outros ${D.fichas.length - quem.length} estão nos crachás, mais abaixo.</p></div>`;
   }
   $("resumo-cidade").style.setProperty("--cols", autorSel ? 2 : 3);
   if(!totalInd) return `<p class="rodape-col">Nenhuma indicação${de} desde a posse.</p>`;
   return quemCol + `<div><h3>O que mais aparece nos pedidos${de}</h3><ul class="ranking">${temas.map((t,i) => linhaRanking("tema", t.nome, t.nome, "", t.ids.length, maxT, CORES_TEMA[i])).join("") || "<li class='rodape-col'>Nenhum tema identificado.</li>"}</ul>
-      <p class="rodape-col">Separado por palavras no texto das ${n(totalInd)} indicações${de}, então pode errar. Uma indicação pode estar em mais de um tema.${semTema.length ? ` <button class="linkbtn" data-acao="semtema">${n(semTema.length)} não se encaixam em nenhum</button>.` : ""}</p></div>
+      <p class="alerta mini"><b>Separado por palavras do texto: pode errar.</b></p><p class="rodape-col">${n(totalInd)} indicações${de}; uma pode estar em mais de um tema.${semTema.length ? ` <button class="linkbtn" data-acao="semtema">${n(semTema.length)} não se encaixam em nenhum</button>.` : ""}</p></div>
     <div><h3>Bairros mais citados${de}</h3><ul class="ranking">${bairros.map(b => linhaRanking("bairro", b.nome, b.nome, "", b.ids.length, maxB, "#0B5FA5")).join("") || "<li class='rodape-col'>Nenhum bairro identificado.</li>"}</ul>
-      <p class="rodape-col">Bairro escrito no texto ou achado pela rua no cadastro de CEP dos Correios. ${n(comBairro)} indicações têm bairro${soRef.length ? `; <button class="linkbtn" data-acao="soref">${n(soRef.length)} só citam um ponto de referência</button>` : ""}${semBairro.length ? `; <button class="linkbtn" data-acao="sembairro">${n(semBairro.length)} citam uma rua sem bairro identificado</button>` : ""}; ${n(cidadeToda.length)} são para a cidade toda.</p></div>`;
+      <p class="alerta mini"><b>Bairro do texto ou achado pela rua no CEP: pode errar.</b></p><p class="rodape-col">${n(comBairro)} indicações têm bairro${soRef.length ? `; <button class="linkbtn" data-acao="soref">${n(soRef.length)} só citam um ponto de referência</button>` : ""}${semBairro.length ? `; <button class="linkbtn" data-acao="sembairro">${n(semBairro.length)} citam uma rua sem bairro identificado</button>` : ""}; ${n(cidadeToda.length)} são para a cidade toda.</p></div>`;
 }
 
 let RESUMO_ATUAL = null;
@@ -209,7 +225,7 @@ function buscar(){
 }
 
 function anel(pct, c){
-  return `<div class="anel" style="background:radial-gradient(closest-side,#fff 76%,transparent 77% 100%),conic-gradient(${c} ${pct}%, #E2E7EB 0)">${pct}%</div>`;
+  return `<div class="anel" style="background:radial-gradient(closest-side,var(--card) 76%,transparent 77% 100%),conic-gradient(${c} ${pct}%, var(--track) 0)">${pct}%</div>`;
 }
 
 function crachas(){
@@ -229,13 +245,13 @@ function cracha(f){
       <small>${sem ? `<button class="linkbtn" data-acao="sem" data-id="${f.id}">${sem} sem presença registrada</button>` : "presença em todas as sessões"}</small></div></div>`;
   } else {
     pres = `<div class="presenca"><div><p><b>Presença registrada em ${n(p.presente)} sessões</b></p>
-      <small>${p.primeira ? `Entre ${dataBR(p.primeira)} e ${dataBR(p.ultima)}. ` : ""}O sistema não confirma o período exato no cargo, por isso não calculamos a porcentagem.</small></div></div>`;
+      <small>${p.primeira ? `Entre ${dataBR(p.primeira)} e ${dataBR(p.ultima)}. ` : ""}</small><p class="alerta mini"><b>Sem porcentagem:</b> o sistema não confirma o período no cargo.</p></div></div>`;
   }
   const mats = Object.entries(f.materias).sort((a,b)=>b[1].length-a[1].length);
   const total = mats.reduce((s,[,ids]) => s + ids.length, 0);
   return `<article class="cracha">
-    <div class="cab" style="background:${PASTEIS[i]}">
-      <div class="pessoa"><div class="avatar" style="color:${TINTAS[i]}" aria-hidden="true">${esc(iniciais(f.nome))}</div>
+    <div class="cab" style="background:color-mix(in srgb, ${TINTAS[i]} 13%, var(--card))">
+      <div class="pessoa"><div class="avatar" style="color:color-mix(in srgb, ${TINTAS[i]} 70%, var(--ink))" aria-hidden="true">${esc(iniciais(f.nome))}</div>
         <div><h3>${esc(f.nome)}</h3><small>${esc(f.nome_completo)}</small></div></div>
       <div class="selos">${f.partido ? `<span class="selo">${esc(f.partido)}</span>` : ""}${f.selo ? `<span class="selo claro">${esc(f.selo)}</span>` : ""}${f.em_exercicio ? '<span class="selo claro">Em exercício</span>' : '<span class="selo fora">Fora de exercício</span>'}</div>
     </div>
@@ -273,7 +289,7 @@ function repetidos(){
   $("repetidos-lista").onclick = e => {
     const b = e.target.closest("[data-i]"); if(!b) return;
     const r = lista[+b.dataset.i];
-    abrir(`${r.rua}: ${r.tema}`, `${n(r.vezes)} indicações com esse tipo de pedido. Pedido repetido não prova que a Prefeitura ignorou: pode ser outro trecho da mesma rua.`, r.ids.map(id => IDX[id]).filter(Boolean));
+    abrir(`${r.rua}: ${r.tema}`, `${n(r.vezes)} indicações com esse tipo de pedido. Repetir não prova descaso.`, r.ids.map(id => IDX[id]).filter(Boolean));
   };
 }
 
@@ -291,7 +307,7 @@ function crachaPrefeitura(){
     <div class="corpo">
       <p class="titulo-bloco" style="margin-top:0">O que enviou à Câmara desde a posse (${n(total)})</p>
       <ul class="lista-tipos">${mats.map(([t,ids]) => `<li><button data-acao="pref" data-t="${t}"><i style="background:${cor(t)}"></i><span>${esc(PLURAL[t] || t)}</span><b>${n(ids.length)}</b><span class="seta">›</span></button></li>`).join("")}</ul>
-      <p class="nota">Respostas: o sistema registra as respostas, mas nem todas citam o número do pedido. Por isso não calculamos quantos pedidos foram respondidos.</p>
+      <p class="alerta mini"><b>Não contamos pedidos respondidos:</b> nem toda resposta cita o número do pedido.</p>
     </div></article>`;
   $("cracha-prefeitura").onclick = e => {
     const b = e.target.closest("[data-acao=pref]"); if(!b) return;
@@ -307,8 +323,8 @@ function cliqueCracha(e){
     const t = b.dataset.t, itens = f.materias[t].map(id => IDX[id]).filter(Boolean);
     abrir(`${PLURAL[t] || t} de ${f.nome}`, `${n(itens.length)} desde a posse${EXPLICA[t] ? ". " + EXPLICA[t] : ""}`, itens);
   } else if(b.dataset.acao === "sem"){
-    $("dlg-titulo").innerHTML = `Sessões sem presença registrada<small>${esc(f.nome)}. O sistema da Câmara não informa se houve justificativa.</small>`;
-    $("dlg-corpo").innerHTML = f.presenca.sem_presenca.map(s => `<article class="prop"><i class="bolinha" style="background:#9AA5AE"></i><p>${esc(s.sessao)}</p><div class="meta"><span>${dataCurta(s.data)}</span><a href="${s.link}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`).join("");
+    $("dlg-titulo").innerHTML = `Sessões sem presença registrada<small>${esc(f.nome)}</small>`;
+    $("dlg-corpo").innerHTML = `<p class="alerta"><b>Sem registro não é falta.</b> A Câmara não informa se houve justificativa.</p>` + f.presenca.sem_presenca.map(s => `<article class="prop"><i class="bolinha" style="background:#9AA5AE"></i><p>${esc(s.sessao)}</p><div class="meta"><span>${dataCurta(s.data)}</span><a href="${s.link}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`).join("");
     $("dlg").showModal();
   }
 }
@@ -337,6 +353,7 @@ function metodo(){
     ["Bairros e temas", `O bairro vem do texto da indicação. Quando o texto só cita a rua, buscamos a rua no cadastro de CEP dos Correios; nas ruas que passam por vários bairros, usamos o número da casa, se houver. Conferimos esse método com indicações que trazem rua e bairro: ele erra em cerca de 1 a cada 8. Os temas são separados por palavras do texto e também podem errar.`],
     ["Palavras simples e glossário", "Em projetos de lei, vetos e resoluções, escrevemos abaixo do texto oficial um resumo \"em palavras simples\". Cada resumo foi conferido para não trazer número, nome ou valor que não esteja no texto oficial. Termos técnicos sublinhados mostram uma explicação ao tocar. Na dúvida, vale sempre o texto oficial."],
     ["O problema que não some", "Agrupamos indicações que citam a mesma rua e caem no mesmo tipo de pedido. Só aparecem ruas com 3 ou mais. O bairro só aparece quando todos os pedidos apontam o mesmo bairro. Pedido repetido não prova que a Prefeitura ignorou."],
+    ["Acidentes", "Dados abertos da Sejusp-MG, tirados dos boletins de ocorrência (REDS). Só entram acidentes com vítima registrados pela polícia. Juntamos as vítimas de cada ocorrência num ponto e não mostramos nenhum dado pessoal. Os pontos com mais acidentes contam tudo num raio de 100 metros. O arquivo oficial não informa se era moto ou carro."],
     ["Pedido não é obra feita", "Uma indicação é um pedido. O sistema da Câmara não informa se a Prefeitura atendeu."],
     ["Só esta legislatura", `Os dados começam na posse dos eleitos em 2024, em ${dataBR(D.legislatura.inicio)}. O robô consulta o sistema duas vezes por dia e não publica se a coleta vier incompleta.`],
     ["Achou um erro?", `Abra a ficha oficial pelo link do crachá e compare. Se a Câmara corrigir o registro, o número daqui muda na atualização seguinte. <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Avise aqui</a>.`],

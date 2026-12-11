@@ -37,6 +37,11 @@ jobs:
         continue-on-error: true
         run: python scripts/locais.py raw/materias.json dados_fixos/ruas_viacep.json 30
 
+      - name: Acidentes de trânsito (Sejusp-MG), uma vez por dia; se falhar, mantém o mapa anterior
+        if: github.event.schedule == '17 9 * * *' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: python scripts/acidentes.py site/acidentes.json
+
       - name: Organizar e conferir (não salva se algo estiver estranho)
         run: |
           cp site/dados.json /tmp/dados_anterior.json
@@ -48,7 +53,7 @@ jobs:
           echo "{\"conferido_em\": \"$(date '+%Y-%m-%dT%H:%M:%S%z')\"}" > site/status.json
           git config user.name "robo-saplfacil"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/status.json dados_fixos
+          git add site/status.json site/acidentes.json dados_fixos
           if python scripts/mudou.py /tmp/dados_anterior.json site/dados.json; then
             git add site/dados.json
             git commit -m "Dados atualizados em $(date '+%d/%m/%Y %H:%M')"

@@ -70,3 +70,15 @@ Se a Câmara registrar uma data que ainda não chegou (erro de digitação), o s
 - **A Câmara bloquear o robô:** ele se identifica, espera 1,5 s entre chamadas e, se a Câmara responder 403/429/503,
   espera mais (respeitando o pedido de espera do servidor) antes de tentar de novo.
 - **Muito tráfego:** cada visita baixa cerca de 300 KB compactados. O limite do GitHub Pages é de cerca de 100 GB por mês.
+
+## Acidentes de trânsito
+
+`scripts/acidentes.py` baixa os dados abertos da Sejusp-MG (Vítimas de Acidente de Trânsito, boletins REDS) de 2024 em diante,
+fica só com Alfenas e gera `site/acidentes.json`: um ponto por ocorrência com coordenada, ano, mês, gravidade, número de vítimas
+e se houve pedestre. **Nenhum dado pessoal** (idade, sexo, cor, escolaridade, número da ocorrência) vai para o site.
+Os pontos com mais acidentes (raio de 100 m) ganham nome de rua pelo OpenStreetMap (cache em `dados_fixos/acidentes_lugares.json`).
+O robô roda isso uma vez por dia. O mapa usa Leaflet e o mapa do OpenStreetMap, e só carrega quando a seção aparece na tela.
+
+## Tema escuro
+
+Botão no topo. Segue o tema do aparelho na primeira visita e lembra a escolha depois.
