@@ -1,4 +1,4 @@
-// SAPL Fácil: glossário. Explicações curtas para termos técnicos que aparecem nos textos da Câmara.
+// Câmara Fácil: glossário. Explicações curtas para termos técnicos que aparecem nos textos da Câmara.
 // O texto oficial nunca muda: a explicação só aparece ao passar o dedo ou o mouse no termo.
 // Ordem importa: termos mais longos primeiro, para "Lei Orgânica" não virar só "Lei".
 
