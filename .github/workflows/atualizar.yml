@@ -1,22 +1,20 @@
-name: Atualizar dados e publicar
+name: Atualizar dados
+
+# Coleta os dados da Câmara duas vezes por dia, confere e salva no repositório.
+# NÃO publica o site. Para publicar, use o workflow "Publicar site" (manual).
 
 on:
-  # PAUSADO: publicação só manual (aba Actions > Run workflow) até o site ser liberado.
-  # Para voltar a publicar sozinho, descomente as linhas abaixo.
-  # schedule:
-  #   - cron: "17 9 * * *"
-  #   - cron: "17 21 * * *"
-  # push:
-  #   branches: [main]
+  schedule:
+    # 06:17 e 18:17 no horário de Brasília (09:17 e 21:17 UTC)
+    - cron: "17 9 * * *"
+    - cron: "17 21 * * *"
   workflow_dispatch: {}
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: pages
+  group: atualizar-dados
   cancel-in-progress: false
 
 jobs:
@@ -25,9 +23,6 @@ jobs:
     timeout-minutes: 45
     env:
       TZ: America/Sao_Paulo
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
 
@@ -42,15 +37,19 @@ jobs:
         continue-on-error: true
         run: python scripts/locais.py raw/materias.json dados_fixos/ruas_viacep.json 30
 
-      - name: Organizar e conferir (não publica se algo estiver estranho)
-        run: python scripts/processar.py raw site/dados.json "https://sauloteixeira-dev.github.io/SAPLFacil/dados.json"
+      - name: Organizar e conferir (não salva se algo estiver estranho)
+        run: |
+          cp site/dados.json /tmp/dados_anterior.json
+          python scripts/processar.py raw site/dados.json /tmp/dados_anterior.json
 
-      - uses: actions/configure-pages@v5
-
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
-      - name: Publicar
-        id: deploy
-        uses: actions/deploy-pages@v4
+      - name: Salvar no repositório se os dados mudaram
+        run: |
+          if python scripts/mudou.py /tmp/dados_anterior.json site/dados.json || ! git diff --quiet -- dados_fixos; then
+            git config user.name "robo-saplfacil"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site/dados.json dados_fixos
+            git commit -m "Dados atualizados em $(date '+%d/%m/%Y %H:%M')"
+            git push
+          else
+            echo "Nada novo na Câmara desde a última coleta."
+          fi

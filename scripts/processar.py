@@ -324,7 +324,7 @@ def main():
 
     validar(dados, publicado)
     os.makedirs(os.path.dirname(saida) or ".", exist_ok=True)
-    json.dump(dados, open(saida, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    json.dump(dados, open(saida, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(f"ok: {len(fichas)} fichas, {len(busca)} matérias, {len(com_presenca)} sessões com presença, "
           f"{len(por_votacao)} votações")
 
@@ -349,8 +349,11 @@ def validar(dados, url_publicado):
         erros.append("nenhuma matéria")
     if url_publicado:
         try:
-            with urllib.request.urlopen(url_publicado, timeout=60) as r:
-                antigo = json.loads(r.read().decode("utf-8"))
+            if os.path.exists(url_publicado):
+                antigo = json.load(open(url_publicado, encoding="utf-8"))
+            else:
+                with urllib.request.urlopen(url_publicado, timeout=60) as r:
+                    antigo = json.loads(r.read().decode("utf-8"))
             for nome, novo, velho in [
                 ("matérias", len(dados["materias"]), len(antigo["materias"])),
                 ("sessões com presença", dados["sessoes"]["com_presenca"], antigo["sessoes"]["com_presenca"]),

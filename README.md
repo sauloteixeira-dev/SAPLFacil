@@ -9,7 +9,8 @@ Todos os números vêm da API pública do SAPL (https://sapl.alfenas.mg.leg.br) 
 - `scripts/processar.py` organiza tudo em `site/dados.json` e **bloqueia a publicação** se os dados vierem incompletos
   ou se algum total cair mais de 5% em relação à versão publicada.
 - `site/index.html` é a estrutura da página, `site/css/estilo.css` o visual e `site/js/app.js` o código que lê `dados.json` e monta tudo.
-- `.github/workflows/atualizar.yml` roda duas vezes por dia (06:17 e 18:17, horário de Brasília) e publica no GitHub Pages.
+- `.github/workflows/atualizar.yml` roda duas vezes por dia (06:17 e 18:17, horário de Brasília), confere os dados e **salva no repositório** (`site/dados.json`) quando há novidade. Não publica nada.
+- `.github/workflows/publicar.yml` publica o site no GitHub Pages **só quando alguém manda** pela aba Actions.
 
 ## Regras que o site segue
 
