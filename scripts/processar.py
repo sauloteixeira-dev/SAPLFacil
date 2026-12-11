@@ -221,10 +221,15 @@ def main():
             if r.get("bairro"):
                 nomes_bairros.setdefault(locais.norm(r["bairro"]), r["bairro"])
 
+    import difflib
+
     def bairro_oficial(texto):
-        n = locais.norm(texto)
+        n = re.sub(r"\s+(de )?alfenas$", "", locais.norm(texto))
         if n in nomes_bairros:
             return nomes_bairros[n]
+        parecido = difflib.get_close_matches(n, list(nomes_bairros), n=1, cutoff=0.9)
+        if parecido:
+            return nomes_bairros[parecido[0]]
         sem_prefixo = re.sub(r"^(jardim|vila|residencial|parque|conjunto habitacional|bairro)\s+", "", n)
         candidatos = [v for k, v in nomes_bairros.items()
                       if re.sub(r"^(jardim|vila|residencial|parque|conjunto habitacional)\s+", "", k) == sem_prefixo]
