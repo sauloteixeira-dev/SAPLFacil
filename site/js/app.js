@@ -1,4 +1,4 @@
-// Câmara Fácil: carrega dados.json e monta a página
+// Alfenas em Dados: carrega dados.json e monta a página
 
 const SAPL = "https://sapl.alfenas.mg.leg.br";
 const PLURAL = {IND:"Indicações",REQ:"Requerimentos",MOC:"Moções",PLO:"Projetos de lei",PLC:"Projetos de lei complementar",PDL:"Projetos de decreto legislativo",PR:"Projetos de resolução",PELO:"Emendas à Lei Orgânica",EME:"Emendas",SUBE:"Subemendas",SUBS:"Substitutivos",RESP:"Respostas",MSG:"Mensagens",VETO:"Vetos"};

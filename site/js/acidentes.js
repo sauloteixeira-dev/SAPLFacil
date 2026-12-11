@@ -1,4 +1,4 @@
-// Câmara Fácil: mapa de acidentes. Só carrega o mapa (Leaflet) e os dados quando a seção aparece na tela.
+// Alfenas em Dados: mapa de acidentes. Só carrega o mapa (Leaflet) e os dados quando a seção aparece na tela.
 
 (function(){
   const sec = document.getElementById("acidentes");
