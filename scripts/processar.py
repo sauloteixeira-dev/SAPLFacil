@@ -13,13 +13,29 @@ Regras de prudência (veja a página "De onde vêm os números"):
 """
 import json
 import os
+import re
 import sys
 import time
 import urllib.request
 from collections import Counter, defaultdict
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import locais  # noqa: E402
+
 SAPL = "https://sapl.alfenas.mg.leg.br"
-SEQUENCIA_SUSPEITA = 10  # sessões seguidas sem presença no início ou fim do período
+SEQUENCIA_SUSPEITA = 10
+
+# Temas por palavra-chave (só indicações). Uma indicação pode cair em mais de um tema.
+TEMAS = [
+    ("Asfalto e buracos", ["asfalt", "pavimenta", "buraco", "recape", "patrolamento", "cascalh", "calcamento", "bloquete", "meio-fio", "meio fio"]),
+    ("Limpeza e roçada", ["limpeza", "capina", "poda", "rocad", "rocag", "entulho", "lixo", "mato ", "varricao", "desobstru"]),
+    ("Trânsito e sinalização", ["transito", "sinaliz", "faixa de pedestre", "lombada", "redutor de velocidade", "semaforo", "estacionamento", "mao unica", "quebra-mola", "quebra mola", "placa de"]),
+    ("Iluminação", ["ilumina", "lampada", "luminaria"]),
+    ("Água, esgoto e drenagem", ["esgoto", "drenagem", "bueiro", "boca de lobo", "pluvia", "galeria", "agua", "enchente", "alagamento"]),
+    ("Praças, esporte e lazer", ["praca", "pracinha", "academia ao ar livre", "quadra", "playground", "parquinho", "campo de futebol", "lazer", "esporte"]),
+    ("Saúde", ["saude", "ubs", "psf", "medic", "posto de saude", "vacina"]),
+    ("Educação", ["escola", "cemei", "creche", "educacao", "ensino"]),
+]  # sessões seguidas sem presença no início ou fim do período
 
 
 def carregar(pasta, nome):
@@ -179,7 +195,106 @@ def main():
         })
     fichas.sort(key=lambda f: (not f["em_exercicio"], f["nome"]))
 
+    # ---------- resumo da cidade: quem mais propôs, o que mais pedem, bairros ----------
+    quem = sorted(({"id": f["id"], "nome": f["nome"], "partido": f["partido"],
+                    "total": sum(len(v) for v in f["materias"].values())} for f in fichas),
+                  key=lambda x: -x["total"])
+    indicacoes = [m for m in busca if m["tipo"] == "IND"]
+    temas = {nome: [] for nome, _ in TEMAS}
+    sem_tema = []
+    for m in indicacoes:
+        t = locais.norm(m["ementa"]) + " "
+        t_bruto = locais.unicodedata.normalize("NFD", m["ementa"].lower()).encode("ascii", "ignore").decode() + " "
+        achou = False
+        for nome, palavras in TEMAS:
+            if any(w in t_bruto or w in t for w in palavras):
+                temas[nome].append(m["id"])
+                achou = True
+        if not achou:
+            sem_tema.append(m["id"])
+
+    cache_ruas_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados_fixos", "ruas_viacep.json")
+    cache_ruas = json.load(open(cache_ruas_path, encoding="utf-8")) if os.path.exists(cache_ruas_path) else {}
+    nomes_bairros = {}  # nome normalizado -> nome dos Correios
+    for lista in cache_ruas.values():
+        for r in lista:
+            if r.get("bairro"):
+                nomes_bairros.setdefault(locais.norm(r["bairro"]), r["bairro"])
+
+    def bairro_oficial(texto):
+        n = locais.norm(texto)
+        if n in nomes_bairros:
+            return nomes_bairros[n]
+        sem_prefixo = re.sub(r"^(jardim|vila|residencial|parque|conjunto habitacional|bairro)\s+", "", n)
+        candidatos = [v for k, v in nomes_bairros.items()
+                      if re.sub(r"^(jardim|vila|residencial|parque|conjunto habitacional)\s+", "", k) == sem_prefixo]
+        if len(candidatos) == 1:
+            return candidatos[0]
+        return texto  # fica como está escrito no texto
+
+    por_bairro = defaultdict(list)
+    so_referencia, sem_local, cidade_toda = [], [], []
+    como_cont = Counter()
+    for m in indicacoes:
+        ex = locais.extrair(m["ementa"])
+        bairros_m, como = [], ""
+        if ex["bairros"]:
+            bairros_m = list(dict.fromkeys(bairro_oficial(b) for b in ex["bairros"]))
+            como = "texto"
+        else:
+            for tipo_r, nome_r, num in ex["ruas"]:
+                b, motivo = locais.bairro_por_rua(tipo_r, nome_r, num, cache_ruas)
+                if b and b not in bairros_m:
+                    bairros_m.append(b)
+                    como = motivo
+        local = {}
+        if bairros_m:
+            local["bairros"] = bairros_m
+            local["como"] = como
+            for b in bairros_m:
+                por_bairro[b].append(m["id"])
+            como_cont[como] += 1
+        elif ex["referencias"]:
+            local["referencia"] = ex["referencias"][0]
+            so_referencia.append(m["id"])
+        elif ex["ruas"]:
+            local["rua"] = f"{ex['ruas'][0][0]} {ex['ruas'][0][1]}"
+            sem_local.append(m["id"])
+        else:
+            cidade_toda.append(m["id"])
+        if ex["ruas"] and "rua" not in local:
+            local["rua"] = f"{ex['ruas'][0][0]} {ex['ruas'][0][1]}"
+        if local:
+            m["local"] = local
+
+    resumo = {
+        "quem": quem,
+        "temas": [{"nome": nome, "ids": ids} for nome, ids in sorted(temas.items(), key=lambda x: -len(x[1]))],
+        "sem_tema": sem_tema,
+        "total_indicacoes": len(indicacoes),
+        "bairros": [{"nome": b, "ids": ids} for b, ids in sorted(por_bairro.items(), key=lambda x: (-len(x[1]), x[0]))],
+        "so_referencia": so_referencia,
+        "sem_bairro": sem_local,
+        "cidade_toda": cidade_toda,
+        "como": dict(como_cont),
+        "ruas_consultadas": len(cache_ruas),
+    }
+
+    # ---------- Prefeitura: o que o prefeito enviou à Câmara ----------
+    executivo = [a for a in autores.values() if a["tipo"] == 7 or "prefeitura" in a["nome"].lower()]
+    ids_exec = {a["id"] for a in executivo}
+    pref_mats = defaultdict(list)
+    for m in materias:
+        if ids_exec & set(m["autores"]):
+            pref_mats[tipos_mat[m["tipo"]]["sigla"]].append(m["id"])
+    prefeitura = {
+        "nomes": [a["nome"] for a in executivo if any(a["id"] in mm["autores"] for mm in materias)],
+        "materias": {k: sorted(v, key=lambda i: -i) for k, v in pref_mats.items()},
+    }
+
     dados = {
+        "resumo": resumo,
+        "prefeitura": prefeitura,
         "gerado_em": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "coleta": carregar(pasta, "coleta"),
         "fonte": SAPL,

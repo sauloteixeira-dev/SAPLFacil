@@ -15,7 +15,7 @@ const MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov"
 const dataCurta = d => d ? `${+d.slice(8,10)} ${MESES[+d.slice(5,7)-1]} ${d.slice(0,4)}` : "";
 const n = x => Number(x).toLocaleString("pt-BR");
 const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
-const cor = t => `var(--${["IND","REQ","MOC","PLO","PLC","PDL","PR","PELO","EME"].includes(t) ? t : "outro"})`;
+const cor = t => `var(--${["IND","REQ","MOC","PLO","PLC","PDL","PR","PELO","EME","MSG","RESP","VETO"].includes(t) ? t : "outro"})`;
 const iniciais = nome => nome.split(/\s+/).filter(p => /^[A-ZÁÉÍÓÚÂÊÔÃÕ]/.test(p)).slice(0,2).map(p => p[0]).join("") || nome[0].toUpperCase();
 
 let D, IDX, tipo = "", autor = "", limite = 8;
@@ -60,6 +60,8 @@ function iniciar(){
   $("vpartido").innerHTML += partidos.map(p => `<option>${esc(p)}</option>`).join("");
   $("vnome").oninput = crachas; $("vpartido").onchange = crachas;
   $("crachas").onclick = cliqueCracha;
+  crachaPrefeitura();
+  $("resumo-cidade").onclick = cliqueResumo;
   crachas();
   metodo();
 
@@ -84,11 +86,63 @@ function destacar(texto, termos){
   return out + esc(texto.slice(pos));
 }
 
+function localTxt(m){
+  const l = m.local; if(!l) return "";
+  if(l.bairros) return `<span class="local">Bairro: ${esc(l.bairros.join(", "))}</span>`;
+  if(l.referencia) return `<span class="local">Referência: ${esc(l.referencia)}</span>`;
+  if(l.rua) return `<span class="local">${esc(l.rua)}</span>`;
+  return "";
+}
+
 function cartao(m, termos){
   return `<article class="prop"><i class="bolinha" style="background:${cor(m.tipo)}"></i>
     <p>${m.ementa ? destacar(m.ementa, termos || []) : "<em>Sem resumo no sistema</em>"}</p>
-    <div class="meta"><span class="etq" style="background:${cor(m.tipo)}">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>
+    <div class="meta"><span class="etq" style="background:${cor(m.tipo)}">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>${localTxt(m)}
     <a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`;
+}
+
+const CORES_TEMA = ["#1F6FB2","#D9822B","#B8457A","#2E8B57","#8A6BC4","#3E9E8A","#6C7A89","#9A5414"];
+
+function linhaRanking(acao, chave, nome, extra, qtd, max, cor){
+  return `<li><button data-acao="${acao}" data-chave="${esc(chave)}"><span class="nome">${cor && acao !== "quem" ? `<i class="pino" style="background:${cor}"></i>` : ""}${esc(nome)}${extra ? ` <small>· ${esc(extra)}</small>` : ""}</span><span class="qtd">${n(qtd)}</span>
+    <span class="barrinha"><i style="width:${Math.max(3, Math.round(100 * qtd / max))}%;background:${cor}"></i></span></button></li>`;
+}
+
+function resumoCidade(){
+  const r = D.resumo; if(!r) return "";
+  const quem = r.quem.slice(0,5), maxQ = quem[0] ? quem[0].total : 1;
+  const temas = r.temas.slice(0,5), maxT = temas[0] ? temas[0].ids.length : 1;
+  const bairros = r.bairros.slice(0,5), maxB = bairros[0] ? bairros[0].ids.length : 1;
+  const comBairro = r.total_indicacoes - r.so_referencia.length - r.sem_bairro.length - r.cidade_toda.length;
+  return `<div><h3>Quem mais propôs</h3><ul class="ranking">${quem.map(q => linhaRanking("quem", q.id, q.nome, q.partido, q.total, maxQ, "var(--brand)")).join("")}</ul>
+      <p class="rodape-col">Conta quantidade, não qualidade: uma indicação para trocar lâmpada conta igual a um projeto de lei. Os outros ${D.fichas.length - quem.length} estão nos crachás, mais abaixo.</p></div>
+    <div><h3>O que mais aparece nos pedidos</h3><ul class="ranking">${temas.map((t,i) => linhaRanking("tema", t.nome, t.nome, "", t.ids.length, maxT, CORES_TEMA[i])).join("")}</ul>
+      <p class="rodape-col">Separado por palavras no texto das ${n(r.total_indicacoes)} indicações, então pode errar. Uma indicação pode estar em mais de um tema. <button class="linkbtn" data-acao="semtema">${n(r.sem_tema.length)} não se encaixam em nenhum</button>.</p></div>
+    <div><h3>Bairros mais citados</h3><ul class="ranking">${bairros.map(b => linhaRanking("bairro", b.nome, b.nome, "", b.ids.length, maxB, "#0B5FA5")).join("")}</ul>
+      <p class="rodape-col">Bairro escrito no texto ou achado pela rua no cadastro de CEP dos Correios. ${n(comBairro)} indicações têm bairro; <button class="linkbtn" data-acao="soref">${n(r.so_referencia.length)} só citam um ponto de referência</button>; <button class="linkbtn" data-acao="sembairro">${n(r.sem_bairro.length)} citam uma rua sem bairro identificado</button>; ${n(r.cidade_toda.length)} são para a cidade toda.</p></div>`;
+}
+
+function cliqueResumo(e){
+  const b = e.target.closest("[data-acao]"); if(!b) return;
+  const r = D.resumo, porIds = ids => ids.map(i => IDX[i]).filter(Boolean);
+  const a = b.dataset.acao, k = b.dataset.chave;
+  if(a === "quem"){
+    const f = D.fichas.find(x => x.id === +k);
+    const ids = [...new Set(Object.values(f.materias).flat())].sort((x,y) => y - x);
+    abrir(`Propostas de ${f.nome}`, `${n(ids.length)} desde a posse, de todos os tipos`, porIds(ids));
+  } else if(a === "tema"){
+    const t = r.temas.find(x => x.nome === k);
+    abrir(`Indicações: ${t.nome}`, `${n(t.ids.length)} indicações com palavras desse tema. A separação é automática e pode errar.`, porIds(t.ids));
+  } else if(a === "bairro"){
+    const x = r.bairros.find(y => y.nome === k);
+    abrir(`Indicações no bairro ${x.nome}`, `${n(x.ids.length)} indicações. Pedido não é obra feita.`, porIds(x.ids));
+  } else if(a === "semtema"){
+    abrir("Indicações sem tema identificado", `${n(r.sem_tema.length)} indicações que não citam nenhuma das palavras dos temas.`, porIds(r.sem_tema));
+  } else if(a === "soref"){
+    abrir("Indicações com só um ponto de referência", "O texto cita um lugar (escola, igreja, praça) mas não a rua ou o bairro.", porIds(r.so_referencia));
+  } else if(a === "sembairro"){
+    abrir("Indicações sem bairro identificado", "O texto cita uma rua, mas ela passa por vários bairros ou não foi achada no cadastro de CEP.", porIds(r.sem_bairro));
+  }
 }
 
 function buscar(){
@@ -99,6 +153,9 @@ function buscar(){
   const oque = tipo ? (PLURAL[tipo] || tipo).toLowerCase() : "propostas";
   const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : " para a <b>cidade inteira</b>";
   $("qtxt").innerHTML = `${oque}${onde}${autor ? ` de <b>${esc(autor)}</b>` : ""} desde a posse`;
+  const cidade = !termos.length && !autor && (tipo === "" || tipo === "IND");
+  $("resumo-cidade").hidden = !cidade; $("rotulo-lista").hidden = !cidade;
+  if(cidade && !$("resumo-cidade").dataset.ok){ $("resumo-cidade").innerHTML = resumoCidade(); $("resumo-cidade").dataset.ok = 1; }
   $("qres").innerHTML = achados.slice(0, limite).map(m => cartao(m, termos)).join("")
     || `<p>Nada encontrado. Tente só o nome do bairro, sem "rua" ou "bairro", ou escolha "Tudo".</p>`;
   $("qmais").hidden = achados.length <= limite;
@@ -149,6 +206,32 @@ function cracha(f){
       <div class="rodape-cracha"><a href="${f.link}" target="_blank" rel="noopener">Ficha oficial na Câmara, com foto e contato ↗</a></div>
     </div>
   </article>`;
+}
+
+const EXPLICA_PREF = {PLO:"Propostas de lei enviadas pelo prefeito para a Câmara votar.",PLC:"Propostas de lei complementar enviadas pelo prefeito.",MSG:"Ofícios do prefeito que encaminham projetos e outros assuntos à Câmara.",RESP:"Respostas da Prefeitura a pedidos dos vereadores.",VETO:"Leis aprovadas pela Câmara que o prefeito barrou, no todo ou em parte."};
+const ORDEM_PREF = ["PLO","PLC","VETO","MSG","RESP"];
+
+function crachaPrefeitura(){
+  const p = D.prefeitura; if(!p || !Object.keys(p.materias).length){ $("prefeitura").hidden = true; return; }
+  const mats = Object.entries(p.materias).sort((a,b) => (ORDEM_PREF.indexOf(a[0]) + 99) % 99 - (ORDEM_PREF.indexOf(b[0]) + 99) % 99);
+  const total = mats.reduce((s,[,ids]) => s + ids.length, 0);
+  const nome = p.nomes[0] || "Prefeitura Municipal de Alfenas";
+  $("cracha-prefeitura").innerHTML = `<article class="cracha">
+    <div class="cab" style="background:#EEF1F4">
+      <div class="pessoa"><div class="avatar" style="color:#34495E" aria-hidden="true">${esc(iniciais(nome))}</div>
+        <div><h3>${esc(nome)}</h3><small>Prefeito de Alfenas</small></div></div>
+      <div class="selos"><span class="selo">Poder Executivo</span></div>
+    </div>
+    <div class="corpo">
+      <p class="titulo-bloco" style="margin-top:0">O que enviou à Câmara desde a posse (${n(total)})</p>
+      <ul class="lista-tipos">${mats.map(([t,ids]) => `<li><button data-acao="pref" data-t="${t}"><i style="background:${cor(t)}"></i><span>${esc(PLURAL[t] || t)}</span><b>${n(ids.length)}</b><span class="seta">›</span></button></li>`).join("")}</ul>
+      <p class="nota">Respostas: o sistema registra as respostas, mas nem todas citam o número do pedido. Por isso não calculamos quantos pedidos foram respondidos.</p>
+    </div></article>`;
+  $("cracha-prefeitura").onclick = e => {
+    const b = e.target.closest("[data-acao=pref]"); if(!b) return;
+    const t = b.dataset.t, itens = p.materias[t].map(id => IDX[id]).filter(Boolean);
+    abrir(`${PLURAL[t] || t} da Prefeitura`, `${n(itens.length)} desde a posse. ${EXPLICA_PREF[t] || ""}`, itens);
+  };
 }
 
 function cliqueCracha(e){

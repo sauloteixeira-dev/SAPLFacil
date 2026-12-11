@@ -37,6 +37,10 @@ jobs:
       - name: Coletar dados da Câmara (SAPL)
         run: python scripts/coletar.py raw
 
+      - name: Consultar no ViaCEP ruas novas (até 30 por vez; se falhar, segue sem elas)
+        continue-on-error: true
+        run: python scripts/locais.py raw/materias.json dados_fixos/ruas_viacep.json 30
+
       - name: Organizar e conferir (não publica se algo estiver estranho)
         run: python scripts/processar.py raw site/dados.json "https://sauloteixeira-dev.github.io/SAPLFacil/dados.json"
 

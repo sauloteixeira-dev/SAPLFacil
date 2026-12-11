@@ -1,0 +1,607 @@
+{
+"municipal pantano": [
+{
+"logradouro": "Estrada Municipal do Pântano",
+"bairro": "Distrito Industrial",
+"complemento": "",
+"cep": "37135-510"
+},
+{
+"logradouro": "Estrada Municipal do Pântano",
+"bairro": "Pântano",
+"complemento": "",
+"cep": "37135-700"
+}
+],
+"joao custodio silva": [
+{
+"logradouro": "Rua João Custódio da Silva",
+"bairro": "Residencial Júlio Alves",
+"complemento": "de 260/261 ao fim",
+"cep": "37136-262"
+},
+{
+"logradouro": "Rua João Custódio da Silva",
+"bairro": "Por do Sol II",
+"complemento": "até 258/259",
+"cep": "37136-244"
+}
+],
+"alberto vieira romao": [
+{
+"logradouro": "Avenida Alberto Vieira Romão",
+"bairro": "Distrito Industrial",
+"complemento": "",
+"cep": "37135-516"
+}
+],
+"lincoln westin silveira": [
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Estação",
+"complemento": "de 2100 a 2538 - lado par",
+"cep": "37130-288"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Centro",
+"complemento": "de 2031 a 2115 - lado ímpar",
+"cep": "37130-147"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Promessa",
+"complemento": "de 4252 a 5260 - lado par",
+"cep": "37137-608"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Residencial Bosque dos Ipês",
+"complemento": "de 1912 a 2098 - lado par",
+"cep": "37131-400"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Promessa",
+"complemento": "de 4950 a 5548 - lado par",
+"cep": "37137-590"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Jardim Primavera",
+"complemento": "de 5509/5510 ao fim",
+"cep": "37137-714"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Santa Edwirges",
+"complemento": "de 3801 a 3999 - lado ímpar",
+"cep": "37137-518"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Jardim Eunice",
+"complemento": "de 5372 a 5508 - lado par",
+"cep": "37137-610"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Santa Edwirges",
+"complemento": "de 3502 a 4052 - lado par",
+"cep": "37137-516"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Chapada",
+"complemento": "de 3001 a 3299 - lado ímpar",
+"cep": "37130-268"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Cruz Preta",
+"complemento": "até 998/999",
+"cep": "37132-194"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Chapada",
+"complemento": "de 2540 a 2642 - lado par",
+"cep": "37130-266"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Formosa",
+"complemento": "de 1000 a 1480 - lado par",
+"cep": "37131-464"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Campos Elísios",
+"complemento": "de 4501 a 5999 - lado ímpar",
+"cep": "37137-588"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Formosa",
+"complemento": "de 1482 a 1910 - lado par",
+"cep": "37131-430"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Campos Elísios",
+"complemento": "de 4001 a 4499 - lado ímpar",
+"cep": "37137-582"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Campinho",
+"complemento": "de 1001 a 1549 - lado ímpar",
+"cep": "37131-470"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Loteamento Martelli",
+"complemento": "de 5262 a 5370 - lado par",
+"cep": "37137-720"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Santa Luzia",
+"complemento": "de 3301 a 3799 - lado ímpar",
+"cep": "37137-498"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Centro",
+"complemento": "de 2117 a 2999 - lado ímpar",
+"cep": "37130-149"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Jardim Montês",
+"complemento": "de 4054 a 4250 - lado par",
+"cep": "37130-480"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Santa Luzia",
+"complemento": "de 3472 a 3500 - lado par",
+"cep": "37137-480"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Centro",
+"complemento": "de 1551 a 2029 - lado ímpar",
+"cep": "37130-129"
+},
+{
+"logradouro": "Avenida Lincoln Westin da Silveira",
+"bairro": "Cidade Jardim",
+"complemento": "de 2644 a 3470 - lado par",
+"cep": "37130-400"
+},
+{
+"logradouro": "Travessa Lincoln Westin da Silveira",
+"bairro": "Cruz Preta",
+"complemento": "",
+"cep": "37132-198"
+}
+],
+"gabriel monteiro silva": [
+{
+"logradouro": "Rua Gabriel Monteiro da Silva",
+"bairro": "Centro",
+"complemento": "de 140/141 a 638/639",
+"cep": "37130-197"
+},
+{
+"logradouro": "Rua Gabriel Monteiro da Silva",
+"bairro": "Chapada",
+"complemento": "até 138/139",
+"cep": "37130-258"
+},
+{
+"logradouro": "Rua Gabriel Monteiro da Silva",
+"bairro": "Aparecida",
+"complemento": "de 1101 ao fim - lado ímpar",
+"cep": "37135-078"
+},
+{
+"logradouro": "Rua Gabriel Monteiro da Silva",
+"bairro": "Vila Betânia",
+"complemento": "de 1100 ao fim - lado par",
+"cep": "37137-084"
+},
+{
+"logradouro": "Rua Gabriel Monteiro da Silva",
+"bairro": "Centro",
+"complemento": "de 640/641 a 1098/1099",
+"cep": "37130-001"
+}
+],
+"governador valadares": [
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 2113 a 2699 - lado ímpar",
+"cep": "37137-256"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Centro",
+"complemento": "até 485 - lado ímpar",
+"cep": "37130-027"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 2152 a 2698 - lado par",
+"cep": "37137-254"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 1902 a 2150 - lado par",
+"cep": "37137-224"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 1901 a 2111 - lado ímpar",
+"cep": "37137-222"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 1372 a 1900 - lado par",
+"cep": "37137-192"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 851 a 1339 - lado ímpar",
+"cep": "37137-158"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 1341 a 1899 - lado ímpar",
+"cep": "37137-194"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"complemento": "de 870 a 1370 - lado par",
+"cep": "37137-160"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Centro",
+"complemento": "de 472 a 868 - lado par",
+"cep": "37130-217"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Centro",
+"complemento": "até 470 - lado par",
+"cep": "37130-199"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Jardim Primavera",
+"complemento": "de 2700/2701 ao fim",
+"cep": "37137-678"
+},
+{
+"logradouro": "Avenida Governador Valadares",
+"bairro": "Centro",
+"complemento": "de 487 a 849 - lado ímpar",
+"cep": "37130-215"
+}
+],
+"sebastiao siqueira barroso": [],
+"manoel pedro rodrigues": [
+{
+"logradouro": "Rua Manoel Pedro Rodrigues",
+"bairro": "Centro",
+"complemento": "até 458/459",
+"cep": "37130-051"
+},
+{
+"logradouro": "Rua Manoel Pedro Rodrigues",
+"bairro": "Vila Godoy",
+"complemento": "de 460/461 ao fim",
+"cep": "37135-002"
+}
+],
+"domingos munhoz gago": [
+{
+"logradouro": "Rua Domingos Munhoz Gago",
+"bairro": "Residencial Júlio Alves - Parte II",
+"complemento": "",
+"cep": "37136-270"
+}
+],
+"castro alves": [
+{
+"logradouro": "Rua Castro Alves",
+"bairro": "Jardim São Carlos",
+"complemento": "de 490/491 ao fim",
+"cep": "37137-232"
+},
+{
+"logradouro": "Rua Castro Alves",
+"bairro": "Campos Elísios",
+"complemento": "até 118/119",
+"cep": "37137-574"
+},
+{
+"logradouro": "Rua Castro Alves",
+"bairro": "Residencial Itaparica",
+"complemento": "de 120/121 a 488/489",
+"cep": "37137-538"
+}
+],
+"getulio vargas": [
+{
+"logradouro": "Praça Getúlio Vargas",
+"bairro": "Centro",
+"complemento": "",
+"cep": "37130-073"
+}
+],
+"doutor lincoln westin silveira": [],
+"jaime santos": [
+{
+"logradouro": "Rua Jaime Santos",
+"bairro": "Jardim Aeroporto",
+"complemento": "",
+"cep": "37130-784"
+}
+],
+"joao alves taveira": [
+{
+"logradouro": "Rua João Alves Taveira",
+"bairro": "Jardim Aeroporto",
+"complemento": "",
+"cep": "37130-794"
+}
+],
+"lincon westin": [],
+"geraldo freitas costa": [
+{
+"logradouro": "Rua Geraldo Freitas da Costa",
+"bairro": "Cruz Preta",
+"complemento": "até 500 - lado par",
+"cep": "37132-202"
+},
+{
+"logradouro": "Rua Geraldo Freitas da Costa",
+"bairro": "Loteamento Athenas",
+"complemento": "de 593 ao fim - lado ímpar",
+"cep": "37131-605"
+},
+{
+"logradouro": "Rua Geraldo Freitas da Costa",
+"bairro": "Loteamento Athenas",
+"complemento": "de 502 ao fim - lado par",
+"cep": "37131-604"
+},
+{
+"logradouro": "Rua Geraldo Freitas da Costa",
+"bairro": "Jardim São Lucas II",
+"complemento": "de 565 a 591 - lado ímpar",
+"cep": "37131-545"
+},
+{
+"logradouro": "Rua Geraldo Freitas da Costa",
+"bairro": "Jardim São Lucas",
+"complemento": "de 443 a 563 - lado ímpar",
+"cep": "37131-505"
+},
+{
+"logradouro": "Rua Geraldo Freitas da Costa",
+"bairro": "Cruz Preta",
+"complemento": "até 441 - lado ímpar",
+"cep": "37132-203"
+}
+],
+"professora mariinha prado": [],
+"leao faria": [
+{
+"logradouro": "Rua Leão de Faria",
+"bairro": "Centro",
+"complemento": "até 348/349",
+"cep": "37130-009"
+},
+{
+"logradouro": "Rua Leão de Faria",
+"bairro": "Fac II",
+"complemento": "de 590 a 720 - lado par",
+"cep": "37137-140"
+},
+{
+"logradouro": "Rua Leão de Faria",
+"bairro": "Vila Betânia",
+"complemento": "de 721/722 ao fim",
+"cep": "37137-106"
+},
+{
+"logradouro": "Rua Leão de Faria",
+"bairro": "Vila Betânia",
+"complemento": "de 591 a 719 - lado ímpar",
+"cep": "37137-098"
+},
+{
+"logradouro": "Rua Leão de Faria",
+"bairro": "Parque das Nações",
+"complemento": "de 350/351 a 588/589",
+"cep": "37137-120"
+}
+],
+"cristina mendes justificativa": [],
+"joaquim manso vieira": [
+{
+"logradouro": "Rua Joaquim Manso Vieira",
+"bairro": "Santa Rita",
+"complemento": "de 470/471 ao fim",
+"cep": "37132-016"
+},
+{
+"logradouro": "Rua Joaquim Manso Vieira",
+"bairro": "São José",
+"complemento": "de 180/181 a 468/469",
+"cep": "37133-510"
+},
+{
+"logradouro": "Rua Joaquim Manso Vieira",
+"bairro": "Vila Godoy",
+"complemento": "até 179 - lado ímpar",
+"cep": "37135-024"
+},
+{
+"logradouro": "Rua Joaquim Manso Vieira",
+"bairro": "Jardim Elite",
+"complemento": "até 178 - lado par",
+"cep": "37133-520"
+}
+],
+"juscelino barbosa": [
+{
+"logradouro": "Rua Juscelino Barbosa",
+"bairro": "Centro",
+"complemento": "1188",
+"cep": "37130-972"
+},
+{
+"logradouro": "Rua Juscelino Barbosa",
+"bairro": "Santos Reis",
+"complemento": "até 228/229",
+"cep": "37130-334"
+},
+{
+"logradouro": "Rua Juscelino Barbosa",
+"bairro": "Aparecida",
+"complemento": "de 1650/1651 ao fim",
+"cep": "37135-036"
+},
+{
+"logradouro": "Rua Juscelino Barbosa",
+"bairro": "Estação",
+"complemento": "de 230/231 a 614/615",
+"cep": "37130-279"
+},
+{
+"logradouro": "Rua Juscelino Barbosa",
+"bairro": "Centro",
+"complemento": "1188",
+"cep": "37130-959"
+},
+{
+"logradouro": "Rua Juscelino Barbosa",
+"bairro": "Centro",
+"complemento": "de 616/617 a 1014/1015",
+"cep": "37130-167"
+},
+{
+"logradouro": "Rua Juscelino Barbosa",
+"bairro": "Centro",
+"complemento": "de 1016/1017 a 1648/1649",
+"cep": "37130-039"
+}
+],
+"joao caetano saraiva": [
+{
+"logradouro": "Rua João Caetano Saraiva",
+"bairro": "Estação",
+"complemento": "até 398/399",
+"cep": "37130-291"
+},
+{
+"logradouro": "Rua João Caetano Saraiva",
+"bairro": "Santos Reis",
+"complemento": "de 400/401 ao fim",
+"cep": "37130-330"
+}
+],
+"sao paulo": [
+{
+"logradouro": "Rua São Paulo",
+"bairro": "Santa Rita",
+"complemento": "de 390/391 ao fim",
+"cep": "37132-008"
+},
+{
+"logradouro": "Rua São Paulo",
+"bairro": "São José",
+"complemento": "de 300/301 a 388/389",
+"cep": "37133-500"
+},
+{
+"logradouro": "Rua São Paulo",
+"bairro": "Vila Godoy",
+"complemento": "até 298/299",
+"cep": "37135-014"
+}
+],
+"eduardo ferreira dias": [
+{
+"logradouro": "Rua Eduardo Ferreira Dias",
+"bairro": "Jardim Tropical",
+"complemento": "de 314 a 99998 - lado par",
+"cep": "37133-585"
+},
+{
+"logradouro": "Rua Eduardo Ferreira Dias",
+"bairro": "São José",
+"complemento": "até 401 - lado ímpar",
+"cep": "37133-503"
+},
+{
+"logradouro": "Rua Eduardo Ferreira Dias",
+"bairro": "São José",
+"complemento": "até 312 - lado par",
+"cep": "37133-502"
+},
+{
+"logradouro": "Rua Eduardo Ferreira Dias",
+"bairro": "Jardim Tropical",
+"complemento": "de 403 ao fim - lado ímpar",
+"cep": "37133-587"
+}
+],
+"maria oliveira": [
+{
+"logradouro": "Rua Maria de Oliveira",
+"bairro": "Jardim Santa Maria II",
+"complemento": "de 260/261 ao fim",
+"cep": "37132-304"
+},
+{
+"logradouro": "Rua Maria de Oliveira",
+"bairro": "Jardim Santa Maria",
+"complemento": "até 258/259",
+"cep": "37132-286"
+},
+{
+"logradouro": "Rua José Maria de Oliveira",
+"bairro": "Jardim Boa Esperança V",
+"complemento": "lado ímpar",
+"cep": "37135-104"
+},
+{
+"logradouro": "Rua José Maria de Oliveira",
+"bairro": "Aparecida",
+"complemento": "lado par",
+"cep": "37135-090"
+}
+],
+"jose resck": [
+{
+"logradouro": "Rua José Resck",
+"bairro": "Vista Grande",
+"complemento": "",
+"cep": "37137-302"
+}
+]
+}

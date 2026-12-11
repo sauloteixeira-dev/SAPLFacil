@@ -38,3 +38,12 @@ cd site && python -m http.server
 
 Quando o sistema da Câmara não registra um fato (posse de suplente, morte, cargo atual), ele entra em `ajustes.json`
 **sempre com link de fonte pública**. A fonte fica registrada no arquivo; o site mostra só o necessário (data de entrada, selo). Não coloque nada sem fonte.
+
+## Bairros
+
+`scripts/locais.py` acha rua, número, bairro e ponto de referência no texto das indicações e cruza a rua com o bairro
+pelo cadastro de CEP dos Correios (ViaCEP). O resultado fica em `dados_fixos/ruas_viacep.json`. Para consultar tudo de novo:
+
+```
+python scripts/locais.py raw/materias.json dados_fixos/ruas_viacep.json
+```
