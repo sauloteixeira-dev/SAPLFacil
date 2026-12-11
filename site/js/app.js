@@ -214,7 +214,10 @@ function buscar(){
   $("qnum").textContent = n(achados.length);
   const oque = tipo ? (PLURAL[tipo] || tipo).toLowerCase() : "propostas";
   const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : (autor ? "" : " para <b>Alfenas-MG</b>");
-  $("qtxt").innerHTML = `${oque}${onde}${autor ? ` de <b>${esc(autor)}</b>` : ""} desde a posse`;
+  // com um vereador escolhido, o nome aparece grande, no mesmo formato do número
+  $("qnome").hidden = !autor; $("qnome").textContent = autor || "";
+  $("qtxt").classList.toggle("abaixo", !!autor);
+  $("qtxt").innerHTML = `${oque}${onde}${autor ? (oque === "propostas" ? " apresentadas" : " apresentadas") : ""} desde a posse`;
   const mostrarResumo = !termos.length && (tipo === "" || tipo === "IND");
   $("resumo-cidade").hidden = !mostrarResumo; $("rotulo-lista").hidden = !mostrarResumo;
   if(mostrarResumo && $("resumo-cidade").dataset.autor !== (autor || "*")){ $("resumo-cidade").innerHTML = resumoCidade(autor); $("resumo-cidade").dataset.autor = autor || "*"; }
@@ -354,7 +357,7 @@ function metodo(){
     ["Presença", `Conta a presença registrada em cada sessão. Foram ${n(s.total)} sessões desde a posse; ${s.sem_lancamento.length ? `${s.sem_lancamento.length} ficaram de fora porque o sistema não registrou a presença de ninguém nelas.` : "todas têm presença registrada."}`],
     ["Sem registro não é falta", `O sistema tem um campo para justificar ausências, mas ${D.justificativas_registradas === 0 ? "nenhuma justificativa está registrada nele" : n(D.justificativas_registradas) + " estão registradas"}. Por isso mostramos "sem presença registrada", e não "falta".`],
     ["Quem entrou ou saiu no meio", "Cada vereador é contado a partir de quando assumiu. Quando o sistema não informa a data de entrada, usamos uma fonte pública, registrada no código aberto. Sem fonte, mostramos só o número de presenças, sem porcentagem."],
-    ["Votos", `Mostramos em quantas votações cada um votou e quantas vezes o sistema registra "não votou", sem separar sim e não. São ${n(D.votacoes.total)} votações desde a posse. O motivo de "não votou" não é informado. O crachá do presidente da Câmara não mostra votos, porque quem preside as sessões em geral não vota. ${mesa}`],
+    ["Votos", `Mostramos em quantas votações cada um votou e quantas vezes o sistema registra "não votou", sem separar sim e não. São ${n(D.votacoes.total)} votações desde a posse. O motivo de "não votou" não é informado. No crachá do presidente da Câmara há uma explicação: quem preside as sessões em regra só vota em casos como desempate. ${mesa}`],
     ["Propostas", "Usamos a classificação oficial da Câmara. Uma proposta com mais de um autor conta para cada um. O texto aparece exatamente como está no sistema."],
     ["Bairros e temas", `O bairro vem do texto da indicação. Quando o texto só cita a rua, buscamos a rua no cadastro de CEP dos Correios; nas ruas que passam por vários bairros, usamos o número da casa, se houver. Conferimos esse método com indicações que trazem rua e bairro: ele erra em cerca de 1 a cada 8. Os temas são separados por palavras do texto e também podem errar.`],
     ["Palavras simples e glossário", "Em projetos de lei, vetos e resoluções, escrevemos abaixo do texto oficial um resumo \"em palavras simples\". Cada resumo foi conferido para não trazer número, nome ou valor que não esteja no texto oficial. Termos técnicos sublinhados mostram uma explicação ao tocar. Na dúvida, vale sempre o texto oficial."],

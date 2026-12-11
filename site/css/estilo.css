@@ -345,3 +345,5 @@ html{scroll-padding-top:64px}
 .rep-grafico{max-width:none}
 @media (min-width:900px){ .rep-grafico .ranking{display:grid;grid-template-columns:1fr 1fr;column-gap:40px} }
 @media (min-width:900px){ .rep-grafico .ranking{grid-auto-flow:column;grid-template-rows:repeat(var(--linhas,4),auto)} }
+.painel-topo > b.qnome{font-size:clamp(34px,6vw,64px)}
+.painel-topo > span.abaixo{flex-basis:100%;max-width:none;padding-bottom:0}
