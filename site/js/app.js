@@ -165,7 +165,7 @@ function buscar(){
   const achados = D.materias.filter(m => (!tipo || m.tipo === tipo) && (!autor || m.autores.includes(autor)) && termos.every(t => m._t.includes(t)));
   $("qnum").textContent = n(achados.length);
   const oque = tipo ? (PLURAL[tipo] || tipo).toLowerCase() : "propostas";
-  const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : (autor ? "" : " para a <b>cidade inteira</b>");
+  const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : (autor ? "" : " para <b>Alfenas-MG</b>");
   $("qtxt").innerHTML = `${oque}${onde}${autor ? ` de <b>${esc(autor)}</b>` : ""} desde a posse`;
   const mostrarResumo = !termos.length && (tipo === "" || tipo === "IND");
   $("resumo-cidade").hidden = !mostrarResumo; $("rotulo-lista").hidden = !mostrarResumo;
