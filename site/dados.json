@@ -6564,7 +6564,8 @@
 6375,
 5256
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 20,
@@ -6810,7 +6811,8 @@
 4546,
 4407
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 23,
@@ -7073,7 +7075,8 @@
 "SUBE": [
 5322
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 18,
@@ -7456,7 +7459,8 @@
 6375,
 5256
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 21,
@@ -7688,7 +7692,8 @@
 6375,
 5256
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 16,
@@ -7964,7 +7969,8 @@
 6375,
 5256
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 24,
@@ -8069,7 +8075,8 @@
 6665,
 6663
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 15,
@@ -8088,7 +8095,7 @@
 "selo": "Presidente da Câmara",
 "nota": "",
 "nota_votos": "",
-"ocultar_votos": true,
+"ocultar_votos": false,
 "fonte": "https://sapl.alfenas.mg.leg.br/mesa-diretora/",
 "fonte_nome": "mesa diretora no sistema da Câmara",
 "inicio_ajustado": "",
@@ -8361,7 +8368,8 @@
 "EME": [
 5256
 ]
-}
+},
+"votos_presidente": true
 },
 {
 "id": 9,
@@ -8700,7 +8708,8 @@
 6375,
 5256
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 11,
@@ -8940,7 +8949,8 @@
 "PDL": [
 5452
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 17,
@@ -9227,7 +9237,8 @@
 "REQ": [
 6066
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 19,
@@ -9549,7 +9560,8 @@
 6375,
 5256
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 14,
@@ -9622,7 +9634,8 @@
 "PLO": [
 3733
 ]
-}
+},
+"votos_presidente": false
 },
 {
 "id": 22,
@@ -9766,7 +9779,8 @@
 "SUBE": [
 4536
 ]
-}
+},
+"votos_presidente": false
 }
 ],
 "materias": [

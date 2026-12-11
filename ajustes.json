@@ -5,7 +5,7 @@
       "selo": "Presidente da Câmara",
       "fonte": "https://sapl.alfenas.mg.leg.br/mesa-diretora/",
       "fonte_nome": "mesa diretora no sistema da Câmara",
-      "ocultar_votos": true
+      "votos_presidente": true
     },
     "24": {
       "inicio": "2026-07-15",

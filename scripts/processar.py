@@ -175,6 +175,7 @@ def main():
             "nota": aj.get("nota", ""),
             "nota_votos": aj.get("nota_votos", ""),
             "ocultar_votos": bool(aj.get("ocultar_votos")),
+            "votos_presidente": bool(aj.get("votos_presidente")),
             "fonte": aj.get("fonte", ""),
             "fonte_nome": aj.get("fonte_nome", ""),
             "inicio_ajustado": aj.get("inicio", ""),
