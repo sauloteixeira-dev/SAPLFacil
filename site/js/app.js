@@ -1,0 +1,193 @@
+// SAPL Fácil: carrega dados.json e monta a página
+
+const SAPL = "https://sapl.alfenas.mg.leg.br";
+const PLURAL = {IND:"Indicações",REQ:"Requerimentos",MOC:"Moções",PLO:"Projetos de lei",PLC:"Projetos de lei complementar",PDL:"Projetos de decreto legislativo",PR:"Projetos de resolução",PELO:"Emendas à Lei Orgânica",EME:"Emendas",SUBE:"Subemendas",SUBS:"Substitutivos",RESP:"Respostas",MSG:"Mensagens",VETO:"Vetos"};
+const SING = {IND:"Indicação",REQ:"Requerimento",MOC:"Moção",PLO:"Projeto de lei",PLC:"Projeto de lei complementar",PDL:"Projeto de decreto legislativo",PR:"Projeto de resolução",PELO:"Emenda à Lei Orgânica",EME:"Emenda",SUBE:"Subemenda",SUBS:"Substitutivo",RESP:"Resposta",MSG:"Mensagem",VETO:"Veto"};
+const EXPLICA = {IND:"Pedido ou sugestão enviado à Prefeitura: tapar buraco, trocar lâmpada, limpar terreno. A Prefeitura decide se faz.",REQ:"Pedido de informação ou de providência a órgãos públicos.",MOC:"Manifestação da Câmara: aplauso, pesar, apoio ou repúdio.",PLO:"Proposta que pode virar lei municipal.",PLC:"Proposta de lei complementar, que regula temas previstos na Lei Orgânica.",PDL:"Usado, por exemplo, para títulos de cidadania e honrarias.",PR:"Regras e assuntos internos da Câmara.",PELO:"Mudança na Lei Orgânica, a 'constituição' da cidade.",EME:"Mudança proposta em outro projeto."};
+const CHIPS = [["IND","Indicações"],["REQ","Requerimentos"],["MOC","Moções"],["PLO","Projetos de lei"],["","Tudo"]];
+const PASTEIS = ["#E3F1F2","#FDEFE0","#ECEEFB","#E6F4EA","#FBEAF1","#F2EFE4","#E8F1FB","#F6ECE6"];
+const TINTAS = ["#0F5E6B","#9A5414","#3D4BA8","#2C7A47","#9A3A64","#6B5E2E","#1F5F9E","#8A4B2C"];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dataBR = d => d ? d.slice(0,10).split("-").reverse().join("/") : "";
+const MESES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const dataCurta = d => d ? `${+d.slice(8,10)} ${MESES[+d.slice(5,7)-1]} ${d.slice(0,4)}` : "";
+const n = x => Number(x).toLocaleString("pt-BR");
+const norm = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const cor = t => `var(--${["IND","REQ","MOC","PLO","PLC","PDL","PR","PELO","EME"].includes(t) ? t : "outro"})`;
+const iniciais = nome => nome.split(/\s+/).filter(p => /^[A-ZÁÉÍÓÚÂÊÔÃÕ]/.test(p)).slice(0,2).map(p => p[0]).join("") || nome[0].toUpperCase();
+
+let D, IDX, tipo = "", autor = "", limite = 8;
+
+fetch("dados.json", {cache:"no-cache"}).then(r => { if(!r.ok) throw 0; return r.json(); })
+  .then(d => { D = d; D.materias.forEach(m => m._t = norm(m.ementa + " " + m.autores.join(" "))); IDX = Object.fromEntries(D.materias.map(m => [m.id, m])); iniciar(); })
+  .catch(() => { $("pilula").textContent = "Os dados não carregaram"; $("qres").innerHTML = '<p class="falha">Recarregue a página. Se você abriu o arquivo direto do computador, rode um servidor local (veja o README).</p>'; });
+
+function contar(t){ return D.materias.filter(m => m.tipo === t).length; }
+
+function iniciar(){
+  const coleta = (D.coleta && D.coleta.coletado_em) || D.gerado_em;
+  const hora = coleta.slice(11,16);
+  $("pilula").textContent = `Dados conferidos em ${dataBR(coleta)}${hora ? " às " + hora : ""}`;
+  $("coleta").textContent = `Desde a posse, em ${dataBR(D.legislatura.inicio)}. O robô volta ao sistema da Câmara duas vezes por dia. Toque em um número para ver a lista.`;
+  $("rodape-coleta").textContent = `Coleta de ${dataCurta(coleta)}.`;
+
+  const tiles = [["", D.materias.length, "documentos na Câmara desde a posse"],["IND", contar("IND"), "indicações"],["MOC", contar("MOC"), "moções"],["PLO", contar("PLO"), "projetos de lei"]];
+  $("tiles").innerHTML = tiles.map(([t,v,txt]) => `<button class="tile" data-t="${t}"><b style="color:${t ? cor(t) : "var(--ink)"}">${n(v)}</b><span>${txt}</span></button>`).join("");
+  $("tiles").onclick = e => { const b = e.target.closest(".tile"); if(b) irParaBusca(b.dataset.t); };
+
+  $("chips").innerHTML = CHIPS.map(([k,t]) => `<button class="chip" data-t="${k}">${t}</button>`).join("")
+    + `<select id="qautor" aria-label="Vereador"><option value="">Qualquer vereador</option>${D.fichas.map(f => f.nome).sort((a,b)=>a.localeCompare(b,"pt")).map(x => `<option>${esc(x)}</option>`).join("")}</select>`;
+  $("chips").onclick = e => { const b = e.target.closest(".chip"); if(!b) return; tipo = b.dataset.t; limite = 8; buscar(); };
+  $("qautor").onchange = e => { autor = e.target.value; limite = 8; buscar(); };
+  let tm; $("q").oninput = () => { clearTimeout(tm); tm = setTimeout(() => { limite = 8; buscar(); }, 120); };
+  $("qmais").onclick = () => { limite += 12; buscar(); };
+  buscar();
+
+  const cont = {}; D.materias.forEach(m => cont[m.tipo] = (cont[m.tipo]||0) + 1);
+  const principais = ["IND","REQ","MOC","PLO","PLC","PDL","PR","PELO","EME"].filter(t => cont[t]);
+  const soma = principais.reduce((s,t) => s + cont[t], 0);
+  $("tipos-sub").textContent = `${n(soma)} propostas apresentadas na Câmara desde ${dataBR(D.legislatura.inicio)}, por vereadores e pela Prefeitura. Usamos a classificação oficial da Câmara. Toque em um tipo para ler uma por uma.`;
+  $("barra").innerHTML = principais.map(t => `<i style="flex:${cont[t]};background:${cor(t)}"></i>`).join("");
+  $("tipos-cards").innerHTML = principais.map(t => `<button class="tipo-card" data-t="${t}" style="background:color-mix(in srgb, ${cor(t)} 12%, white)">
+      <b style="color:${cor(t)}">${n(cont[t])}</b><strong>${PLURAL[t]}</strong><span>${EXPLICA[t] || ""}</span><em style="color:${cor(t)}">Ver todas</em></button>`).join("");
+  $("tipos-cards").onclick = e => { const b = e.target.closest(".tipo-card"); if(b) irParaBusca(b.dataset.t); };
+
+  const emEx = D.fichas.filter(f => f.em_exercicio).length;
+  $("ver-titulo").textContent = `Os ${emEx} vereadores`;
+  const partidos = [...new Set(D.fichas.map(f => f.partido).filter(Boolean))].sort();
+  $("vpartido").innerHTML += partidos.map(p => `<option>${esc(p)}</option>`).join("");
+  $("vnome").oninput = crachas; $("vpartido").onchange = crachas;
+  $("crachas").onclick = cliqueCracha;
+  crachas();
+  metodo();
+
+  $("dlg-fechar").onclick = () => $("dlg").close();
+  $("dlg").addEventListener("click", e => { if(e.target === $("dlg")) $("dlg").close(); });
+}
+
+function irParaBusca(t){
+  tipo = t; autor = ""; $("qautor").value = ""; $("q").value = ""; limite = 8; buscar();
+  $("busca").scrollIntoView();
+}
+
+function destacar(texto, termos){
+  if(!termos.length) return esc(texto);
+  const base = norm(texto);
+  if(base.length !== texto.length) return esc(texto);
+  const marcas = [];
+  termos.forEach(t => { let i = base.indexOf(t); while(i >= 0){ marcas.push([i, i + t.length]); i = base.indexOf(t, i + t.length); } });
+  marcas.sort((a,b)=>a[0]-b[0]);
+  let out = "", pos = 0;
+  for(const [a,b] of marcas){ if(a < pos) continue; out += esc(texto.slice(pos,a)) + "<mark>" + esc(texto.slice(a,b)) + "</mark>"; pos = b; }
+  return out + esc(texto.slice(pos));
+}
+
+function cartao(m, termos){
+  return `<article class="prop"><i class="bolinha" style="background:${cor(m.tipo)}"></i>
+    <p>${m.ementa ? destacar(m.ementa, termos || []) : "<em>Sem resumo no sistema</em>"}</p>
+    <div class="meta"><span class="etq" style="background:${cor(m.tipo)}">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>
+    <a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`;
+}
+
+function buscar(){
+  $("chips").querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.t === tipo));
+  const termos = norm($("q").value).split(/\s+/).filter(Boolean);
+  const achados = D.materias.filter(m => (!tipo || m.tipo === tipo) && (!autor || m.autores.includes(autor)) && termos.every(t => m._t.includes(t)));
+  $("qnum").textContent = n(achados.length);
+  const oque = tipo ? (PLURAL[tipo] || tipo).toLowerCase() : "propostas";
+  const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : " para a <b>cidade inteira</b>";
+  $("qtxt").innerHTML = `${oque}${onde}${autor ? ` de <b>${esc(autor)}</b>` : ""} desde a posse`;
+  $("qres").innerHTML = achados.slice(0, limite).map(m => cartao(m, termos)).join("")
+    || `<p>Nada encontrado. Tente só o nome do bairro, sem "rua" ou "bairro", ou escolha "Tudo".</p>`;
+  $("qmais").hidden = achados.length <= limite;
+  if(!$("qmais").hidden) $("qmais").textContent = `Mostrar mais ${Math.min(12, achados.length - limite)} de ${n(achados.length - limite)}`;
+}
+
+function anel(pct, c){
+  return `<div class="anel" style="background:radial-gradient(closest-side,#fff 76%,transparent 77% 100%),conic-gradient(${c} ${pct}%, #E2E7EB 0)">${pct}%</div>`;
+}
+
+function crachas(){
+  const nome = norm($("vnome").value), partido = $("vpartido").value;
+  const fs = D.fichas.filter(f => (!nome || norm(f.nome + " " + f.nome_completo).includes(nome)) && (!partido || f.partido === partido));
+  $("mostrando").textContent = `Mostrando ${fs.length} de ${D.fichas.length}. Quem não está mais em exercício aparece no fim.`;
+  $("crachas").innerHTML = fs.map(cracha).join("") || "<p>Nenhum vereador encontrado.</p>";
+}
+
+function cracha(f){
+  const i = D.fichas.indexOf(f) % PASTEIS.length, p = f.presenca, v = f.votos;
+  let pres;
+  if(p.periodo_confiavel && p.sessoes_no_periodo){
+    const pct = Math.round(100 * p.presente / p.sessoes_no_periodo);
+    const sem = p.sem_presenca.length;
+    pres = `<div class="presenca">${anel(pct, TINTAS[i])}<div><p><b>${n(p.presente)} de ${n(p.sessoes_no_periodo)}</b> sessões com presença${f.inicio_ajustado ? ` desde que entrou, em ${dataBR(f.inicio_ajustado)}` : ""}</p>
+      <small>${sem ? `<button class="linkbtn" data-acao="sem" data-id="${f.id}">${sem} sem presença registrada</button>` : "presença em todas as sessões"}</small></div></div>`;
+  } else {
+    pres = `<div class="presenca"><div><p><b>Presença registrada em ${n(p.presente)} sessões</b></p>
+      <small>${p.primeira ? `Entre ${dataBR(p.primeira)} e ${dataBR(p.ultima)}. ` : ""}O sistema não confirma o período exato no cargo, por isso não calculamos a porcentagem.</small></div></div>`;
+  }
+  const mats = Object.entries(f.materias).sort((a,b)=>b[1].length-a[1].length);
+  const total = mats.reduce((s,[,ids]) => s + ids.length, 0);
+  return `<article class="cracha">
+    <div class="cab" style="background:${PASTEIS[i]}">
+      <div class="pessoa"><div class="avatar" style="color:${TINTAS[i]}" aria-hidden="true">${esc(iniciais(f.nome))}</div>
+        <div><h3>${esc(f.nome)}</h3><small>${esc(f.nome_completo)}</small></div></div>
+      <div class="selos">${f.partido ? `<span class="selo">${esc(f.partido)}</span>` : ""}${f.selo ? `<span class="selo claro">${esc(f.selo)}</span>` : ""}${f.em_exercicio ? '<span class="selo claro">Em exercício</span>' : '<span class="selo fora">Fora de exercício</span>'}</div>
+    </div>
+    <div class="corpo">
+      ${f.nota ? `<div class="explica">${esc(f.nota)}</div>` : ""}
+      ${pres}
+      ${f.ocultar_votos ? "" : `<div class="caixas">
+        <div><b>${n(v.votou)}</b><span>votações em que votou</span></div>
+        <div><b>${n(v.nao_votou)}</b><span>vezes que não votou</span></div>
+      </div>`}
+      <p class="titulo-bloco">O que propôs desde a posse (${n(total)})</p>
+      <div class="barra" aria-hidden="true">${mats.map(([t,ids]) => `<i style="flex:${ids.length};background:${cor(t)}"></i>`).join("")}</div>
+      <ul class="lista-tipos">${mats.map(([t,ids]) => `<li><button data-acao="tipo" data-id="${f.id}" data-t="${t}"><i style="background:${cor(t)}"></i><span>${esc(PLURAL[t] || t)}</span><b>${n(ids.length)}</b><span class="seta">›</span></button></li>`).join("") || "<li>Nenhuma proposta</li>"}</ul>
+      <div class="rodape-cracha"><a href="${f.link}" target="_blank" rel="noopener">Ficha oficial na Câmara, com foto e contato ↗</a></div>
+    </div>
+  </article>`;
+}
+
+function cliqueCracha(e){
+  const b = e.target.closest("[data-acao]"); if(!b) return;
+  const f = D.fichas.find(x => x.id === +b.dataset.id);
+  if(b.dataset.acao === "tipo"){
+    const t = b.dataset.t, itens = f.materias[t].map(id => IDX[id]).filter(Boolean);
+    abrir(`${PLURAL[t] || t} de ${f.nome}`, `${n(itens.length)} desde a posse${EXPLICA[t] ? ". " + EXPLICA[t] : ""}`, itens);
+  } else if(b.dataset.acao === "sem"){
+    $("dlg-titulo").innerHTML = `Sessões sem presença registrada<small>${esc(f.nome)}. O sistema da Câmara não informa se houve justificativa.</small>`;
+    $("dlg-corpo").innerHTML = f.presenca.sem_presenca.map(s => `<article class="prop"><i class="bolinha" style="background:#9AA5AE"></i><p>${esc(s.sessao)}</p><div class="meta"><span>${dataCurta(s.data)}</span><a href="${s.link}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`).join("");
+    $("dlg").showModal();
+  }
+}
+
+function abrir(titulo, sub, itens){
+  $("dlg-titulo").innerHTML = `${esc(titulo)}<small>${esc(sub)}</small>`;
+  $("dlg-corpo").innerHTML = `<input type="search" id="dlg-q" placeholder="Filtrar esta lista" aria-label="Filtrar esta lista"><div id="dlg-lista"></div>`;
+  const desenhar = () => {
+    const termos = norm($("dlg-q").value).split(/\s+/).filter(Boolean);
+    const lista = itens.filter(m => termos.every(t => m._t.includes(t)));
+    $("dlg-lista").innerHTML = lista.map(m => cartao(m, termos)).join("") || "<p>Nada encontrado nesta lista.</p>";
+  };
+  $("dlg-q").oninput = desenhar; desenhar();
+  $("dlg").showModal(); $("dlg").scrollTop = 0;
+}
+
+function metodo(){
+  const s = D.sessoes;
+  const mesa = Object.entries(D.mesa).map(([a,l]) => l.length ? `Em ${a}, presidente: ${esc((l.find(x => x.cargo === "Presidente") || {}).nome || "não informado")}.` : `Em ${a}, a mesa diretora não está cadastrada no sistema.`).join(" ");
+  const itens = [
+    ["Presença", `Conta a presença registrada em cada sessão. Foram ${n(s.total)} sessões desde a posse; ${s.sem_lancamento.length ? `${s.sem_lancamento.length} ficaram de fora porque o sistema não registrou a presença de ninguém nelas.` : "todas têm presença registrada."}`],
+    ["Sem registro não é falta", `O sistema tem um campo para justificar ausências, mas ${D.justificativas_registradas === 0 ? "nenhuma justificativa está registrada nele" : n(D.justificativas_registradas) + " estão registradas"}. Por isso mostramos "sem presença registrada", e não "falta".`],
+    ["Quem entrou ou saiu no meio", "Cada vereador é contado a partir de quando assumiu. Quando o sistema não informa a data de entrada, usamos uma fonte pública, registrada no código aberto. Sem fonte, mostramos só o número de presenças, sem porcentagem."],
+    ["Votos", `Mostramos em quantas votações cada um votou e quantas vezes o sistema registra "não votou", sem separar sim e não. São ${n(D.votacoes.total)} votações desde a posse. O motivo de "não votou" não é informado. O crachá do presidente da Câmara não mostra votos, porque quem preside as sessões em geral não vota. ${mesa}`],
+    ["Propostas", "Usamos a classificação oficial da Câmara. Uma proposta com mais de um autor conta para cada um. O texto aparece exatamente como está no sistema."],
+    ["Pedido não é obra feita", "Uma indicação é um pedido. O sistema da Câmara não informa se a Prefeitura atendeu."],
+    ["Só esta legislatura", `Os dados começam na posse dos eleitos em 2024, em ${dataBR(D.legislatura.inicio)}. O robô consulta o sistema duas vezes por dia e não publica se a coleta vier incompleta.`],
+    ["Achou um erro?", `Abra a ficha oficial pelo link do crachá e compare. Se a Câmara corrigir o registro, o número daqui muda na atualização seguinte. <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Avise aqui</a>.`],
+  ];
+  $("metodo-lista").innerHTML = itens.map(([t,x]) => `<div><strong>${t}</strong>${x}</div>`).join("");
+}
