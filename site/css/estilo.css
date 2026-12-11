@@ -310,18 +310,18 @@ html{scroll-padding-top:64px}
 .cid-grafico h3 small{font-weight:500;color:#8FA0AA;font-size:13px;margin-left:8px}
 .barras{display:flex;align-items:flex-end;gap:2px;height:220px}
 .barras.meses{height:180px}
-.barra{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;border-radius:6px}
-div.barra{cursor:default}
-.barra .coluna{width:min(70%,46px);background:#FFD84D;border-radius:4px 4px 0 0;min-height:0;transition:opacity .15s}
-.barra.parcial .coluna{background:repeating-linear-gradient(135deg,#FFD84D 0 5px,#B89A2E 5px 9px)}
-.barra .valor{font-size:13px;font-weight:700;color:#E8EEF0;margin-bottom:4px;white-space:nowrap}
-.barra .rotulo{font-size:12.5px;color:#A9B8C1;margin-top:6px;text-align:center;line-height:1.15;border-top:1px solid #2E4350;width:100%;padding-top:5px}
-.barra .rotulo small{display:block;font-size:10.5px}
+.barras .barra{flex:1;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;border-radius:6px}
+.barras div.barra{cursor:default}
+.barras .barra .coluna{width:min(70%,46px);background:#FFD84D;border-radius:4px 4px 0 0;min-height:0;transition:opacity .15s}
+.barras .barra.parcial .coluna{background:repeating-linear-gradient(135deg,#FFD84D 0 5px,#B89A2E 5px 9px)}
+.barras .barra .valor{font-size:13px;font-weight:700;color:#E8EEF0;margin-bottom:4px;white-space:nowrap}
+.barras .barra .rotulo{font-size:12.5px;color:#A9B8C1;margin-top:6px;text-align:center;line-height:1.15;border-top:1px solid #2E4350;width:100%;padding-top:5px}
+.barras .barra .rotulo small{display:block;font-size:10.5px}
 .barras:not(.meses) .barra[aria-pressed=false] .coluna{opacity:.55}
-.barra[aria-pressed=true] .rotulo{color:#fff;font-weight:700}
-.barra:hover .coluna,.barra:focus-visible .coluna{opacity:1}
-.barra:focus-visible{outline:2px solid #FFD84D;outline-offset:2px}
-.barra.vazio .valor{color:#5C6F7A}
+.barras .barra[aria-pressed=true] .rotulo{color:#fff;font-weight:700}
+.barras .barra:hover .coluna,.barras .barra:focus-visible .coluna{opacity:1}
+.barras .barra:focus-visible{outline:2px solid #FFD84D;outline-offset:2px}
+.barras .barra.vazio .valor{color:#5C6F7A}
 @media (max-width:560px){ .barras.meses .valor{font-size:10px} .barras.meses .rotulo{font-size:10.5px} }
 .cid-legenda{font-size:12.5px;color:#8FA0AA;margin:10px 0 0}
 .cid-dica{position:absolute;z-index:5;background:#E8EEF0;color:#111B22;font-size:13px;font-weight:700;padding:5px 9px;border-radius:8px;pointer-events:none;white-space:nowrap}
@@ -336,9 +336,9 @@ div.barra{cursor:default}
 .cid-tipos b{font-weight:800}
 .cid-tipos i{grid-column:1/-1;height:6px;background:#FFD84D;border-radius:0 4px 4px 0;opacity:.8}
 #seg-aviso,#fogo-aviso{margin:14px 0 6px}
-.barra .rotulo{height:34px;box-sizing:border-box}
+.barras .barra .rotulo{height:34px;box-sizing:border-box}
 .barras.meses .rotulo{height:24px}
-.barra{display:grid;grid-template-rows:1fr auto;justify-items:center}
-.barra .area{width:100%;height:100%;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
-.barra{justify-items:stretch;flex:1 1 0}
+.barras .barra{display:grid;grid-template-rows:1fr auto;justify-items:center}
+.barras .barra .area{width:100%;height:100%;min-height:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.barras .barra{justify-items:stretch;flex:1 1 0}
 .cid-grafico h3{margin-bottom:22px}
