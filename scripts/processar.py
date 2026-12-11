@@ -32,6 +32,8 @@ def main():
     publicado = sys.argv[3] if len(sys.argv) > 3 else None
 
     hoje = time.strftime("%Y-%m-%d")
+    caminho_ajustes = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ajustes.json")
+    ajustes = json.load(open(caminho_ajustes, encoding="utf-8"))["parlamentares"] if os.path.exists(caminho_ajustes) else {}
     legs = carregar(pasta, "legislaturas")
     leg = [l for l in legs if l["data_inicio"] <= hoje <= l["data_fim"]][0]
 
@@ -112,16 +114,17 @@ def main():
     for m in mandatos:
         p = parl[m["parlamentar"]]
         pid = p["id"]
-        inicio = m["data_inicio_mandato"] or leg["data_inicio"]
-        fim = min(m["data_fim_mandato"] or leg["data_fim"], hoje)
+        aj = ajustes.get(str(pid), {})
+        inicio = aj.get("inicio") or m["data_inicio_mandato"] or leg["data_inicio"]
+        fim = min(aj.get("fim") or m["data_fim_mandato"] or leg["data_fim"], hoje)
         no_periodo = [s for s in com_presenca if inicio <= s["data_inicio"] <= fim]
         presente_em = [s for s in com_presenca if pid in presentes[s["id"]]]
         sem = [s for s in no_periodo if pid not in presentes[s["id"]]]
 
         motivos = []
-        if not p.get("ativo"):
+        if not p.get("ativo") and not aj.get("fim"):
             motivos.append("não consta como em exercício no sistema da Câmara")
-        if m.get("tipo_afastamento") and p.get("ativo"):
+        if m.get("tipo_afastamento") and p.get("ativo") and not aj.get("inicio"):
             motivos.append("o período no cargo informado pelo sistema tem alteração registrada")
         flags = [pid in presentes[s["id"]] for s in no_periodo]
         if flags and (not any(flags[:SEQUENCIA_SUSPEITA]) or not any(flags[-SEQUENCIA_SUSPEITA:])):
@@ -146,6 +149,12 @@ def main():
             "telefone_gabinete": p.get("telefone") or "",
             "email": p.get("email") or "",
             "link": f"{SAPL}/parlamentar/{pid}",
+            "selo": aj.get("selo", ""),
+            "nota": aj.get("nota", ""),
+            "nota_votos": aj.get("nota_votos", ""),
+            "fonte": aj.get("fonte", ""),
+            "fonte_nome": aj.get("fonte_nome", ""),
+            "inicio_ajustado": aj.get("inicio", ""),
             "cargos_mesa": [{"ano": ano, "cargo": c["cargo"]} for ano in anos_leg
                             for c in mesa_por_ano.get(ano, []) if c["parlamentar"] == pid],
             "presenca": {

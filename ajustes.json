@@ -1,0 +1,22 @@
+{
+  "_leia": "Fatos que o sistema da Câmara não registra direito. Cada ajuste precisa de fonte pública. O site mostra a nota e o link.",
+  "parlamentares": {
+    "15": {
+      "selo": "Presidente da Câmara",
+      "nota_votos": "Como presidente, Matheus Paccini conduz as sessões. Em geral, quem preside não vota nas votações comuns: só vota para desempatar ou nos casos previstos no Regimento Interno. Por isso o sistema registra \"não votou\" em quase todas as votações. Isso não é ausência.",
+      "fonte": "https://sapl.alfenas.mg.leg.br/mesa-diretora/",
+      "fonte_nome": "mesa diretora no sistema da Câmara"
+    },
+    "22": {
+      "nota": "Faleceu em maio de 2026, durante o mandato. A vaga foi assumida por Marina Gissi.",
+      "fonte": "https://www.itatiaia.com.br/suldeminas/morre-o-vereador-de-alfenas-jose-batista-neto-o-ze-batista-aos-72-anos/",
+      "fonte_nome": "Itatiaia"
+    },
+    "24": {
+      "inicio": "2026-07-15",
+      "nota": "Tomou posse em 15/07/2026, em sessão extraordinária, na vaga de Zé Batista.",
+      "fonte": "https://noticias-do-brasil.news/politica/camaras-municipais/terceira-suplente-assume-na-cmara-de-alfenas.html",
+      "fonte_nome": "notícia da posse"
+    }
+  }
+}

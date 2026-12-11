@@ -104,6 +104,8 @@
   .caixas b{display:block;font-size:20px;font-weight:900}
   .caixas span{font-size:12.5px;color:var(--muted)}
   .nota{font-size:12.5px;color:var(--muted);margin:6px 0 0}
+  .explica{background:#FFF8E1;border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.5;margin:0 0 12px;color:#3A2F10}
+  .caixas + .explica{margin:10px 0 0}
   .titulo-bloco{font-size:13px;font-weight:700;color:var(--muted);margin:18px 0 8px}
   .lista-tipos{list-style:none;margin:6px 0 0;padding:0}
   .lista-tipos button{width:100%;display:grid;grid-template-columns:12px 1fr auto 12px;gap:10px;align-items:center;background:none;border:0;padding:7px 2px;cursor:pointer;text-align:left;border-radius:8px}
@@ -315,12 +317,11 @@ function crachas(){
 
 function cracha(f){
   const i = D.fichas.indexOf(f) % PASTEIS.length, p = f.presenca, v = f.votos;
-  const presidente = f.cargos_mesa.some(c => c.cargo === "Presidente");
   let pres;
   if(p.periodo_confiavel && p.sessoes_no_periodo){
     const pct = Math.round(100 * p.presente / p.sessoes_no_periodo);
     const sem = p.sem_presenca.length;
-    pres = `<div class="presenca">${anel(pct, TINTAS[i])}<div><p><b>${n(p.presente)} de ${n(p.sessoes_no_periodo)}</b> sessões com presença</p>
+    pres = `<div class="presenca">${anel(pct, TINTAS[i])}<div><p><b>${n(p.presente)} de ${n(p.sessoes_no_periodo)}</b> sessões com presença${f.inicio_ajustado ? ` desde a posse em ${dataBR(f.inicio_ajustado)}` : ""}</p>
       <small>${sem ? `<button class="linkbtn" data-acao="sem" data-id="${f.id}">${sem} sem presença registrada</button>` : "presença em todas as sessões"}</small></div></div>`;
   } else {
     pres = `<div class="presenca"><div><p><b>Presença registrada em ${n(p.presente)} sessões</b></p>
@@ -332,15 +333,16 @@ function cracha(f){
     <div class="cab" style="background:${PASTEIS[i]}">
       <div class="pessoa"><div class="avatar" style="color:${TINTAS[i]}" aria-hidden="true">${esc(iniciais(f.nome))}</div>
         <div><h3>${esc(f.nome)}</h3><small>${esc(f.nome_completo)}</small></div></div>
-      <div class="selos">${f.partido ? `<span class="selo">${esc(f.partido)}</span>` : ""}${f.em_exercicio ? '<span class="selo claro">Em exercício</span>' : '<span class="selo fora">Fora de exercício</span>'}</div>
+      <div class="selos">${f.partido ? `<span class="selo">${esc(f.partido)}</span>` : ""}${f.selo ? `<span class="selo claro">${esc(f.selo)}</span>` : ""}${f.em_exercicio ? '<span class="selo claro">Em exercício</span>' : '<span class="selo fora">Fora de exercício</span>'}</div>
     </div>
     <div class="corpo">
+      ${f.nota ? `<div class="explica">${esc(f.nota)}${f.fonte ? ` <a href="${f.fonte}" target="_blank" rel="noopener">Fonte: ${esc(f.fonte_nome || "link")}</a>` : ""}</div>` : ""}
       ${pres}
       <div class="caixas">
         <div><b>${n(v.votou)}</b><span>votações em que votou</span></div>
-        <div><b>${n(v.nao_votou)}</b><span>vezes que não votou</span></div>
+        <div><b>${n(v.nao_votou)}</b><span>${f.nota_votos ? "vezes sem voto, presidindo" : "vezes que não votou"}</span></div>
       </div>
-      ${v.nao_votou && presidente ? `<p class="nota">Foi presidente da Câmara (mesa diretora cadastrada no sistema). Quem preside conduz a sessão; confira no Regimento Interno quando o presidente vota.</p>` : ""}
+      ${f.nota_votos ? `<div class="explica"><b>Por que tantos "não votou"?</b> ${esc(f.nota_votos)}</div>` : ""}
       <p class="titulo-bloco">O que propôs desde a posse (${n(total)})</p>
       <div class="barra" aria-hidden="true">${mats.map(([t,ids]) => `<i style="flex:${ids.length};background:${cor(t)}"></i>`).join("")}</div>
       <ul class="lista-tipos">${mats.map(([t,ids]) => `<li><button data-acao="tipo" data-id="${f.id}" data-t="${t}"><i style="background:${cor(t)}"></i><span>${esc(PLURAL[t] || t)}</span><b>${n(ids.length)}</b><span class="seta">›</span></button></li>`).join("") || "<li>Nenhuma proposta</li>"}</ul>
@@ -380,7 +382,7 @@ function metodo(){
   const itens = [
     ["Presença", `Conta a presença registrada em cada sessão. Foram ${n(s.total)} sessões desde a posse; ${s.sem_lancamento.length ? `${s.sem_lancamento.length} ficaram de fora porque o sistema não registrou a presença de ninguém nelas.` : "todas têm presença registrada."}`],
     ["Sem registro não é falta", `O sistema tem um campo para justificar ausências, mas ${D.justificativas_registradas === 0 ? "nenhuma justificativa está registrada nele" : n(D.justificativas_registradas) + " estão registradas"}. Por isso mostramos "sem presença registrada", e não "falta".`],
-    ["Quem entrou ou saiu no meio", "Cada vereador é contado a partir de quando assumiu. Quando o período no cargo informado pelo sistema não combina com os registros, mostramos só o número de presenças, sem porcentagem."],
+    ["Quem entrou ou saiu no meio", "Cada vereador é contado a partir de quando assumiu. Quando o sistema não informa o período certo, usamos uma notícia pública como fonte e mostramos o link no crachá. Sem fonte, mostramos só o número de presenças, sem porcentagem."],
     ["Votos", `Mostramos em quantas votações cada um votou e quantas vezes o sistema registra "não votou", sem separar sim e não. São ${n(D.votacoes.total)} votações desde a posse. O motivo de "não votou" não é informado. ${mesa}`],
     ["Propostas", "Usamos a classificação oficial da Câmara. Uma proposta com mais de um autor conta para cada um. O texto aparece exatamente como está no sistema."],
     ["Pedido não é obra feita", "Uma indicação é um pedido. O sistema da Câmara não informa se a Prefeitura atendeu."],
