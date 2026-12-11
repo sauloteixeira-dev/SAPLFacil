@@ -44,8 +44,8 @@ h2{font-size:clamp(30px,4.6vw,42px);font-weight:900;letter-spacing:-.03em;line-h
 .painel{border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:16px;box-shadow:0 1px 0 var(--line)}
 @media (max-width:560px){.painel{padding:14px}}
 .painel-topo{display:flex;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.painel-topo b{font-size:clamp(40px,7vw,64px);font-weight:900;letter-spacing:-.04em;line-height:.9;color:var(--brand)}
-.painel-topo span{max-width:34ch;padding-bottom:4px}
+.painel-topo > b{font-size:clamp(40px,7vw,64px);font-weight:900;letter-spacing:-.04em;line-height:.9;color:var(--brand)}
+.painel-topo > span{max-width:34ch;padding-bottom:4px}
 .prop{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:10px}
 .prop .bolinha{width:12px;height:12px;border-radius:50%;margin-top:7px}
 .prop p{margin:0;font-weight:600}
