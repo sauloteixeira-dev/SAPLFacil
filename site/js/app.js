@@ -1,4 +1,6 @@
 // Alfenas em Dados: carrega dados.json e monta a página
+const CORRECAO = "https://tally.so/r/o9AyjX";   // formulário de pedido de correção
+const CORRECOES = [];   // correções já feitas: {data:"dd/mm/aaaa", texto:"o que mudou"}
 
 const SAPL = "https://sapl.alfenas.mg.leg.br";
 const PLURAL = {IND:"Indicações",REQ:"Requerimentos",MOC:"Moções",PLO:"Projetos de lei",PLC:"Projetos de lei complementar",PDL:"Projetos de decreto legislativo",PR:"Projetos de resolução",PELO:"Emendas à Lei Orgânica",EME:"Emendas",SUBE:"Subemendas",SUBS:"Substitutivos",RESP:"Respostas",MSG:"Mensagens",VETO:"Vetos"};
@@ -268,7 +270,8 @@ function cracha(f){
       <p class="titulo-bloco">O que propôs desde a posse (${n(total)})</p>
       <div class="barra" aria-hidden="true">${mats.map(([t,ids]) => `<i style="flex:${ids.length};background:${cor(t)}"></i>`).join("")}</div>
       <ul class="lista-tipos">${mats.map(([t,ids]) => `<li><button data-acao="tipo" data-id="${f.id}" data-t="${t}"><i style="background:${cor(t)}"></i><span>${esc(PLURAL[t] || t)}</span><b>${n(ids.length)}</b><span class="seta">›</span></button></li>`).join("") || "<li>Nenhuma proposta</li>"}</ul>
-      <div class="rodape-cracha"><a href="${f.link}" target="_blank" rel="noopener">Ficha oficial na Câmara, com foto e contato ↗</a></div>
+      <div class="rodape-cracha"><a href="${f.link}" target="_blank" rel="noopener">Ficha oficial na Câmara, com foto e contato ↗</a>
+        <a class="pedir-correcao" href="${CORRECAO}?sobre=${encodeURIComponent("Crachá de " + f.nome)}" target="_blank" rel="noopener">Pedir correção</a></div>
     </div>
   </article>`;
 }
@@ -357,7 +360,8 @@ function metodo(){
     ["Acidentes", "Dados abertos da Sejusp-MG, tirados dos boletins de ocorrência (REDS). Só entram acidentes com vítima registrados pela polícia. Juntamos as vítimas de cada ocorrência num ponto e não mostramos nenhum dado pessoal. Os pontos com mais acidentes contam tudo num raio de 100 metros. O arquivo oficial não informa se era moto ou carro."],
     ["Pedido não é obra feita", "Uma indicação é um pedido. O sistema da Câmara não informa se a Prefeitura atendeu."],
     ["Só esta legislatura", `Os dados começam na posse dos eleitos em 2024, em ${dataBR(D.legislatura.inicio)}. O robô consulta o sistema duas vezes por dia e não publica se a coleta vier incompleta.`],
-    ["Achou um erro?", `Abra a ficha oficial pelo link do crachá e compare. Se a Câmara corrigir o registro, o número daqui muda na atualização seguinte. <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Avise aqui</a>.`],
+    ["Achou um erro?", `Use o botão <a href="${CORRECAO}?sobre=Geral" target="_blank" rel="noopener">Pedir correção</a>, que também está em cada crachá. Se o erro for do site, a correção sai em até 7 dias. Se o dado estiver assim no sistema da Câmara, o site mantém o registro oficial e acrescenta uma nota dizendo que ele foi contestado.`],
+    ["Correções feitas", CORRECOES.length ? CORRECOES.map(c => `${c.data}: ${esc(c.texto)}`).join("<br>") : "Nenhuma até agora."],
   ];
   $("metodo-lista").innerHTML = itens.map(([t,x]) => `<div><strong>${t}</strong>${x}</div>`).join("");
 }
