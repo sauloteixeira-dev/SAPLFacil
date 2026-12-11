@@ -1,3 +1,4 @@
+[hidden]{display:none!important}
 /* SAPL Fácil: estilos do site */
 
 :root{
@@ -123,7 +124,7 @@ dialog::backdrop{background:rgba(17,27,34,.55)}
 .falha{background:#FFF1D6;color:#6B4600;border-radius:12px;padding:14px}
 
 /* resumo da cidade: quem mais propôs, o que mais aparece, bairros */
-.resumo-cidade{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:6px 0 22px}
+.resumo-cidade{display:grid;grid-template-columns:repeat(var(--cols,3),1fr);gap:28px;margin:6px 0 22px}
 @media (max-width:860px){.resumo-cidade{grid-template-columns:1fr;gap:22px}}
 .resumo-cidade h3{font-size:14px;font-weight:800;color:var(--muted);margin:0 0 10px}
 .ranking{list-style:none;margin:0;padding:0}

@@ -108,40 +108,54 @@ function linhaRanking(acao, chave, nome, extra, qtd, max, cor){
     <span class="barrinha"><i style="width:${Math.max(3, Math.round(100 * qtd / max))}%;background:${cor}"></i></span></button></li>`;
 }
 
-function resumoCidade(){
+function resumoCidade(autorSel){
   const r = D.resumo; if(!r) return "";
-  const quem = r.quem.slice(0,5), maxQ = quem[0] ? quem[0].total : 1;
-  const temas = r.temas.slice(0,5), maxT = temas[0] ? temas[0].ids.length : 1;
-  const bairros = r.bairros.slice(0,5), maxB = bairros[0] ? bairros[0].ids.length : 1;
-  const comBairro = r.total_indicacoes - r.so_referencia.length - r.sem_bairro.length - r.cidade_toda.length;
-  return `<div><h3>Quem mais propôs</h3><ul class="ranking">${quem.map(q => linhaRanking("quem", q.id, q.nome, q.partido, q.total, maxQ, "var(--brand)")).join("")}</ul>
-      <p class="rodape-col">Conta quantidade, não qualidade: uma indicação para trocar lâmpada conta igual a um projeto de lei. Os outros ${D.fichas.length - quem.length} estão nos crachás, mais abaixo.</p></div>
-    <div><h3>O que mais aparece nos pedidos</h3><ul class="ranking">${temas.map((t,i) => linhaRanking("tema", t.nome, t.nome, "", t.ids.length, maxT, CORES_TEMA[i])).join("")}</ul>
-      <p class="rodape-col">Separado por palavras no texto das ${n(r.total_indicacoes)} indicações, então pode errar. Uma indicação pode estar em mais de um tema. <button class="linkbtn" data-acao="semtema">${n(r.sem_tema.length)} não se encaixam em nenhum</button>.</p></div>
-    <div><h3>Bairros mais citados</h3><ul class="ranking">${bairros.map(b => linhaRanking("bairro", b.nome, b.nome, "", b.ids.length, maxB, "#0B5FA5")).join("")}</ul>
-      <p class="rodape-col">Bairro escrito no texto ou achado pela rua no cadastro de CEP dos Correios. ${n(comBairro)} indicações têm bairro; <button class="linkbtn" data-acao="soref">${n(r.so_referencia.length)} só citam um ponto de referência</button>; <button class="linkbtn" data-acao="sembairro">${n(r.sem_bairro.length)} citam uma rua sem bairro identificado</button>; ${n(r.cidade_toda.length)} são para a cidade toda.</p></div>`;
+  const doAutor = ids => autorSel ? ids.filter(i => IDX[i] && IDX[i].autores.includes(autorSel)) : ids;
+  const temasF = r.temas.map(t => ({nome: t.nome, ids: doAutor(t.ids)})).filter(t => t.ids.length).sort((x,y) => y.ids.length - x.ids.length);
+  const bairrosF = r.bairros.map(b => ({nome: b.nome, ids: doAutor(b.ids)})).filter(b => b.ids.length).sort((x,y) => y.ids.length - x.ids.length || x.nome.localeCompare(y.nome, "pt"));
+  const semTema = doAutor(r.sem_tema), soRef = doAutor(r.so_referencia), semBairro = doAutor(r.sem_bairro), cidadeToda = doAutor(r.cidade_toda);
+  const totalInd = autorSel ? D.materias.filter(m => m.tipo === "IND" && m.autores.includes(autorSel)).length : r.total_indicacoes;
+  const comBairro = totalInd - soRef.length - semBairro.length - cidadeToda.length;
+  RESUMO_ATUAL = {temas: temasF, bairros: bairrosF, semTema, soRef, semBairro, autorSel};
+  const temas = temasF.slice(0,5), maxT = temas[0] ? temas[0].ids.length : 1;
+  const bairros = bairrosF.slice(0,5), maxB = bairros[0] ? bairros[0].ids.length : 1;
+  const de = autorSel ? ` de ${esc(autorSel)}` : "";
+  let quemCol = "";
+  if(!autorSel){
+    const quem = r.quem.slice(0,5), maxQ = quem[0] ? quem[0].total : 1;
+    quemCol = `<div><h3>Quem mais propôs</h3><ul class="ranking">${quem.map(q => linhaRanking("quem", q.id, q.nome, q.partido, q.total, maxQ, "var(--brand)")).join("")}</ul>
+      <p class="rodape-col">Conta quantidade, não qualidade: uma indicação para trocar lâmpada conta igual a um projeto de lei. Os outros ${D.fichas.length - quem.length} estão nos crachás, mais abaixo.</p></div>`;
+  }
+  $("resumo-cidade").style.setProperty("--cols", autorSel ? 2 : 3);
+  if(!totalInd) return `<p class="rodape-col">Nenhuma indicação${de} desde a posse.</p>`;
+  return quemCol + `<div><h3>O que mais aparece nos pedidos${de}</h3><ul class="ranking">${temas.map((t,i) => linhaRanking("tema", t.nome, t.nome, "", t.ids.length, maxT, CORES_TEMA[i])).join("") || "<li class='rodape-col'>Nenhum tema identificado.</li>"}</ul>
+      <p class="rodape-col">Separado por palavras no texto das ${n(totalInd)} indicações${de}, então pode errar. Uma indicação pode estar em mais de um tema.${semTema.length ? ` <button class="linkbtn" data-acao="semtema">${n(semTema.length)} não se encaixam em nenhum</button>.` : ""}</p></div>
+    <div><h3>Bairros mais citados${de}</h3><ul class="ranking">${bairros.map(b => linhaRanking("bairro", b.nome, b.nome, "", b.ids.length, maxB, "#0B5FA5")).join("") || "<li class='rodape-col'>Nenhum bairro identificado.</li>"}</ul>
+      <p class="rodape-col">Bairro escrito no texto ou achado pela rua no cadastro de CEP dos Correios. ${n(comBairro)} indicações têm bairro${soRef.length ? `; <button class="linkbtn" data-acao="soref">${n(soRef.length)} só citam um ponto de referência</button>` : ""}${semBairro.length ? `; <button class="linkbtn" data-acao="sembairro">${n(semBairro.length)} citam uma rua sem bairro identificado</button>` : ""}; ${n(cidadeToda.length)} são para a cidade toda.</p></div>`;
 }
+
+let RESUMO_ATUAL = null;
 
 function cliqueResumo(e){
   const b = e.target.closest("[data-acao]"); if(!b) return;
-  const r = D.resumo, porIds = ids => ids.map(i => IDX[i]).filter(Boolean);
-  const a = b.dataset.acao, k = b.dataset.chave;
+  const r = RESUMO_ATUAL, porIds = ids => ids.map(i => IDX[i]).filter(Boolean);
+  const a = b.dataset.acao, k = b.dataset.chave, de = r.autorSel ? ` de ${r.autorSel}` : "";
   if(a === "quem"){
     const f = D.fichas.find(x => x.id === +k);
     const ids = [...new Set(Object.values(f.materias).flat())].sort((x,y) => y - x);
     abrir(`Propostas de ${f.nome}`, `${n(ids.length)} desde a posse, de todos os tipos`, porIds(ids));
   } else if(a === "tema"){
     const t = r.temas.find(x => x.nome === k);
-    abrir(`Indicações: ${t.nome}`, `${n(t.ids.length)} indicações com palavras desse tema. A separação é automática e pode errar.`, porIds(t.ids));
+    abrir(`Indicações${de}: ${t.nome}`, `${n(t.ids.length)} indicações com palavras desse tema. A separação é automática e pode errar.`, porIds(t.ids));
   } else if(a === "bairro"){
     const x = r.bairros.find(y => y.nome === k);
-    abrir(`Indicações no bairro ${x.nome}`, `${n(x.ids.length)} indicações. Pedido não é obra feita.`, porIds(x.ids));
+    abrir(`Indicações${de} no bairro ${x.nome}`, `${n(x.ids.length)} indicações. Pedido não é obra feita.`, porIds(x.ids));
   } else if(a === "semtema"){
-    abrir("Indicações sem tema identificado", `${n(r.sem_tema.length)} indicações que não citam nenhuma das palavras dos temas.`, porIds(r.sem_tema));
+    abrir(`Indicações${de} sem tema identificado`, `${n(r.semTema.length)} indicações que não citam nenhuma das palavras dos temas.`, porIds(r.semTema));
   } else if(a === "soref"){
-    abrir("Indicações com só um ponto de referência", "O texto cita um lugar (escola, igreja, praça) mas não a rua ou o bairro.", porIds(r.so_referencia));
+    abrir(`Indicações${de} com só um ponto de referência`, "O texto cita um lugar (escola, igreja, praça) mas não a rua ou o bairro.", porIds(r.soRef));
   } else if(a === "sembairro"){
-    abrir("Indicações sem bairro identificado", "O texto cita uma rua, mas ela passa por vários bairros ou não foi achada no cadastro de CEP.", porIds(r.sem_bairro));
+    abrir(`Indicações${de} sem bairro identificado`, "O texto cita uma rua, mas ela passa por vários bairros ou não foi achada no cadastro de CEP.", porIds(r.semBairro));
   }
 }
 
@@ -151,11 +165,12 @@ function buscar(){
   const achados = D.materias.filter(m => (!tipo || m.tipo === tipo) && (!autor || m.autores.includes(autor)) && termos.every(t => m._t.includes(t)));
   $("qnum").textContent = n(achados.length);
   const oque = tipo ? (PLURAL[tipo] || tipo).toLowerCase() : "propostas";
-  const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : " para a <b>cidade inteira</b>";
+  const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : (autor ? "" : " para a <b>cidade inteira</b>");
   $("qtxt").innerHTML = `${oque}${onde}${autor ? ` de <b>${esc(autor)}</b>` : ""} desde a posse`;
-  const cidade = !termos.length && !autor && (tipo === "" || tipo === "IND");
-  $("resumo-cidade").hidden = !cidade; $("rotulo-lista").hidden = !cidade;
-  if(cidade && !$("resumo-cidade").dataset.ok){ $("resumo-cidade").innerHTML = resumoCidade(); $("resumo-cidade").dataset.ok = 1; }
+  const mostrarResumo = !termos.length && (tipo === "" || tipo === "IND");
+  $("resumo-cidade").hidden = !mostrarResumo; $("rotulo-lista").hidden = !mostrarResumo;
+  if(mostrarResumo && $("resumo-cidade").dataset.autor !== (autor || "*")){ $("resumo-cidade").innerHTML = resumoCidade(autor); $("resumo-cidade").dataset.autor = autor || "*"; }
+  $("rotulo-lista").textContent = autor ? `As propostas mais recentes de ${autor}` : "As propostas mais recentes da cidade";
   $("qres").innerHTML = achados.slice(0, limite).map(m => cartao(m, termos)).join("")
     || `<p>Nada encontrado. Tente só o nome do bairro, sem "rua" ou "bairro", ou escolha "Tudo".</p>`;
   $("qmais").hidden = achados.length <= limite;
