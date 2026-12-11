@@ -225,10 +225,10 @@ function buscar(){
     const f = D.fichas.find(x => x.nome === autor);
     const ini = f && (f.inicio_ajustado || (f.periodo_api || [])[0]);
     const data = ini ? ini.split("-").reverse().join("/") : "";
-    $("qtxt").innerHTML = `${Oque}${comBusca} ${apres} por: <b class="cidade">${esc(autor)}</b> desde a posse${data ? ` em ${data}` : ""}`;
+    $("qtxt").innerHTML = `${Oque}${comBusca} ${apres} por <b class="cidade">${esc(autor)}</b> desde a posse${data ? ` em ${data}` : ""}`;
   } else {
     const ini = D.legislatura && D.legislatura.inicio ? D.legislatura.inicio.split("-").reverse().join("/") : "";
-    $("qtxt").innerHTML = `${Oque}${comBusca} ${apres} para: <b class="cidade">Alfenas-MG</b> desde a posse${ini ? ` em ${ini}` : ""}`;
+    $("qtxt").innerHTML = `${Oque}${comBusca} ${apres} para <b class="cidade">Alfenas-MG</b> desde a posse${ini ? ` em ${ini}` : ""}`;
   }
   const mostrarResumo = !termos.length && (tipo === "" || tipo === "IND");
   $("resumo-cidade").hidden = !mostrarResumo; $("rotulo-lista").hidden = !mostrarResumo;
