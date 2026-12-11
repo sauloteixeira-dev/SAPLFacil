@@ -203,6 +203,21 @@
 ]
 },
 {
+"rua": "Rua Ana Nery",
+"tema": "Trânsito e sinalização",
+"vezes": 4,
+"bairro": "Centro",
+"vereadores": 3,
+"de": "2025-04-14",
+"ate": "2026-12-11",
+"ids": [
+6854,
+5976,
+4667,
+4025
+]
+},
+{
 "rua": "Rua Cedros",
 "tema": "Asfalto e buracos",
 "vezes": 4,
@@ -520,16 +535,16 @@
 },
 {
 "rua": "Rua Ana Nery",
-"tema": "Trânsito e sinalização",
+"tema": "Asfalto e buracos",
 "vezes": 3,
-"bairro": "Centro",
+"bairro": "",
 "vereadores": 2,
-"de": "2025-04-14",
-"ate": "2026-06-03",
+"de": "2025-10-31",
+"ate": "2026-12-11",
 "ids": [
-5976,
-4667,
-4025
+6854,
+5645,
+5066
 ]
 },
 {
@@ -804,49 +819,49 @@
 "id": 18,
 "nome": "Gilmar Costa",
 "partido": "PL",
-"total": 323
+"total": 324
 },
 {
 "id": 9,
 "nome": "Márcio Dunga",
 "partido": "UNIÃO",
-"total": 285
+"total": 286
 },
 {
 "id": 19,
 "nome": "Thalles Gomes",
 "partido": "PSDB",
-"total": 255
+"total": 258
 },
 {
 "id": 1,
 "nome": "Braz da Máquina",
 "partido": "REP",
-"total": 254
+"total": 255
 },
 {
 "id": 15,
 "nome": "Matheus Paccini",
 "partido": "PDT",
-"total": 233
+"total": 234
 },
 {
 "id": 17,
 "nome": "Rodolfo Inácio",
 "partido": "PT",
-"total": 226
+"total": 229
 },
 {
 "id": 16,
 "nome": "Jefferson Guigui",
 "partido": "DC",
-"total": 210
+"total": 212
 },
 {
 "id": 23,
 "nome": "Ednilson",
 "partido": "NOVO",
-"total": 207
+"total": 208
 },
 {
 "id": 20,
@@ -858,13 +873,13 @@
 "id": 11,
 "nome": "Ratinho",
 "partido": "PP",
-"total": 175
+"total": 176
 },
 {
 "id": 21,
 "nome": "Idalina do Santa Rita",
 "partido": "PL",
-"total": 167
+"total": 168
 },
 {
 "id": 22,
@@ -876,7 +891,7 @@
 "id": 24,
 "nome": "Marina Gissi",
 "partido": "PT",
-"total": 52
+"total": 56
 },
 {
 "id": 14,
@@ -1232,7 +1247,9 @@
 6802,
 6804,
 6836,
-6838
+6838,
+6853,
+6857
 ]
 },
 {
@@ -1524,7 +1541,10 @@
 6832,
 6836,
 6841,
-6842
+6842,
+6846,
+6855,
+6857
 ]
 },
 {
@@ -2041,7 +2061,10 @@
 6747,
 6786,
 6838,
-6843
+6843,
+6854,
+6857,
+6862
 ]
 },
 {
@@ -2286,7 +2309,8 @@
 6779,
 6780,
 6790,
-6797
+6797,
+6854
 ]
 },
 {
@@ -2631,7 +2655,8 @@
 6788,
 6838,
 6841,
-6843
+6843,
+6859
 ]
 },
 {
@@ -3267,9 +3292,12 @@
 6806,
 6831,
 6833,
-6837
+6837,
+6845,
+6847,
+6856
 ],
-"total_indicacoes": 1849,
+"total_indicacoes": 1859,
 "bairros": [
 {
 "nome": "Vila Formosa",
@@ -3331,7 +3359,8 @@
 6514,
 6596,
 6619,
-6713
+6713,
+6853
 ]
 },
 {
@@ -3777,7 +3806,8 @@
 6283,
 6400,
 6515,
-6634
+6634,
+6857
 ]
 },
 {
@@ -4041,6 +4071,21 @@
 ]
 },
 {
+"nome": "Residencial São Lucas",
+"ids": [
+3989,
+4561,
+4781,
+5036,
+6117,
+6217,
+6294,
+6394,
+6519,
+6853
+]
+},
+{
 "nome": "Jardim Nova América",
 "ids": [
 3883,
@@ -4052,20 +4097,6 @@
 6387,
 6736,
 6750
-]
-},
-{
-"nome": "Residencial São Lucas",
-"ids": [
-3989,
-4561,
-4781,
-5036,
-6117,
-6217,
-6294,
-6394,
-6519
 ]
 },
 {
@@ -4352,6 +4383,14 @@
 ]
 },
 {
+"nome": "Residencial Itaparica",
+"ids": [
+4110,
+4802,
+6862
+]
+},
+{
 "nome": "Residencial Teixeira",
 "ids": [
 4051,
@@ -4451,13 +4490,6 @@
 ]
 },
 {
-"nome": "Residencial Itaparica",
-"ids": [
-4110,
-4802
-]
-},
-{
 "nome": "Residencial Jardim das Acácias",
 "ids": [
 5786,
@@ -4553,6 +4585,12 @@
 "nome": "Distrito Industrial de Alfenas.\r\nJustificativa",
 "ids": [
 3654
+]
+},
+{
+"nome": "Distrito Industrial.\n\nDiante",
+"ids": [
+6857
 ]
 },
 {
@@ -5111,7 +5149,8 @@
 6766,
 6786,
 6788,
-6790
+6790,
+6854
 ],
 "cidade_toda": [
 3600,
@@ -6013,14 +6052,20 @@
 6836,
 6837,
 6838,
-6842
+6842,
+6845,
+6846,
+6847,
+6855,
+6856,
+6859
 ],
 "como": {
-"texto": 634,
+"texto": 636,
 "rua": 72,
-"número": 38
+"número": 39
 },
-"ruas_consultadas": 316
+"ruas_consultadas": 317
 },
 "prefeitura": {
 "nomes": [
@@ -6028,6 +6073,7 @@
 ],
 "materias": {
 "MSG": [
+6860,
 6810,
 6782,
 6774,
@@ -6130,6 +6176,7 @@
 3897
 ],
 "PLO": [
+6861,
 6812,
 6776,
 6775,
@@ -6574,9 +6621,9 @@
 ]
 }
 },
-"gerado_em": "2026-12-11T02:28:24-0300",
+"gerado_em": "2026-12-11T10:56:24-0300",
 "coleta": {
-"coletado_em": "2026-12-11T00:21:22-0300"
+"coletado_em": "2026-12-11T10:56:20-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6803,6 +6850,7 @@
 },
 "materias": {
 "IND": [
+6857,
 6833,
 6803,
 6780,
@@ -7357,7 +7405,6 @@
 "materias": {
 "IND": [
 6842,
-6841,
 6838,
 6800,
 6747,
@@ -7489,6 +7536,7 @@
 3627
 ],
 "REQ": [
+6858,
 6693,
 6627,
 6513,
@@ -7559,6 +7607,7 @@
 4630
 ],
 "PDL": [
+6848,
 6840,
 6839,
 6834,
@@ -7625,6 +7674,7 @@
 "materias": {
 "IND": [
 6843,
+6841,
 6787,
 6786,
 6743,
@@ -8074,6 +8124,7 @@
 3619
 ],
 "IND": [
+6831,
 6790,
 6788,
 6720,
@@ -8242,6 +8293,8 @@
 },
 "materias": {
 "IND": [
+6854,
+6853,
 6784,
 6766,
 6758,
@@ -8505,6 +8558,7 @@
 },
 "materias": {
 "IND": [
+6831,
 6799,
 6763,
 6762,
@@ -8562,6 +8616,9 @@
 6375
 ],
 "PDL": [
+6852,
+6850,
+6849,
 6730,
 6665,
 6663
@@ -8611,6 +8668,7 @@
 },
 "materias": {
 "IND": [
+6831,
 6685,
 6684,
 6647,
@@ -8897,6 +8955,7 @@
 },
 "materias": {
 "IND": [
+6862,
 6837,
 6836,
 6804,
@@ -9246,6 +9305,7 @@
 },
 "materias": {
 "IND": [
+6856,
 6832,
 6831,
 6781,
@@ -9479,6 +9539,9 @@
 },
 "materias": {
 "IND": [
+6847,
+6846,
+6845,
 6802,
 6795,
 6794,
@@ -9815,6 +9878,8 @@
 3621
 ],
 "IND": [
+6859,
+6855,
 6806,
 6805,
 6767,
@@ -9994,6 +10059,7 @@
 3682
 ],
 "PDL": [
+6851,
 6760,
 6706,
 6504,
@@ -10259,6 +10325,228 @@
 ],
 "materias": [
 {
+"id": 6862,
+"tipo": "IND",
+"numero": 910,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Indica ao Excelentíssimo Senhor Prefeito Municipal que sejam tomadas as providências necessárias, junto ao setor competente, para a realização de serviços de manutenção e recuperação da pavimentação asfáltica na Rua Barão de Alfenas, nº 1299, ao lado do Churrasquinho da Lúcia.\n\nJustificativa:\nA presente indicação atende à solicitação de moradores e usuários da via, tendo em vista que o asfalto no referido trecho apresenta intenso desgaste, com diversas rachaduras e deterioração, situação que vem se agravando a cada dia.\nAs condições atuais da pavimentação podem comprometer a segurança de motoristas, motociclistas, ciclistas e pedestres, tornando necessária a realização de reparos para evitar que os danos aumentem e garantir melhores condições de tráfego no local.\nDiante do exposto, solicita-se atenção do setor responsável para que sejam realizados os serviços necessários o mais breve possível.",
+"autores": [
+"Márcio Dunga"
+],
+"local": {
+"bairros": [
+"Residencial Itaparica"
+],
+"como": "número",
+"rua": "Rua Barão de Alfenas"
+}
+},
+{
+"id": 6861,
+"tipo": "PLO",
+"numero": 94,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Altera a Lei Municipal nº 4.595, de 11 de março de 2015 que institui Zonas Especiais de Interesse Social – ZEIS II e III no âmbito do Município de Alfenas e dá outras providências.",
+"autores": [
+"Fábio Marques Florêncio"
+]
+},
+{
+"id": 6860,
+"tipo": "MSG",
+"numero": 57,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Encaminha Projeto de Lei que autoriza a alteração da Lei Municipal nº 4.595, de 11 de março de 2015 que institui Zonas Especiais de Interesse Social – ZEIS II e III no âmbito do Município de Alfenas e dá outras providências.",
+"autores": [
+"Fábio Marques Florêncio"
+]
+},
+{
+"id": 6859,
+"tipo": "IND",
+"numero": 909,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Elaboração de plano operacional de resposta rápida a alagamentos e ocorrências decorrentes de chuvas intensas no Município de Alfenas.",
+"autores": [
+"Thalles Gomes"
+]
+},
+{
+"id": 6858,
+"tipo": "REQ",
+"numero": 113,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Requeiro, nos termos regimentais, ao Executivo Municipal,  informações ao Poder Executivo sobre os valores devidos pelo Município de Alfenas ao Hospital Universitário Alzira Velano (HUAV), acompanhadas dos documentos que as comprovem.\nInformações solicitadas\n1.  Confirmação da dívida. A Prefeitura Municipal de Alfenas confirma a existência de valores devidos ao HUAV, referentes a serviços prestados de 2023 a 2026, no montante de R$ 8.617.199,47 apontado pelo hospital? Caso não confirme o valor total, qual é o montante que o Município reconhece, segmento por segmento e ano por ano, e quais os motivos de cada divergência?\n2.  Forma de acerto. Como e quando o Município pretende quitar esses valores? Pede-se informar se já existe proposta ou acordo de pagamento com o hospital, o cronograma previsto, a dotação orçamentária que será usada e se há previsão desses valores na Lei Orçamentária de 2027.\n.........",
+"autores": [
+"Ednilson"
+]
+},
+{
+"id": 6857,
+"tipo": "IND",
+"numero": 908,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Assunto: Solicita a realização de mutirão de limpeza geral e operação tapa-buracos no Distrito Industrial de Alfenas/ MG.\nSenhor Presidente,\n\nO Vereador que esta subscreve, no uso de suas atribuições legais e regimentais, indica ao Excelentíssimo Senhor Prefeito Municipal que, por meio dos setores competentes, sejam tomadas as providências necessárias para a realização de um mutirão de limpeza geral no Distrito Industrial de Alfenas, contemplando as vias públicas, calçadas e áreas no entorno das empresas instaladas naquela localidade, bem como a realização de serviços de operação tapa-buracos nas ruas que apresentam problemas na pavimentação.\nJustificativa: A presente indicação tem como objetivo melhorar as condições de limpeza, conservação e infraestrutura do Distrito Industrial de Alfenas, tendo em vista a necessidade de manutenção adequada daquele importante espaço de desenvolvimento econômico do município.\n\nO local concentra diversas empresas, além de possuir circulação diária de funcionários, empresários, fornecedores e veículos de transporte de mercadorias. Entretanto, a falta de uma limpeza mais abrangente e a existência de buracos em determinados trechos das vias têm causado transtornos e prejudicado as condições de segurança e mobilidade.\n\nDessa forma, solicitamos que seja realizado um mutirão de limpeza, com retirada de entulhos, mato, resíduos e demais materiais acumulados nas vias públicas e no entorno das empresas, além dos reparos necessários na pavimentação, por meio da operação tapa-buracos.\n\nA medida contribuirá para oferecer melhores condições de trabalho, circulação e segurança, além de proporcionar um ambiente mais limpo, organizado e adequado às empresas e aos trabalhadores que utilizam diariamente o Distrito Industrial.\n\nDiante do exposto, conto com a atenção do Poder Executivo para o atendimento desta importante reivindicação.",
+"autores": [
+"Braz da Máquina"
+],
+"local": {
+"bairros": [
+"Distrito Industrial",
+"Distrito Industrial.\n\nDiante"
+],
+"como": "texto"
+}
+},
+{
+"id": 6856,
+"tipo": "IND",
+"numero": 907,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Solicitação da disponibilização de motoristas municipais para o transporte das Folias de Reis na zona rural e urbana na cidade de Alfenas MG.",
+"autores": [
+"Ratinho"
+]
+},
+{
+"id": 6855,
+"tipo": "IND",
+"numero": 906,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Implantação de protocolo municipal de contingência para situações de indisponibilidade de medicamentos na rede pública de saúde.",
+"autores": [
+"Thalles Gomes"
+]
+},
+{
+"id": 6854,
+"tipo": "IND",
+"numero": 905,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Indica ao setor competente da Prefeitura Municipal a realização, com a maior brevidade possível, de serviços de recuperação da pavimentação asfáltica, por meio de operação tapa-buracos, na Rua Ana Nery, esquina com a Rua João Luís Alves, em razão da existência de um buraco de grandes proporções que vem causando transtornos aos motoristas, motociclistas, ciclistas e pedestres que transitam diariamente pelo local, comprometendo a segurança e a fluidez do trânsito, além de ocasionar riscos de acidentes e danos materiais aos veículos, gerando prejuízos à população.",
+"autores": [
+"Jefferson Guigui"
+],
+"local": {
+"rua": "Rua Ana Nery"
+}
+},
+{
+"id": 6853,
+"tipo": "IND",
+"numero": 904,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Indica ao setor competente da Prefeitura Municipal, em especial à Secretaria Municipal de Meio Ambiente, a realização de limpeza geral, capinação e retirada de mato das calçadas, nos bairros Vila Formosa, São Lucas, Residencial São Lucas e arredores, visando prevenir o aparecimento de animais peçonhentos, garantir a segurança dos pedestres e melhorar as condições de higiene e qualidade de vida da população.",
+"autores": [
+"Jefferson Guigui"
+],
+"local": {
+"bairros": [
+"Vila Formosa",
+"Residencial São Lucas"
+],
+"como": "texto"
+}
+},
+{
+"id": 6852,
+"tipo": "PDL",
+"numero": 67,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Concede Título de Cidadã Honorária à Professora Doutora Cláudia Tevfik Gomes.",
+"autores": [
+"Marina Gissi"
+]
+},
+{
+"id": 6851,
+"tipo": "PDL",
+"numero": 66,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Concede o Título de Cidadã Honorária do Município de Alfenas à Senhora Etiene Rocha, em reconhecimento aos relevantes serviços prestados à comunidade alfenense nas áreas de tecnologia, inovação, empreendedorismo e formação profissional.",
+"autores": [
+"Thalles Gomes"
+]
+},
+{
+"id": 6850,
+"tipo": "PDL",
+"numero": 65,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Concede Diploma de Honra ao Mérito à Excelentíssima Senhora Deputada Federal Dandara Tonantzin Silva Castro.",
+"autores": [
+"Marina Gissi"
+]
+},
+{
+"id": 6849,
+"tipo": "PDL",
+"numero": 64,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Concede Diploma de Honra ao Mérito à Sra. Tani Rose Ribeiro.",
+"autores": [
+"Marina Gissi"
+]
+},
+{
+"id": 6848,
+"tipo": "PDL",
+"numero": 63,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Concede Título de Cidadão Honorário ao Sr. Campanário, artisticamente conhecido como Campanário, em reconhecimento à sua relevante contribuição artística e cultural, à sua trajetória profissional e a valorização e divulgação do nome do Município de Alfenas no cenário musical brasileiro.",
+"autores": [
+"Ednilson"
+]
+},
+{
+"id": 6847,
+"tipo": "IND",
+"numero": 903,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Indica ao Poder Executivo Municipal a realização de manutenção das estradas, pontes e mata-burros da zona rural do município de Alfenas, visando garantir segurança e trafegabilidade à população.",
+"autores": [
+"Rodolfo Inácio"
+]
+},
+{
+"id": 6846,
+"tipo": "IND",
+"numero": 902,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Indica ao Poder Executivo Municipal o reforço do calendário de castrações, a ampliação do atendimento veterinário a animais em situação de abandono, a garantia de medicamentos e insumos e a intensificação da fiscalização de maus-tratos.",
+"autores": [
+"Rodolfo Inácio"
+]
+},
+{
+"id": 6845,
+"tipo": "IND",
+"numero": 901,
+"ano": 2026,
+"data": "2026-12-11",
+"ementa": "Indica ao Poder Executivo Municipal a fiscalização e a reparação das vias públicas danificadas após intervenções da Copasa, com fixação de prazo para a recomposição adequada do pavimento.",
+"autores": [
+"Rodolfo Inácio"
+]
+},
+{
 "id": 6789,
 "tipo": "RESP",
 "numero": 140,
@@ -10317,7 +10605,7 @@
 "data": "2026-12-10",
 "ementa": "O Vereador que esta subscreve, no uso de suas atribuições regimentais e legais, conferidas pela Lei Orgânica Municipal e pelo Regimento Interno desta Casa Legislativa, indica ao Chefe do Poder Executivo Municipal, por meio da Secretaria competente, que realize, com a devida urgência, a reiteração da Indicação nº 33/2026, que solicita providências para a canalização adequada da água de chuva proveniente do Almoxarifado Central, de forma a impedir que o volume de água escoe para a Rua Nabor Toledo Lopes, especialmente nas proximidades do número 1170.",
 "autores": [
-"Ednilson"
+"Gilmar Costa"
 ],
 "local": {
 "bairros": [
@@ -10333,7 +10621,7 @@
 "numero": 62,
 "ano": 2026,
 "data": "2026-12-10",
-"ementa": "Concede Título de Cidadão Honorário ao Sr. Paulo Henrique Bernardes.\nO povo do Município de Alfenas, por seus representantes na Câmara Municipal, aprova, e eu, Presidente, promulgo o seguinte Decreto Legislativo:\nArt. 1º Fica concedido o Título de Cidadão Honorário do Município de Alfenas ao Sr. Paulo Henrique Bernardes, em reconhecimento à sua trajetória de vida, dedicação profissional, contribuição à saúde pública e aos relevantes serviços prestados à comunidade alfenense.\nArt. 2º A honraria será concedida por iniciativa do Vereador Ednilson Francisco Neto e entregue ao homenageado em Sessão Solene da Câmara Municipal de Alfenas.\nArt. 3º Este Decreto Legislativo entra em vigor na data de sua publicação.",
+"ementa": "Concede Título de Cidadão Honorário ao Sr. Paulo Henrique Bernardes.",
 "autores": [
 "Ednilson"
 ]
@@ -10434,6 +10722,9 @@
 "data": "2026-12-09",
 "ementa": "Solicitação de análise e estudos para a doação de terreno ao Instituto Girassol para ampliação de suas atividades e projetos no Município de Alfenas-MG.",
 "autores": [
+"Idalina do Santa Rita",
+"Marina Gissi",
+"Matheus Paccini",
 "Ratinho"
 ]
 },
