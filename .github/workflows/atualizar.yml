@@ -1,13 +1,14 @@
 name: Atualizar dados e publicar
 
 on:
-  schedule:
-    # 06:17 e 18:17 no horário de Brasília (09:17 e 21:17 UTC)
-    - cron: "17 9 * * *"
-    - cron: "17 21 * * *"
+  # PAUSADO: publicação só manual (aba Actions > Run workflow) até o site ser liberado.
+  # Para voltar a publicar sozinho, descomente as linhas abaixo.
+  # schedule:
+  #   - cron: "17 9 * * *"
+  #   - cron: "17 21 * * *"
+  # push:
+  #   branches: [main]
   workflow_dispatch: {}
-  push:
-    branches: [main]
 
 permissions:
   contents: read
