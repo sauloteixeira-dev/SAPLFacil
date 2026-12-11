@@ -152,6 +152,7 @@ def main():
             "selo": aj.get("selo", ""),
             "nota": aj.get("nota", ""),
             "nota_votos": aj.get("nota_votos", ""),
+            "ocultar_votos": bool(aj.get("ocultar_votos")),
             "fonte": aj.get("fonte", ""),
             "fonte_nome": aj.get("fonte_nome", ""),
             "inicio_ajustado": aj.get("inicio", ""),

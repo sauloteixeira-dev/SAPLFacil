@@ -3,9 +3,9 @@
   "parlamentares": {
     "15": {
       "selo": "Presidente da Câmara",
-      "nota_votos": "Como presidente, Matheus Paccini conduz as sessões. Em geral, quem preside não vota nas votações comuns: só vota para desempatar ou nos casos previstos no Regimento Interno. Por isso o sistema registra \"não votou\" em quase todas as votações. Isso não é ausência.",
       "fonte": "https://sapl.alfenas.mg.leg.br/mesa-diretora/",
-      "fonte_nome": "mesa diretora no sistema da Câmara"
+      "fonte_nome": "mesa diretora no sistema da Câmara",
+      "ocultar_votos": true
     },
     "24": {
       "inicio": "2026-07-15",
