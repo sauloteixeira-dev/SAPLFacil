@@ -280,3 +280,16 @@ html{scroll-padding-top:64px}
 @media (max-width:640px){ .menu-marca{display:inline} .menu-in{gap:14px} .menu-links{mask-image:none} }
 .rodape-cracha{display:flex;flex-direction:column;gap:6px}
 .pedir-correcao{font-weight:600;font-size:13.5px;color:var(--muted)!important}
+/* lista de pontos críticos: no computador fica da altura do mapa; "ver mais" abre o resto */
+@media (min-width:861px){
+  .acid-grade{align-items:stretch}
+  .acid-lista{position:relative;min-height:0}
+  .acid-lista:not(.aberta) .acid-lista-in{position:absolute;inset:0;overflow:hidden}
+}
+.acid-lista li[hidden]{display:none}
+.acid-mais{width:100%;background:transparent;border:1px solid #FFD84D;color:#FFD84D;border-radius:12px;padding:10px 12px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.acid-mais:hover{background:#FFD84D;color:#111B22}
+.acid-vazio{color:#A9B8C1;font-size:14px;padding:8px 0}
+.acid-lista .acid-mais{display:block;text-align:center;background:transparent;border:1px solid #FFD84D;color:#FFD84D;margin:0}
+.acid-lista .acid-mais:hover{background:#FFD84D;color:#111B22}
+#acid-aviso{margin:14px 0 18px}

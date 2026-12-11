@@ -84,14 +84,14 @@ def distancia(a, b):
     return 6371000 * math.hypot(dlat, dlon)
 
 
-def pontos_criticos(ocs, quantos=10):
+def pontos_criticos(ocs, quantos=30, minimo=3):
     """Escolhe, um por vez, o ponto com mais acidentes num raio de 100 m, sem repetir a mesma área."""
     pts = [(o["lat"], o["lon"]) for o in ocs if o["lat"] is not None]
     vizinhos = [[j for j, q in enumerate(pts) if distancia(p, q) <= RAIO_M] for p in pts]
     usados, criticos = set(), []
     for i in sorted(range(len(pts)), key=lambda k: -len(vizinhos[k])):
         grupo = [j for j in vizinhos[i] if j not in usados]
-        if len(grupo) < 3 or i in usados:
+        if len(grupo) < minimo or i in usados:
             continue
         usados.update(vizinhos[i])
         lat = sum(pts[j][0] for j in grupo) / len(grupo)
@@ -103,7 +103,11 @@ def pontos_criticos(ocs, quantos=10):
 
 
 def nome_do_lugar(lat, lon, cache):
-    chave = f"{lat:.4f},{lon:.4f}"
+    chave_antiga = f"{lat:.4f},{lon:.4f}"
+    if chave_antiga in cache:
+        return cache[chave_antiga]
+    # grade de uns 100 m: pontos críticos vizinhos (de filtros diferentes) reaproveitam o mesmo nome
+    chave = f"g{round(lat*900)/900:.5f},{round(lon*900)/900:.5f}"
     if chave in cache:
         return cache[chave]
     try:
@@ -117,6 +121,7 @@ def nome_do_lugar(lat, lon, cache):
         time.sleep(1.2)  # regra de uso do OpenStreetMap: no máximo 1 consulta por segundo
     except Exception as e:
         print(f"aviso: sem nome de rua para {chave}: {e}")
+        time.sleep(5)  # o OpenStreetMap pediu calma: espera antes da próxima
         return {"rua": "", "bairro": ""}
     return cache[chave]
 
@@ -154,18 +159,29 @@ def main():
 
     com_local = [o for o in todas if o["lat"] is not None]
     cache = json.load(open(CACHE_LUGARES, encoding="utf-8")) if os.path.exists(CACHE_LUGARES) else {}
-    criticos = []
-    for c in pontos_criticos(com_local):
-        grupo = [com_local[j] for j in c["idx"]]
-        lugar = nome_do_lugar(c["lat"], c["lon"], cache)
-        criticos.append({
-            "lat": c["lat"], "lon": c["lon"], "rua": lugar["rua"], "bairro": lugar["bairro"],
-            "acidentes": len(grupo), "vitimas": sum(o["vitimas"] for o in grupo),
-            "fatais": sum(1 for o in grupo if o["grav"] == 4),
-            "graves": sum(1 for o in grupo if o["grav"] == 3),
-            "atropelamentos": sum(1 for o in grupo if o["pedestre"]),
-        })
-    criticos.sort(key=lambda c: (-c["acidentes"], -c["vitimas"]))
+    def resumo_criticos(ocs, minimo):
+        lista = []
+        for c in pontos_criticos(ocs, minimo=minimo):
+            grupo = [ocs[j] for j in c["idx"]]
+            lugar = nome_do_lugar(c["lat"], c["lon"], cache)
+            lista.append({
+                "lat": c["lat"], "lon": c["lon"], "rua": lugar["rua"], "bairro": lugar["bairro"],
+                "acidentes": len(grupo), "vitimas": sum(o["vitimas"] for o in grupo),
+                "fatais": sum(1 for o in grupo if o["grav"] == 4),
+                "graves": sum(1 for o in grupo if o["grav"] == 3),
+                "atropelamentos": sum(1 for o in grupo if o["pedestre"]),
+            })
+        lista.sort(key=lambda c: (-c["acidentes"], -c["vitimas"]))
+        return lista
+
+    # uma lista de pontos críticos para cada combinação de ano e filtro do mapa
+    filtros = {"todos": lambda o: True, "pedestre": lambda o: o["pedestre"], "grave": lambda o: o["grav"] >= 3}
+    criticos = {}
+    for ano in ["todos"] + [str(a) for a in urls]:
+        for nome_f, f in filtros.items():
+            ocs = [o for o in com_local if (ano == "todos" or str(o["ano"]) == ano) and f(o)]
+            criticos[f"{ano}|{nome_f}"] = resumo_criticos(ocs, 3 if nome_f == "todos" else 2)
+            json.dump(cache, open(CACHE_LUGARES, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     os.makedirs(os.path.dirname(CACHE_LUGARES), exist_ok=True)
     json.dump(cache, open(CACHE_LUGARES, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 
@@ -181,7 +197,7 @@ def main():
         "criticos": criticos,
     }
     json.dump(dados, open(saida, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(f"ok: {len(com_local)} pontos no mapa, {len(criticos)} pontos críticos")
+    print(f"ok: {len(com_local)} pontos no mapa, {sum(len(v) for v in criticos.values())} pontos críticos em {len(criticos)} combinações")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,7 @@
 {
 "fonte": "Sejusp-MG, dados abertos: Vítimas de Acidente de Trânsito (REDS)",
 "fonte_url": "https://dados.mg.gov.br/dataset/sejusp_vitimas_acidentes_transito",
-"coletado_em": "2026-12-11T10:39:39-0300",
+"coletado_em": "2026-12-11T15:22:24-0300",
 "anos": [
 2024,
 2025,
@@ -8093,7 +8093,8 @@
 0
 ]
 ],
-"criticos": [
+"criticos": {
+"todos|todos": [
 {
 "lat": -21.4259,
 "lon": -45.9488,
@@ -8183,6 +8184,28 @@
 "atropelamentos": 1
 },
 {
+"lat": -21.42373,
+"lon": -45.97256,
+"rua": "Avenida Jovino Fernandes Salles",
+"bairro": "Jardim Alvorada",
+"acidentes": 11,
+"vitimas": 16,
+"fatais": 1,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.4161,
+"lon": -45.94733,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 11,
+"vitimas": 15,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 1
+},
+{
 "lat": -21.43195,
 "lon": -45.94888,
 "rua": "Rua Martins Alfenas",
@@ -8194,6 +8217,50 @@
 "atropelamentos": 1
 },
 {
+"lat": -21.45108,
+"lon": -45.94076,
+"rua": "BR-491",
+"bairro": "Residencial Montserrat",
+"acidentes": 10,
+"vitimas": 16,
+"fatais": 2,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.42082,
+"lon": -45.94693,
+"rua": "Avenida Governador Valadares",
+"bairro": "Centro",
+"acidentes": 10,
+"vitimas": 14,
+"fatais": 0,
+"graves": 3,
+"atropelamentos": 1
+},
+{
+"lat": -21.41937,
+"lon": -45.95942,
+"rua": "Rua Victório Bruzadelli",
+"bairro": "Morada do Sol",
+"acidentes": 10,
+"vitimas": 12,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.4376,
+"lon": -45.94537,
+"rua": "Rua Américo Totti",
+"bairro": "Campinho",
+"acidentes": 10,
+"vitimas": 12,
+"fatais": 1,
+"graves": 0,
+"atropelamentos": 0
+},
+{
 "lat": -21.42399,
 "lon": -45.96948,
 "rua": "Avenida Jovino Fernandes Salles",
@@ -8203,6 +8270,1370 @@
 "fatais": 0,
 "graves": 0,
 "atropelamentos": 0
+},
+{
+"lat": -21.43175,
+"lon": -45.9468,
+"rua": "Rua João Luis Alves",
+"bairro": "Centro",
+"acidentes": 9,
+"vitimas": 11,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.43192,
+"lon": -45.9437,
+"rua": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Formosa",
+"acidentes": 9,
+"vitimas": 11,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42547,
+"lon": -45.94301,
+"rua": "Avenida Lincoln Westin da Silveira",
+"bairro": "Centro",
+"acidentes": 9,
+"vitimas": 10,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 1
+},
+{
+"lat": -21.41236,
+"lon": -45.94739,
+"rua": "Avenida Machado de Assis",
+"bairro": "Jardim São Carlos",
+"acidentes": 9,
+"vitimas": 10,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.43306,
+"lon": -45.9487,
+"rua": "Rua Gabriel Moura Leite",
+"bairro": "Centro",
+"acidentes": 8,
+"vitimas": 11,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.42535,
+"lon": -45.96047,
+"rua": "Avenida Jovino Fernandes Salles",
+"bairro": "Jardim Boa Esperança",
+"acidentes": 8,
+"vitimas": 10,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.41527,
+"lon": -45.94384,
+"rua": "Rua Bejamin Constant",
+"bairro": "Jardim São Carlos",
+"acidentes": 8,
+"vitimas": 9,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+},
+{
+"lat": -21.425,
+"lon": -45.94744,
+"rua": "",
+"bairro": "Centro",
+"acidentes": 7,
+"vitimas": 8,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 3
+},
+{
+"lat": -21.41756,
+"lon": -45.94724,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 5,
+"vitimas": 6,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.43887,
+"lon": -45.94847,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Cruz Preta",
+"acidentes": 4,
+"vitimas": 6,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 1
+},
+{
+"lat": -21.42839,
+"lon": -45.94512,
+"rua": "Rua Gaspar Lopes",
+"bairro": "Centro",
+"acidentes": 4,
+"vitimas": 6,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42402,
+"lon": -45.97079,
+"rua": "Rua Padre Cornélio Hans",
+"bairro": "Jardim Alvorada",
+"acidentes": 4,
+"vitimas": 5,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.44057,
+"lon": -45.94875,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Cruz Preta",
+"acidentes": 4,
+"vitimas": 5,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42466,
+"lon": -45.9485,
+"rua": "",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+}
+],
+"todos|pedestre": [
+{
+"lat": -21.4286,
+"lon": -45.94656,
+"rua": "Rua Gaspar Lopes",
+"bairro": "Centro",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+},
+{
+"lat": -21.42162,
+"lon": -45.97249,
+"rua": "Rua Dalva Inês de Carvalho",
+"bairro": "Jardim Alvorada",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+},
+{
+"lat": -21.41421,
+"lon": -45.94733,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 2,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+},
+{
+"lat": -21.43682,
+"lon": -45.94848,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Centro",
+"acidentes": 2,
+"vitimas": 3,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 2
+},
+{
+"lat": -21.42527,
+"lon": -45.94859,
+"rua": "",
+"bairro": "Centro",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+},
+{
+"lat": -21.41579,
+"lon": -45.94369,
+"rua": "Rua Bejamin Constant",
+"bairro": "Jardim São Carlos",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+},
+{
+"lat": -21.42446,
+"lon": -45.94755,
+"rua": "",
+"bairro": "Centro",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+}
+],
+"todos|grave": [
+{
+"lat": -21.36462,
+"lon": -45.93248,
+"rua": "Rua João Ribeiro",
+"bairro": "Gaspar Lopes",
+"acidentes": 3,
+"vitimas": 10,
+"fatais": 1,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.37056,
+"lon": -45.89986,
+"rua": "Rodovia Perimetral Leste",
+"bairro": "",
+"acidentes": 3,
+"vitimas": 6,
+"fatais": 1,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.42065,
+"lon": -45.94697,
+"rua": "Avenida Governador Valadares",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 5,
+"fatais": 0,
+"graves": 3,
+"atropelamentos": 0
+},
+{
+"lat": -21.36913,
+"lon": -45.93611,
+"rua": "Rodovia João Alves Campos",
+"bairro": "Gaspar Lopes",
+"acidentes": 3,
+"vitimas": 5,
+"fatais": 0,
+"graves": 3,
+"atropelamentos": 0
+},
+{
+"lat": -21.45108,
+"lon": -45.94076,
+"rua": "BR-491",
+"bairro": "Residencial Montserrat",
+"acidentes": 3,
+"vitimas": 5,
+"fatais": 2,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.38651,
+"lon": -45.93991,
+"rua": "BR-369",
+"bairro": "Gaspar Lopes",
+"acidentes": 2,
+"vitimas": 6,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.46903,
+"lon": -45.91948,
+"rua": "BR-491",
+"bairro": "",
+"acidentes": 2,
+"vitimas": 5,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.40668,
+"lon": -45.94367,
+"rua": "Rua Porto Seguro",
+"bairro": "Residencial Itaparica",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.44419,
+"lon": -45.95257,
+"rua": "Rua Tocantins",
+"bairro": "Vila Teixeira",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.45285,
+"lon": -45.94813,
+"rua": "Avenida Mário Barbosa Vieira",
+"bairro": "Loteamento Trevo",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.4319,
+"lon": -45.94854,
+"rua": "Rua Presidente Artur Bernardes",
+"bairro": "Centro",
+"acidentes": 2,
+"vitimas": 3,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.39995,
+"lon": -45.9471,
+"rua": "Rua Tiago Barbosa Paes",
+"bairro": "Jardim Primavera",
+"acidentes": 2,
+"vitimas": 3,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 1
+},
+{
+"lat": -21.43941,
+"lon": -45.94853,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Cruz Preta",
+"acidentes": 2,
+"vitimas": 3,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.40622,
+"lon": -45.94495,
+"rua": "Rua Afranio Peixoto",
+"bairro": "Jardim São Carlos",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.3228,
+"lon": -45.85556,
+"rua": "Rodovia João Alves Campos",
+"bairro": "Gaspar Lopes",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 2,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.43172,
+"lon": -46.12754,
+"rua": "MGC-491",
+"bairro": "",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.45965,
+"lon": -45.94556,
+"rua": "Rodovia Deputado Sebastião Navarro Vieira",
+"bairro": "Loteamento Trevo",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 2,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.44591,
+"lon": -46.01917,
+"rua": "BR-491",
+"bairro": "",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.40448,
+"lon": -45.94448,
+"rua": "Rua Bejamin Constant",
+"bairro": "Residencial Itaparica",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.44244,
+"lon": -45.96252,
+"rua": "BR-491",
+"bairro": "Residencial Vale Verde",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.43742,
+"lon": -45.94713,
+"rua": "Rua Américo Totti",
+"bairro": "Campinho",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 1
+}
+],
+"2024|todos": [
+{
+"lat": -21.42573,
+"lon": -45.94871,
+"rua": "",
+"bairro": "Centro",
+"acidentes": 10,
+"vitimas": 11,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 1
+},
+{
+"lat": -21.41888,
+"lon": -45.947,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 8,
+"vitimas": 10,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.37056,
+"lon": -45.89986,
+"rua": "Rodovia Perimetral Leste",
+"bairro": "",
+"acidentes": 7,
+"vitimas": 12,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.46903,
+"lon": -45.91948,
+"rua": "BR-491",
+"bairro": "",
+"acidentes": 6,
+"vitimas": 11,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.43194,
+"lon": -45.94886,
+"rua": "Rua Presidente Artur Bernardes",
+"bairro": "Centro",
+"acidentes": 6,
+"vitimas": 6,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.44098,
+"lon": -45.94871,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Cruz Preta",
+"acidentes": 6,
+"vitimas": 6,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.42393,
+"lon": -45.96886,
+"rua": "Avenida Jovino Fernandes Salles",
+"bairro": "Jardim Alvorada",
+"acidentes": 6,
+"vitimas": 6,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.4284,
+"lon": -45.94679,
+"rua": "Rua Gaspar Lopes",
+"bairro": "Centro",
+"acidentes": 5,
+"vitimas": 9,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 3
+},
+{
+"lat": -21.43176,
+"lon": -45.94673,
+"rua": "Rua João Luis Alves",
+"bairro": "Centro",
+"acidentes": 5,
+"vitimas": 7,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.41582,
+"lon": -45.94732,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 5,
+"vitimas": 6,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.4376,
+"lon": -45.94526,
+"rua": "Rua Américo Totti",
+"bairro": "Campinho",
+"acidentes": 5,
+"vitimas": 6,
+"fatais": 1,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.31259,
+"lon": -45.85162,
+"rua": "Rodovia João Alves Campos",
+"bairro": "Gaspar Lopes",
+"acidentes": 4,
+"vitimas": 9,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.45108,
+"lon": -45.94076,
+"rua": "BR-491",
+"bairro": "Residencial Montserrat",
+"acidentes": 4,
+"vitimas": 7,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.418,
+"lon": -45.96224,
+"rua": "Avenida Henrique Munhoz Garcia",
+"bairro": "Jardim Boa Esperança",
+"acidentes": 4,
+"vitimas": 6,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42542,
+"lon": -45.96058,
+"rua": "Rua Adolfo Engel",
+"bairro": "Jardim Boa Esperança",
+"acidentes": 4,
+"vitimas": 6,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.4233,
+"lon": -45.97345,
+"rua": "Avenida Jovino Fernandes Salles",
+"bairro": "Jardim Alvorada",
+"acidentes": 4,
+"vitimas": 6,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42517,
+"lon": -45.94731,
+"rua": "Rua Doutor Marcial Júnior",
+"bairro": "Centro",
+"acidentes": 4,
+"vitimas": 5,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 2
+},
+{
+"lat": -21.43796,
+"lon": -45.94855,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Cruz Preta",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 1
+},
+{
+"lat": -21.41978,
+"lon": -45.95928,
+"rua": "Rua Raquel Munhoz Leite",
+"bairro": "Jardim Boa Esperança",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42356,
+"lon": -45.96688,
+"rua": "Rua Padre Cornélio Hans",
+"bairro": "Jardim Alvorada",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 1
+},
+{
+"lat": -21.42988,
+"lon": -45.94343,
+"rua": "Avenida Lincoln Westin da Silveira",
+"bairro": "Bosque dos Ipês",
+"acidentes": 3,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.43682,
+"lon": -45.94852,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.44232,
+"lon": -45.94828,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Cruz Preta",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.41763,
+"lon": -45.94723,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42505,
+"lon": -45.96248,
+"rua": "Avenida Jovino Fernandes Salles",
+"bairro": "Jardim Boa Esperança",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42566,
+"lon": -45.95501,
+"rua": "Rua Padre Cornélio Hans",
+"bairro": "Aparecida",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42658,
+"lon": -45.95666,
+"rua": "Rua Don Silvério",
+"bairro": "Aparecida",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.43003,
+"lon": -45.94506,
+"rua": "Rua Tiradentes",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42547,
+"lon": -45.94328,
+"rua": "Avenida Lincoln Westin da Silveira",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42544,
+"lon": -45.94596,
+"rua": "Rua Alferes Domingos Vieira e Silva",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+}
+],
+"2024|pedestre": [
+{
+"lat": -21.4286,
+"lon": -45.94656,
+"rua": "Rua Gaspar Lopes",
+"bairro": "Centro",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+}
+],
+"2024|grave": [
+{
+"lat": -21.46903,
+"lon": -45.91948,
+"rua": "BR-491",
+"bairro": "",
+"acidentes": 2,
+"vitimas": 5,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.37056,
+"lon": -45.89986,
+"rua": "Rodovia Perimetral Leste",
+"bairro": "",
+"acidentes": 2,
+"vitimas": 5,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.43172,
+"lon": -46.12754,
+"rua": "MGC-491",
+"bairro": "",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+}
+],
+"2025|todos": [
+{
+"lat": -21.42623,
+"lon": -45.94876,
+"rua": "Rua Juscelino Barbosa",
+"bairro": "Centro",
+"acidentes": 8,
+"vitimas": 12,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42403,
+"lon": -45.96995,
+"rua": "Avenida Jovino Fernandes Salles",
+"bairro": "Jardim Alvorada",
+"acidentes": 7,
+"vitimas": 9,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.37056,
+"lon": -45.89986,
+"rua": "Rodovia Perimetral Leste",
+"bairro": "",
+"acidentes": 6,
+"vitimas": 9,
+"fatais": 1,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42804,
+"lon": -45.94598,
+"rua": "Rua Tiradentes",
+"bairro": "Centro",
+"acidentes": 6,
+"vitimas": 8,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42375,
+"lon": -45.96758,
+"rua": "Rua Anita Duarte Dias",
+"bairro": "Jardim Alvorada",
+"acidentes": 6,
+"vitimas": 8,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.43294,
+"lon": -45.94814,
+"rua": "Rua Gabriel Moura Leite",
+"bairro": "Centro",
+"acidentes": 6,
+"vitimas": 7,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42079,
+"lon": -45.94652,
+"rua": "Avenida Governador Valadares",
+"bairro": "Centro",
+"acidentes": 6,
+"vitimas": 7,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 1
+},
+{
+"lat": -21.36462,
+"lon": -45.93248,
+"rua": "Rua João Ribeiro",
+"bairro": "Gaspar Lopes",
+"acidentes": 5,
+"vitimas": 12,
+"fatais": 1,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.44158,
+"lon": -45.9484,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Cruz Preta",
+"acidentes": 5,
+"vitimas": 10,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42281,
+"lon": -45.9541,
+"rua": "Rua Antônio Fernandes Salles",
+"bairro": "Aparecida",
+"acidentes": 5,
+"vitimas": 7,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.41897,
+"lon": -45.96008,
+"rua": "Rua José Roberto Ferreira",
+"bairro": "Morada do Sol",
+"acidentes": 5,
+"vitimas": 7,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42381,
+"lon": -45.97245,
+"rua": "Avenida Jovino Fernandes Salles",
+"bairro": "Jardim Alvorada",
+"acidentes": 5,
+"vitimas": 6,
+"fatais": 1,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.44431,
+"lon": -45.95273,
+"rua": "Rua Tocantins",
+"bairro": "Vila Teixeira",
+"acidentes": 4,
+"vitimas": 7,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.44244,
+"lon": -45.96252,
+"rua": "BR-491",
+"bairro": "Residencial Vale Verde",
+"acidentes": 4,
+"vitimas": 7,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.43162,
+"lon": -45.94363,
+"rua": "Avenida Lincoln Westin da Silveira",
+"bairro": "Vila Formosa",
+"acidentes": 4,
+"vitimas": 6,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.45108,
+"lon": -45.94076,
+"rua": "BR-491",
+"bairro": "Residencial Montserrat",
+"acidentes": 4,
+"vitimas": 6,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.41718,
+"lon": -45.94732,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 4,
+"vitimas": 5,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.41236,
+"lon": -45.94739,
+"rua": "Avenida Machado de Assis",
+"bairro": "Jardim São Carlos",
+"acidentes": 4,
+"vitimas": 5,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.43762,
+"lon": -45.94533,
+"rua": "Rua Américo Totti",
+"bairro": "Campinho",
+"acidentes": 4,
+"vitimas": 5,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42476,
+"lon": -45.94858,
+"rua": "",
+"bairro": "Centro",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.40831,
+"lon": -45.9477,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42203,
+"lon": -45.98002,
+"rua": "Rua Oscar Niemeyer",
+"bairro": "Pinheirinho",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.44906,
+"lon": -45.94849,
+"rua": "Avenida Major Eli José Espíndola",
+"bairro": "Loteamento Trevo",
+"acidentes": 3,
+"vitimas": 10,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.41685,
+"lon": -45.9637,
+"rua": "Avenida Alberto Vieira Romão",
+"bairro": "Distrito Industrial",
+"acidentes": 3,
+"vitimas": 5,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42303,
+"lon": -45.94378,
+"rua": "Avenida Afonso Pena",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42843,
+"lon": -45.94313,
+"rua": "Avenida Lincoln Westin da Silveira",
+"bairro": "Estação",
+"acidentes": 3,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.43304,
+"lon": -45.94673,
+"rua": "Rua Gabriel Moura Leite",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42648,
+"lon": -45.94654,
+"rua": "Rua Juscelino Barbosa",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42543,
+"lon": -45.9569,
+"rua": "Rua Padre Cornélio Hans",
+"bairro": "Aparecida",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.42482,
+"lon": -45.94626,
+"rua": "Avenida São José",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+}
+],
+"2025|pedestre": [
+{
+"lat": -21.42162,
+"lon": -45.97249,
+"rua": "Rua Dalva Inês de Carvalho",
+"bairro": "Jardim Alvorada",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 2
+}
+],
+"2025|grave": [
+{
+"lat": -21.36462,
+"lon": -45.93248,
+"rua": "Rua João Ribeiro",
+"bairro": "Gaspar Lopes",
+"acidentes": 3,
+"vitimas": 10,
+"fatais": 1,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.44419,
+"lon": -45.95257,
+"rua": "Rua Tocantins",
+"bairro": "Vila Teixeira",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 1
+},
+{
+"lat": -21.36913,
+"lon": -45.93611,
+"rua": "Rodovia João Alves Campos",
+"bairro": "Gaspar Lopes",
+"acidentes": 2,
+"vitimas": 3,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+},
+{
+"lat": -21.45108,
+"lon": -45.94076,
+"rua": "BR-491",
+"bairro": "Residencial Montserrat",
+"acidentes": 2,
+"vitimas": 3,
+"fatais": 1,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.45965,
+"lon": -45.94556,
+"rua": "Rodovia Deputado Sebastião Navarro Vieira",
+"bairro": "Loteamento Trevo",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 2,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.44244,
+"lon": -45.96252,
+"rua": "BR-491",
+"bairro": "Residencial Vale Verde",
+"acidentes": 2,
+"vitimas": 2,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
+}
+],
+"2026|todos": [
+{
+"lat": -21.43713,
+"lon": -45.9485,
+"rua": "Avenida José Paulino da Costa",
+"bairro": "Centro",
+"acidentes": 4,
+"vitimas": 5,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.42827,
+"lon": -45.94534,
+"rua": "Rua Tiradentes",
+"bairro": "Centro",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.41937,
+"lon": -45.95907,
+"rua": "Rua Victório Bruzadelli",
+"bairro": "Morada do Sol",
+"acidentes": 4,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.36913,
+"lon": -45.93611,
+"rua": "Rodovia João Alves Campos",
+"bairro": "Gaspar Lopes",
+"acidentes": 3,
+"vitimas": 7,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.41571,
+"lon": -45.94723,
+"rua": "Avenida Governador Valadares",
+"bairro": "Jardim São Carlos",
+"acidentes": 3,
+"vitimas": 5,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+},
+{
+"lat": -21.43006,
+"lon": -45.94957,
+"rua": "Rua João Paulino Damasceno",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 4,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 0
+},
+{
+"lat": -21.4345,
+"lon": -45.94849,
+"rua": "Rua Presidente Artur Bernardes",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 1,
+"atropelamentos": 0
+},
+{
+"lat": -21.42478,
+"lon": -45.9476,
+"rua": "",
+"bairro": "Centro",
+"acidentes": 3,
+"vitimas": 3,
+"fatais": 0,
+"graves": 0,
+"atropelamentos": 1
+}
+],
+"2026|pedestre": [],
+"2026|grave": [
+{
+"lat": -21.45285,
+"lon": -45.94813,
+"rua": "Avenida Mário Barbosa Vieira",
+"bairro": "Loteamento Trevo",
+"acidentes": 2,
+"vitimas": 4,
+"fatais": 0,
+"graves": 2,
+"atropelamentos": 0
 }
 ]
+}
 }

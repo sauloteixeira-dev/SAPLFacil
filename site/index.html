@@ -94,6 +94,7 @@
       <p class="acid-sobre">Trânsito em Alfenas</p>
       <h2 id="acid-titulo">Onde acontecem os acidentes</h2>
       <p class="sub">Acidentes com vítima registrados pela polícia em Alfenas. Cada ponto do mapa é um boletim de ocorrência. Os mesmos locais aparecem de novo e de novo.</p>
+      <p class="alerta escuro mini" id="acid-aviso"><b>Os dados vêm da Sejusp-MG e podem estar atrasados.</b> O site busca todo dia, mas a Sejusp só publica os meses novos de tempos em tempos.</p>
       <div class="acid-anos" id="acid-anos" role="group" aria-label="Ano"></div>
       <div class="acid-numeros" id="acid-numeros"></div>
       <div class="acid-grade">
@@ -108,10 +109,13 @@
             <span><i style="background:#FF4D4D"></i>Morte</span><span><i style="background:#FF9F1C"></i>Ferido grave</span><span><i style="background:#FFD84D"></i>Ferido leve</span><span><i style="background:#9AA9B3"></i>Sem lesão ou não informado</span>
           </div>
         </div>
-        <div class="acid-lista">
-          <h3>Os pontos com mais acidentes</h3>
-          <p class="acid-lista-sub">Num raio de 100 metros, somando 2024 até hoje. Toque para ver no mapa.</p>
-          <ol id="acid-criticos"></ol>
+        <div class="acid-lista" id="acid-lista">
+          <div class="acid-lista-in">
+            <h3>Os pontos com mais acidentes</h3>
+            <p class="acid-lista-sub" id="acid-lista-sub">Num raio de 100 metros. Toque para ver no mapa.</p>
+            <ol id="acid-criticos"></ol>
+            <button class="acid-mais" id="acid-mais" hidden></button>
+          </div>
         </div>
       </div>
       <p class="acid-nota" id="acid-nota"></p>

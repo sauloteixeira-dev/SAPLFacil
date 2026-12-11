@@ -9,7 +9,45 @@
   const MESES_LONGOS = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
   const fmt = x => Number(x).toLocaleString("pt-BR");
   const $ = id => document.getElementById(id);
-  let A = null, mapa = null, camada = null, ano = "todos", filtro = "todos";
+  let A = null, mapa = null, camada = null, ano = "todos", filtro = "todos", aberta = false;
+  const TEXTO_FILTRO = {todos: "", pedestre: "Só atropelamentos. ", grave: "Só acidentes com morte ou ferido grave. "};
+
+  function criticosAtuais(){
+    if(Array.isArray(A.criticos)) return filtro === "todos" && ano === "todos" ? A.criticos : [];
+    return A.criticos[`${ano}|${filtro}`] || [];
+  }
+  function textoPeriodo(){ return ano === "todos" ? `de ${A.anos[0]} até hoje` : `em ${ano}`; }
+
+  function listar(){
+    const lista = criticosAtuais();
+    $("acid-lista-sub").textContent = `${TEXTO_FILTRO[filtro]}Num raio de 100 metros, ${textoPeriodo()}. Toque para ver no mapa.`;
+    $("acid-criticos").innerHTML = lista.length ? lista.map((c,i) => `<li><button data-i="${i}">
+        <span class="ac-num">${fmt(c.acidentes)}</span>
+        <span class="ac-txt"><b>${esc(c.rua || "Local sem nome no mapa")}</b>${c.bairro ? `<small>${esc(c.bairro)}</small>` : ""}
+        <small>${fmt(c.vitimas)} ${c.vitimas === 1 ? "vítima" : "vítimas"}${c.fatais ? `, ${c.fatais} ${c.fatais === 1 ? "morte" : "mortes"}` : ""}${c.atropelamentos ? `, ${c.atropelamentos} ${c.atropelamentos === 1 ? "atropelamento" : "atropelamentos"}` : ""}</small></span></button></li>`).join("")
+      : `<li class="acid-vazio">Nenhum local com acidentes repetidos nesse filtro.</li>`;
+    aberta = false; $("acid-lista").classList.remove("aberta");
+    ajustarLista();
+  }
+
+  // mostra só os itens que cabem na altura do mapa (ou 5 no celular); o botão abre o resto
+  function ajustarLista(){
+    const itens = [...$("acid-criticos").children].filter(li => !li.classList.contains("acid-vazio"));
+    const btn = $("acid-mais");
+    itens.forEach(li => li.hidden = false); btn.hidden = true;
+    if(aberta){ btn.hidden = itens.length <= 5; btn.textContent = "Mostrar menos"; return; }
+    let cabem;
+    if(window.innerWidth < 861) cabem = 5;
+    else {
+      btn.hidden = false; btn.textContent = "Ver mais";
+      const caixa = $("acid-lista").getBoundingClientRect(), limite = caixa.top + caixa.height - btn.offsetHeight - 8;
+      cabem = itens.filter(li => li.getBoundingClientRect().bottom <= limite).length;
+    }
+    if(cabem >= itens.length){ btn.hidden = true; return; }
+    itens.forEach((li, i) => li.hidden = i >= cabem);
+    btn.hidden = false;
+    btn.textContent = `Ver mais ${itens.length - cabem} ${itens.length - cabem === 1 ? "ponto" : "pontos"}`;
+  }
 
   function carregarScript(src){ return new Promise((ok, erro) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = erro; document.head.appendChild(s); }); }
   function carregarCss(href){ const l = document.createElement("link"); l.rel = "stylesheet"; l.href = href; document.head.appendChild(l); }
@@ -41,21 +79,23 @@
     $("acid-mapa").querySelector(".acid-carregando")?.remove();
     const pts = A.pontos.map(p => [p[0], p[1]]);
     // abre perto da cidade (onde estão os pontos críticos); dá para afastar e ver as rodovias
-    const foco = A.criticos.length ? A.criticos.map(c => [c.lat, c.lon]) : pts;
+    const crit0 = Array.isArray(A.criticos) ? A.criticos : (A.criticos["todos|todos"] || []);
+    const foco = crit0.length ? crit0.slice(0, 10).map(c => [c.lat, c.lon]) : pts;
     if(foco.length) mapa.fitBounds(L.latLngBounds(foco).pad(0.35));
     mapa.on("focus", () => mapa.scrollWheelZoom.enable());
 
-    $("acid-criticos").innerHTML = A.criticos.map((c,i) => `<li><button data-i="${i}">
-        <span class="ac-num">${fmt(c.acidentes)}</span>
-        <span class="ac-txt"><b>${esc(c.rua || "Local sem nome no mapa")}</b>${c.bairro ? `<small>${esc(c.bairro)}</small>` : ""}
-        <small>${fmt(c.vitimas)} vítimas${c.fatais ? `, ${c.fatais} ${c.fatais === 1 ? "morte" : "mortes"}` : ""}${c.atropelamentos ? `, ${c.atropelamentos} ${c.atropelamentos === 1 ? "atropelamento" : "atropelamentos"}` : ""}</small></span></button></li>`).join("");
     $("acid-criticos").onclick = e => {
       const b = e.target.closest("[data-i]"); if(!b) return;
-      const c = A.criticos[+b.dataset.i];
+      const c = criticosAtuais()[+b.dataset.i];
       mapa.flyTo([c.lat, c.lon], 17, {duration: 0.8});
-      L.popup().setLatLng([c.lat, c.lon]).setContent(`<b>${esc(c.rua || "Local sem nome no mapa")}</b><br>${fmt(c.acidentes)} acidentes com vítima num raio de 100 m, de 2024 até hoje`).openOn(mapa);
+      L.popup().setLatLng([c.lat, c.lon]).setContent(`<b>${esc(c.rua || "Local sem nome no mapa")}</b><br>${fmt(c.acidentes)} ${c.acidentes === 1 ? "acidente" : "acidentes"} com vítima num raio de 100 m, ${textoPeriodo()}`).openOn(mapa);
       if(window.innerWidth < 860) $("acid-mapa").scrollIntoView({behavior:"smooth", block:"center"});
     };
+    $("acid-mais").onclick = () => { aberta = !aberta; $("acid-lista").classList.toggle("aberta", aberta); ajustarLista();
+      if(!aberta) $("acid-lista").scrollIntoView({behavior:"smooth", block:"nearest"}); };
+    addEventListener("resize", ajustarLista);
+    const col = A.coletado_em ? new Date(A.coletado_em.replace(/([+-]\d\d)(\d\d)$/, "$1:$2")) : null;
+    $("acid-aviso").innerHTML = `<b>Os dados vêm da Sejusp-MG e podem estar atrasados.</b> Os registros publicados vão até ${MESES_LONGOS[tUlt.ultimo_mes - 1]} de ${ultimo}. O site confere todo dia${col && !isNaN(col) ? ` (última conferência em ${col.toLocaleDateString("pt-BR")} às ${col.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"})})` : ""}, mas os números só mudam quando a Sejusp publica meses novos.`;
     $("acid-nota").innerHTML = `<span class="alerta escuro"><b>Só acidentes com vítima registrados pela polícia.</b> Posição e nome da rua são aproximados. O arquivo não diz se era moto ou carro. Nenhum dado pessoal das vítimas aparece aqui.</span><span class="acid-fonte">Fonte: <a href="${A.fonte_url}" target="_blank" rel="noopener">${esc(A.fonte)}</a></span>`;
     desenhar();
   }
@@ -85,6 +125,7 @@
         .addTo(camada);
     });
     camada.addTo(mapa);
+    listar();
   }
 
   const obs = new IntersectionObserver(es => { if(es.some(e => e.isIntersecting)){ obs.disconnect(); iniciar(); } }, {rootMargin: "400px"});
