@@ -64,7 +64,7 @@ function iniciar(){
   $("tiles").onclick = e => { const b = e.target.closest(".tile"); if(b) irParaBusca(b.dataset.t); };
 
   $("chips").innerHTML = CHIPS.map(([k,t]) => `<button class="chip" data-t="${k}">${t}</button>`).join("")
-    + `<select id="qautor" aria-label="Vereador"><option value="">Qualquer vereador</option>${D.fichas.map(f => f.nome).sort((a,b)=>a.localeCompare(b,"pt")).map(x => `<option>${esc(x)}</option>`).join("")}</select>`;
+    + `<select id="qautor" aria-label="Vereador"><option value="">Todos os vereadores</option>${D.fichas.map(f => f.nome).sort((a,b)=>a.localeCompare(b,"pt")).map(x => `<option>${esc(x)}</option>`).join("")}</select>`;
   $("chips").onclick = e => { const b = e.target.closest(".chip"); if(!b) return; tipo = b.dataset.t; limite = 8; buscar(); };
   $("qautor").onchange = e => { autor = e.target.value; limite = 8; buscar(); };
   let tm; $("q").oninput = () => { clearTimeout(tm); tm = setTimeout(() => { limite = 8; buscar(); }, 120); };
@@ -214,10 +214,19 @@ function buscar(){
   $("qnum").textContent = n(achados.length);
   const oque = tipo ? (PLURAL[tipo] || tipo).toLowerCase() : "propostas";
   const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : (autor ? "" : " para <b>Alfenas-MG</b>");
-  // com um vereador escolhido, o nome aparece grande, no mesmo formato do número
-  $("qnome").hidden = !autor; $("qnome").textContent = autor || "";
-  $("qtxt").classList.toggle("abaixo", !!autor);
-  $("qtxt").innerHTML = `${oque}${onde}${autor ? (oque === "propostas" ? " apresentadas" : " apresentadas") : ""} desde a posse`;
+  // com um vereador escolhido: "80 Requerimentos apresentados por: Fulano desde a posse em 01/01/2025"
+  $("qnome").hidden = true;
+  $("qtxt").classList.toggle("autor", !!autor);
+  if(autor){
+    const f = D.fichas.find(x => x.nome === autor);
+    const ini = f && (f.inicio_ajustado || (f.periodo_api || [])[0]);
+    const data = ini ? ini.split("-").reverse().join("/") : "";
+    const fem = /(ões|as)$/.test(oque);
+    const Oque = oque.charAt(0).toUpperCase() + oque.slice(1);
+    $("qtxt").innerHTML = `${Oque}${onde} ${fem ? "apresentadas" : "apresentados"} por: <b>${esc(autor)}</b> desde a posse${data ? ` em ${data}` : ""}`;
+  } else {
+    $("qtxt").innerHTML = `${oque}${onde} desde a posse`;
+  }
   const mostrarResumo = !termos.length && (tipo === "" || tipo === "IND");
   $("resumo-cidade").hidden = !mostrarResumo; $("rotulo-lista").hidden = !mostrarResumo;
   if(mostrarResumo && $("resumo-cidade").dataset.autor !== (autor || "*")){ $("resumo-cidade").innerHTML = resumoCidade(autor); $("resumo-cidade").dataset.autor = autor || "*"; }
