@@ -18,7 +18,23 @@
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-<div class="w">
+<nav class="menu" id="menu" aria-label="Seções do site">
+  <div class="menu-in">
+    <a class="menu-marca" href="#topo">SAPL<span>Fácil</span></a>
+    <div class="menu-links">
+      <span class="menu-grupo">Câmara</span>
+      <a href="#busca">Sua rua</a>
+      <a href="#repetidos">Problemas repetidos</a>
+      <a href="#tipos">Propostas</a>
+      <a href="#vereadores">Vereadores</a>
+      <span class="menu-grupo">Cidade</span>
+      <a href="#acidentes">Acidentes</a>
+      <span class="menu-sep" aria-hidden="true"></span>
+      <a href="#metodo">Como funciona</a>
+    </div>
+  </div>
+</nav>
+<div class="w" id="topo">
   <header>
     <div class="topo-linha">
       <div class="pilula"><i></i><span id="pilula">Carregando dados da Câmara…</span></div>
@@ -29,9 +45,6 @@
     <h1 class="logo">SAPL<span>Fácil</span></h1>
     <p class="lema"><b>Câmara de Alfenas-MG.</b> O que cada vereador fez desde a posse, direto do sistema oficial.</p>
     <p class="faixa-indep">Projeto independente feito por morador, sem vínculo com a Câmara, a Prefeitura ou partidos. Cada número tem link para o registro oficial. <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Achou um erro? Avise.</a></p>
-    <nav class="atalhos" aria-label="Ir para">
-      <a href="#busca">Sua rua</a><a href="#repetidos">Problemas que não somem</a><a href="#acidentes">Acidentes</a><a href="#tipos">O que a Câmara apresentou</a><a href="#vereadores">Vereadores</a><a href="#metodo">De onde vêm os números</a>
-    </nav>
     <div class="tiles" id="tiles"></div>
     <p class="coleta" id="coleta"></p>
   </header>
@@ -64,6 +77,25 @@
     <button class="mais" id="repetidos-mais" hidden>Mostrar mais ruas</button>
   </section>
 
+
+  <section id="tipos">
+    <h2>O que a Câmara apresentou</h2>
+    <p class="sub" id="tipos-sub"></p>
+    <div class="barra" id="barra" aria-hidden="true"></div>
+    <div class="tipos" id="tipos-cards"></div>
+  </section>
+
+  <section id="vereadores">
+    <h2 id="ver-titulo">Os vereadores</h2>
+    <p class="sub">Toque nos números de cada crachá para ver a lista completa, com link para o site da Câmara.</p>
+    <div class="filtros">
+      <div><label for="vnome">Buscar por nome</label><input id="vnome" type="search" placeholder="Ex.: Braz, Idalina" autocomplete="off"></div>
+      <div><label for="vpartido">Partido</label><select id="vpartido"><option value="">Todos</option></select></div>
+    </div>
+    <p class="mostrando" id="mostrando"></p>
+    <div class="crachas" id="crachas"></div>
+  </section>
+
   <section id="acidentes" class="faixa-escura" aria-labelledby="acid-titulo">
     <div class="faixa-dentro">
       <p class="acid-sobre">Trânsito em Alfenas</p>
@@ -91,24 +123,6 @@
       </div>
       <p class="acid-nota" id="acid-nota"></p>
     </div>
-  </section>
-
-  <section id="tipos">
-    <h2>O que a Câmara apresentou</h2>
-    <p class="sub" id="tipos-sub"></p>
-    <div class="barra" id="barra" aria-hidden="true"></div>
-    <div class="tipos" id="tipos-cards"></div>
-  </section>
-
-  <section id="vereadores">
-    <h2 id="ver-titulo">Os vereadores</h2>
-    <p class="sub">Toque nos números de cada crachá para ver a lista completa, com link para o site da Câmara.</p>
-    <div class="filtros">
-      <div><label for="vnome">Buscar por nome</label><input id="vnome" type="search" placeholder="Ex.: Braz, Idalina" autocomplete="off"></div>
-      <div><label for="vpartido">Partido</label><select id="vpartido"><option value="">Todos</option></select></div>
-    </div>
-    <p class="mostrando" id="mostrando"></p>
-    <div class="crachas" id="crachas"></div>
   </section>
 
   <section id="metodo">

@@ -361,3 +361,26 @@ function metodo(){
   ];
   $("metodo-lista").innerHTML = itens.map(([t,x]) => `<div><strong>${t}</strong>${x}</div>`).join("");
 }
+
+// menu: marca a seção que está na tela (a última cujo topo já passou do menu)
+(function(){
+  const links = [...document.querySelectorAll(".menu-links a")];
+  const secs = links.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  if(!secs.length) return;
+  let atual = null, pendente = false;
+  function marcar(){
+    pendente = false;
+    let id = secs[0].id;
+    for(const s of secs){ if(s.getBoundingClientRect().top <= 90) id = s.id; }
+    if(innerHeight + scrollY >= document.documentElement.scrollHeight - 4) id = secs[secs.length-1].id;
+    if(id === atual) return; atual = id;
+    links.forEach(a => {
+      const on = a.getAttribute("href") === "#" + id;
+      a.classList.toggle("ativo", on);
+      if(on){ const box = a.parentElement, l = a.offsetLeft, r = l + a.offsetWidth;
+        if(l < box.scrollLeft || r > box.scrollLeft + box.clientWidth) box.scrollTo({left: l - 20, behavior: "smooth"}); }
+    });
+  }
+  addEventListener("scroll", () => { if(!pendente){ pendente = true; requestAnimationFrame(marcar); } }, {passive:true});
+  addEventListener("resize", marcar); marcar();
+})();
