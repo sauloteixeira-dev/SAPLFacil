@@ -272,9 +272,30 @@ function cracha(f){
 const ORDEM_PREF = ["PLO","PLC","VETO","MSG","RESP"];
 
 let limiteRep = 9;
+let temaRep = "";
+function graficoRepetidos(todos){
+  const por = {};
+  todos.forEach(r => { const t = por[r.tema] || (por[r.tema] = {pedidos:0, ruas:0}); t.pedidos += r.vezes; t.ruas++; });
+  const temas = Object.entries(por).sort((a,b) => b[1].pedidos - a[1].pedidos);
+  const max = temas[0][1].pedidos;
+  $("repetidos-grafico").innerHTML = `<h3>Que tipo de problema mais se repete</h3>
+    <p class="rodape-col">Pedidos repetidos somados por tipo. Toque em um tipo para ver só as ruas dele.</p>
+    <ul class="ranking">${temas.map(([nome, t]) => linhaRanking("reptema", nome, nome, `em ${t.ruas} ${t.ruas === 1 ? "rua" : "ruas"}`, t.pedidos, max, nome === temaRep || !temaRep ? "var(--brand)" : "var(--muted)")).join("")}</ul>
+    ${temaRep ? `<button class="linkbtn" data-acao="reptodos">Mostrar todos os tipos</button>` : ""}`;
+  $("repetidos-grafico").onclick = e => {
+    const b = e.target.closest("[data-acao]"); if(!b) return;
+    temaRep = b.dataset.acao === "reptema" && temaRep !== b.dataset.chave ? b.dataset.chave : "";
+    limiteRep = 9; repetidos();
+    $("repetidos-lista").scrollIntoView({behavior:"smooth", block:"start"});
+  };
+  $("repetidos-grafico").querySelectorAll("[data-acao=reptema]").forEach(b => b.setAttribute("aria-pressed", b.dataset.chave === temaRep));
+}
+
 function repetidos(){
-  const lista = (D.resumo && D.resumo.repetidos) || [];
-  if(!lista.length){ $("repetidos").hidden = true; return; }
+  const todos = (D.resumo && D.resumo.repetidos) || [];
+  if(!todos.length){ $("repetidos").hidden = true; return; }
+  graficoRepetidos(todos);
+  const lista = temaRep ? todos.filter(r => r.tema === temaRep) : todos;
   const mesAno2 = d => d ? `${MESES[+d.slice(5,7)-1]} ${d.slice(0,4)}` : "";
   $("repetidos-lista").innerHTML = lista.slice(0, limiteRep).map((r,i) => `<article class="rep">
       <div class="rep-num"><b>${n(r.vezes)}</b><span>vezes</span></div>
