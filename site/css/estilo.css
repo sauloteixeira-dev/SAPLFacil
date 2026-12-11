@@ -357,3 +357,6 @@ html{scroll-padding-top:64px}
 .anel small{font-size:10px;font-weight:800;margin-left:1px}
 .presenca .anel small{display:inline;color:inherit}
 .anel span{white-space:nowrap}
+/* balão do glossário legível nos dois temas: fundo na cor do texto, letra na cor do fundo */
+.termo:hover::after,.termo:focus::after{background:var(--ink);color:var(--bg);box-shadow:0 6px 18px rgba(0,0,0,.35)}
+[data-tema=escuro] .termo:focus{background:color-mix(in srgb, var(--brand) 22%, transparent)}
