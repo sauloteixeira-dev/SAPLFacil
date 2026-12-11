@@ -216,16 +216,19 @@ function buscar(){
   const onde = termos.length ? ` com “${esc($("q").value.trim())}”` : (autor ? "" : " para <b>Alfenas-MG</b>");
   // com um vereador escolhido: "80 Requerimentos apresentados por: Fulano desde a posse em 01/01/2025"
   $("qnome").hidden = true;
-  $("qtxt").classList.toggle("autor", !!autor);
+  $("qtxt").classList.add("autor");
+  const fem = /(ões|as)$/.test(oque);
+  const Oque = oque.charAt(0).toUpperCase() + oque.slice(1);
+  const apres = fem ? "apresentadas" : "apresentados";
+  const comBusca = termos.length ? ` com “${esc($("q").value.trim())}”` : "";
   if(autor){
     const f = D.fichas.find(x => x.nome === autor);
     const ini = f && (f.inicio_ajustado || (f.periodo_api || [])[0]);
     const data = ini ? ini.split("-").reverse().join("/") : "";
-    const fem = /(ões|as)$/.test(oque);
-    const Oque = oque.charAt(0).toUpperCase() + oque.slice(1);
-    $("qtxt").innerHTML = `${Oque}${onde} ${fem ? "apresentadas" : "apresentados"} por: <b>${esc(autor)}</b> desde a posse${data ? ` em ${data}` : ""}`;
+    $("qtxt").innerHTML = `${Oque}${comBusca} ${apres} por: <b>${esc(autor)}</b> desde a posse${data ? ` em ${data}` : ""}`;
   } else {
-    $("qtxt").innerHTML = `${oque}${onde} desde a posse`;
+    const ini = D.legislatura && D.legislatura.inicio ? D.legislatura.inicio.split("-").reverse().join("/") : "";
+    $("qtxt").innerHTML = `${Oque}${comBusca} ${apres} para: <b class="cidade">Alfenas-MG</b> desde a posse${ini ? ` em ${ini}` : ""}`;
   }
   const mostrarResumo = !termos.length && (tipo === "" || tipo === "IND");
   $("resumo-cidade").hidden = !mostrarResumo; $("rotulo-lista").hidden = !mostrarResumo;
