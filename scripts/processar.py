@@ -131,15 +131,7 @@ def main():
         fil = [f for f in filiacoes if f["parlamentar"] == pid and not f.get("data_desfiliacao")]
         partido = partidos.get(fil[-1]["partido"], {}).get("sigla", "") if fil else ""
 
-        vs = [v for v in votos_leg if v["parlamentar"] == pid]
-        cont = Counter(v["voto"] for v in vs)
-        nao_abst = []
-        for v in sorted(vs, key=lambda v: v["data_hora"]):
-            if v["voto"] in ("Não", "Abstenção"):
-                r = registros.get(v["votacao"], {})
-                nao_abst.append({"voto": v["voto"], "data": v["data_hora"][:10],
-                                 "descricao": limpar_votacao(r.get("__str__", "")),
-                                 "link": f"{SAPL}/materia/{r.get('materia')}" if r.get("materia") else ""})
+        cont = Counter(v["voto"] for v in votos_leg if v["parlamentar"] == pid)
 
         mats = {sig: sorted(ids, key=lambda i: -i) for sig, ids in mat_por_parl[pid].items()}
 
@@ -170,8 +162,9 @@ def main():
                 "sem_presenca": [{"data": s["data_inicio"], "sessao": s["__str__"],
                                   "link": f"{SAPL}/sessao/{s['id']}"} for s in sem] if confiavel else None,
             },
-            "votos": {k: cont.get(k, 0) for k in ("Sim", "Não", "Abstenção", "Não Votou")},
-            "votos_nao_abstencao": nao_abst,
+            # só participação: votou (sim, não ou abstenção) e "não votou"
+            "votos": {"votou": cont.get("Sim", 0) + cont.get("Não", 0) + cont.get("Abstenção", 0),
+                      "nao_votou": cont.get("Não Votou", 0)},
             "materias": mats,
         })
     fichas.sort(key=lambda f: (not f["em_exercicio"], f["nome"]))

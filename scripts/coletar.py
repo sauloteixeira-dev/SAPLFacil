@@ -1,4 +1,4 @@
-"""Coleta os dados brutos da API pública do SAPL da Câmara Municipal de Alfenas.
+"""Coleta os dados da legislatura atual da API pública do SAPL da Câmara Municipal de Alfenas.
 
 Uso: python scripts/coletar.py raw/
 
@@ -50,44 +50,59 @@ def todos(caminho, page_size=100):
     return itens
 
 
-FONTES = {
+# Tabelas pequenas de referência (poucas dezenas de linhas cada)
+REFERENCIA = {
+    "legislaturas": "parlamentares/legislatura/",
     "parlamentares": "parlamentares/parlamentar/",
     "filiacoes": "parlamentares/filiacao/",
     "partidos": "parlamentares/partido/",
-    "mandatos": "parlamentares/mandato/",
-    "legislaturas": "parlamentares/legislatura/",
     "sessoes_legislativas": "parlamentares/sessaolegislativa/",
     "mesas": "parlamentares/mesadiretora/",
     "composicao_mesa": "parlamentares/composicaomesa/",
     "cargos_mesa": "parlamentares/cargomesa/",
     "tipos_sessao": "sessao/tiposessaoplenaria/",
-    "sessoes": "sessao/sessaoplenaria/",
-    "presencas": "sessao/sessaoplenariapresenca/",
     "justificativas": "sessao/justificativaausencia/",
-    "registros_votacao": "sessao/registrovotacao/",
-    "votos": "sessao/votoparlamentar/",
     "autores": "base/autor/",
     "tipos_materia": "materia/tipomaterialegislativa/",
 }
 
 
+def salvar(destino, nome, itens):
+    json.dump(itens, open(os.path.join(destino, nome + ".json"), "w"), ensure_ascii=False)
+    print(f"{nome}: {len(itens)}")
+
+
 def main():
     destino = sys.argv[1] if len(sys.argv) > 1 else "raw"
     os.makedirs(destino, exist_ok=True)
-    for nome, caminho in FONTES.items():
-        itens = todos(caminho)
-        json.dump(itens, open(os.path.join(destino, nome + ".json"), "w"), ensure_ascii=False)
-        print(f"{nome}: {len(itens)}")
+    for nome, caminho in REFERENCIA.items():
+        salvar(destino, nome, todos(caminho))
 
-    # Matérias da legislatura atual (anos da legislatura até hoje)
-    legs = json.load(open(os.path.join(destino, "legislaturas.json")))
+    # Só a legislatura atual (eleição mais recente)
     hoje = time.strftime("%Y-%m-%d")
-    atual = [l for l in legs if l["data_inicio"] <= hoje <= l["data_fim"]][0]
+    legs = json.load(open(os.path.join(destino, "legislaturas.json")))
+    leg = [l for l in legs if l["data_inicio"] <= hoje <= l["data_fim"]][0]
+    inicio = leg["data_inicio"]
+    salvar(destino, "mandatos", todos(f"parlamentares/mandato/?legislatura={leg['id']}"))
+    sessoes = todos(f"sessao/sessaoplenaria/?legislatura={leg['id']}")
+    salvar(destino, "sessoes", sessoes)
+
+    # Presença: consulta sessão por sessão (o filtro por legislatura não funciona nesse endpoint)
+    presencas = []
+    for s in sessoes:
+        lote = todos(f"sessao/sessaoplenariapresenca/?sessao_plenaria={s['id']}")
+        if any(r["sessao_plenaria"] != s["id"] for r in lote):
+            raise RuntimeError(f"presença da sessão {s['id']} veio misturada com outra sessão")
+        presencas += lote
+    salvar(destino, "presencas", presencas)
+
+    salvar(destino, "votos", todos(f"sessao/votoparlamentar/?data_hora__gte={inicio}"))
+    salvar(destino, "registros_votacao", todos(f"sessao/registrovotacao/?data_hora__gte={inicio}"))
+
     materias = []
-    for ano in range(int(atual["data_inicio"][:4]), int(hoje[:4]) + 1):
+    for ano in range(int(inicio[:4]), int(hoje[:4]) + 1):
         materias += todos(f"materia/materialegislativa/?ano={ano}")
-    json.dump(materias, open(os.path.join(destino, "materias.json"), "w"), ensure_ascii=False)
-    print(f"materias: {len(materias)}")
+    salvar(destino, "materias", materias)
     json.dump({"coletado_em": time.strftime("%Y-%m-%dT%H:%M:%S%z")}, open(os.path.join(destino, "coleta.json"), "w"))
 
 
