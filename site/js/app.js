@@ -289,6 +289,8 @@ function graficoRepetidos(todos){
     <p class="rodape-col">Pedidos repetidos somados por tipo. Toque em um tipo para ver só as ruas dele.</p>
     <ul class="ranking">${temas.map(([nome, t]) => linhaRanking("reptema", nome, nome, `em ${t.ruas} ${t.ruas === 1 ? "rua" : "ruas"}`, t.pedidos, max, nome === temaRep || !temaRep ? "var(--brand)" : "var(--muted)")).join("")}</ul>
     ${temaRep ? `<button class="linkbtn" data-acao="reptodos">Mostrar todos os tipos</button>` : ""}`;
+  // em duas colunas (telas grandes), a ordem segue de cima para baixo: 1º a 4º na esquerda, depois a direita
+  $("repetidos-grafico").querySelector(".ranking").style.setProperty("--linhas", Math.ceil(temas.length / 2));
   $("repetidos-grafico").onclick = e => {
     const b = e.target.closest("[data-acao]"); if(!b) return;
     temaRep = b.dataset.acao === "reptema" && temaRep !== b.dataset.chave ? b.dataset.chave : "";
