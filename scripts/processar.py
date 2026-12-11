@@ -163,6 +163,10 @@ def main():
                 "periodo_confiavel": confiavel,
                 "motivos": motivos,
                 "sessoes_no_periodo": len(no_periodo) if confiavel else None,
+                # um caractere por sessão com presença (ordem de data): 1 presente, 0 sem registro, - fora do período
+                "mapa": "".join("1" if pid in presentes[s["id"]] else
+                                ("0" if inicio <= s["data_inicio"] <= fim else "-")
+                                for s in com_presenca) if confiavel else None,
                 "sem_presenca": [{"data": s["data_inicio"], "sessao": s["__str__"],
                                   "link": f"{SAPL}/sessao/{s['id']}"} for s in sem] if confiavel else None,
             },
@@ -180,6 +184,7 @@ def main():
         "sessoes": {
             "total": len(sessoes),
             "com_presenca": len(com_presenca),
+            "datas": [s["data_inicio"] for s in com_presenca],
             "sem_lancamento": [{"data": s["data_inicio"], "sessao": s["__str__"],
                                 "tipo": tipos_sessao.get(s["tipo"], ""),
                                 "link": f"{SAPL}/sessao/{s['id']}"} for s in sem_lancamento],

@@ -3,246 +3,348 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SAPL Fácil · Câmara de Alfenas em linguagem simples</title>
-<meta name="description" content="O que os vereadores de Alfenas-MG apresentaram, votaram e em quantas sessões estiveram presentes, com link para o registro oficial da Câmara.">
+<title>SAPL Fácil: a Câmara de Alfenas em linguagem simples</title>
+<meta name="description" content="Veja o que os vereadores de Alfenas-MG pediram para a sua rua, como votaram e em quantas sessões estiveram presentes. Dados oficiais da Câmara, com link para conferir.">
+<meta name="theme-color" content="#0F5E6B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#ffffff; --ink:#1b1f24; --muted:#5b6470; --line:#e3e6ea; --soft:#f5f7f9;
-    --accent:#0b5cad; --accent-soft:#e8f1fb; --warn:#8a5a00; --warn-soft:#fff6e0;
-    --radius:12px;
+    --papel:#FBFCFA;
+    --tinta:#14212B;
+    --furnas:#0F5E6B;
+    --agua:#E3F0F1;
+    --ipe:#F2C230;
+    --linha:#D5DEE0;
+    --cinza:#56646E;
+    --alerta-fundo:#FFF3D1; --alerta:#5C3D00;
+    --f: "Public Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
   *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif}
-  a{color:var(--accent)}
-  .wrap{max-width:980px;margin:0 auto;padding:0 16px}
-  .topo{background:var(--soft);border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
-  .topo .wrap{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;padding:10px 16px}
-  .topo a.erro{font-weight:600;white-space:nowrap}
-  header{padding:28px 0 8px}
-  h1{font-size:28px;line-height:1.2;margin:0 0 8px}
-  h2{font-size:22px;margin:40px 0 6px}
-  h3{font-size:17px;margin:20px 0 6px}
-  .sub{color:var(--muted);margin:0 0 16px;max-width:680px}
-  nav.atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
-  nav.atalhos a{border:1px solid var(--line);border-radius:999px;padding:6px 12px;text-decoration:none;color:var(--ink);font-size:14px}
-  .numeros{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0}
-  .num{border:1px solid var(--line);border-radius:var(--radius);padding:12px}
-  .num b{display:block;font-size:24px}
-  .num span{color:var(--muted);font-size:13px}
-  .aviso{background:var(--warn-soft);color:#4a3500;border-radius:var(--radius);padding:10px 14px;font-size:14px;margin:10px 0}
-  .info{background:var(--accent-soft);border-radius:var(--radius);padding:10px 14px;font-size:14px;margin:10px 0}
-  input[type=search],select{font:inherit;padding:10px 12px;border:1px solid #c9ced4;border-radius:10px;width:100%;background:#fff;color:var(--ink)}
-  .linha{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-  .linha > *{flex:1 1 200px}
-  .chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
-  .chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 11px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
-  .chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .resultado{border-top:1px solid var(--line);padding:12px 0}
-  .resultado .meta{font-size:13px;color:var(--muted)}
-  .resultado p{margin:4px 0}
-  .contagem{font-size:14px;color:var(--muted);margin:8px 0}
-  button.mais{font:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 14px;cursor:pointer;margin:10px 0}
-  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px;margin-top:12px}
-  .card{border:1px solid var(--line);border-radius:var(--radius);padding:14px;display:flex;flex-direction:column;gap:8px}
-  .card h3{margin:0;font-size:18px}
-  .card .quem{font-size:13px;color:var(--muted)}
-  .tag{display:inline-block;font-size:12px;border-radius:6px;padding:2px 7px;background:var(--soft);color:var(--muted);margin-right:4px}
-  .tag.fora{background:var(--warn-soft);color:var(--warn)}
-  .bloco{font-size:14px}
-  .bloco b{font-size:15px}
-  .mini{font-size:13px;color:var(--muted)}
-  .grade{display:flex;flex-wrap:wrap;gap:4px 10px;font-size:14px}
-  details{border-top:1px solid var(--line);padding-top:8px}
-  summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14px}
-  details ul{padding-left:18px;margin:6px 0;font-size:14px}
-  details li{margin:4px 0}
-  .metodo li{margin:6px 0}
-  footer{border-top:1px solid var(--line);margin-top:48px;padding:20px 0 40px;color:var(--muted);font-size:14px}
-  @media (max-width:520px){h1{font-size:24px}}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{margin:0;background:var(--papel);color:var(--tinta);font:400 17px/1.6 var(--f);font-feature-settings:"tnum" 1}
+  a{color:var(--furnas);text-underline-offset:3px}
+  a:hover{color:var(--tinta)}
+  :focus-visible{outline:3px solid var(--ipe);outline-offset:2px;border-radius:4px}
+  .w{max-width:1040px;margin:0 auto;padding:0 20px}
+
+  .faixa{background:var(--tinta);color:#E8EEF0;font-size:14px}
+  .faixa .w{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:space-between;align-items:center;padding-top:9px;padding-bottom:9px}
+  .faixa a{color:#fff;font-weight:600}
+
+  .marca{display:flex;align-items:baseline;gap:12px;padding:22px 0 0}
+  .marca b{font-weight:900;font-size:19px;letter-spacing:-.01em}
+  .marca span{color:var(--cinza);font-size:15px}
+  .menu{display:flex;gap:18px;margin-left:auto;font-size:15px}
+  .menu a{text-decoration:none;color:var(--tinta);font-weight:600}
+  .menu a:hover{color:var(--furnas)}
+  @media (max-width:720px){.menu{display:none}}
+
+  .abertura{padding:44px 0 8px}
+  .abertura label{display:block;font-weight:900;font-size:clamp(44px,9vw,104px);line-height:.95;letter-spacing:-.035em;margin:0 0 22px}
+  .caixa{position:relative}
+  .caixa input{width:100%;font:500 clamp(20px,3vw,26px)/1.2 var(--f);color:var(--tinta);padding:18px 20px 18px 58px;border:2.5px solid var(--tinta);border-radius:14px;background:#fff}
+  .caixa input::placeholder{color:#8A969E}
+  .caixa svg{position:absolute;left:20px;top:50%;transform:translateY(-50%);width:24px;height:24px;color:var(--tinta)}
+  .filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 0}
+  .tipo{font:600 15px var(--f);border:1.5px solid var(--linha);background:#fff;color:var(--tinta);border-radius:999px;padding:7px 14px;cursor:pointer}
+  .tipo[aria-pressed=true]{background:var(--furnas);border-color:var(--furnas);color:#fff}
+  .filtros select{font:500 15px var(--f);border:1.5px solid var(--linha);border-radius:999px;padding:7px 12px;background:#fff;color:var(--tinta);margin-left:auto;max-width:100%}
+  @media (max-width:560px){.filtros select{margin-left:0;width:100%}}
+  .resumo{color:var(--cinza);font-size:15px;margin:16px 0 0;max-width:68ch}
+
+  .resultados{margin:26px 0 0}
+  .contagem{font-weight:700;font-size:15px;margin:0 0 6px}
+  .pedido{display:grid;grid-template-columns:118px 1fr;gap:4px 18px;padding:16px 0;border-top:1px solid var(--linha)}
+  .pedido .quando{font-size:14px;color:var(--cinza);line-height:1.35}
+  .pedido .quando strong{display:block;color:var(--tinta);font-size:15px}
+  .pedido p{margin:0 0 4px;max-width:70ch}
+  .pedido .por{font-size:14px;color:var(--cinza)}
+  .pedido .por a{margin-left:10px}
+  @media (max-width:560px){.pedido{grid-template-columns:1fr}.pedido .quando strong{display:inline;margin-right:6px}.pedido .por a{display:block;margin:2px 0 0}}
+  mark{background:var(--ipe);color:var(--tinta);padding:0 2px;border-radius:3px}
+  .mais{font:700 15px var(--f);border:2px solid var(--tinta);background:#fff;color:var(--tinta);border-radius:12px;padding:11px 18px;cursor:pointer;margin:14px 0 0}
+  .aviso{background:var(--alerta-fundo);color:var(--alerta);border-radius:12px;padding:12px 16px;font-size:15px;margin:18px 0 0;max-width:72ch}
+
+  section{padding-top:72px}
+  h2{font-size:clamp(30px,4.5vw,44px);line-height:1.05;letter-spacing:-.025em;font-weight:900;margin:0 0 10px}
+  .intro{color:var(--cinza);max-width:66ch;margin:0 0 20px}
+  .legenda{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;color:var(--cinza);margin:0 0 14px}
+  .legenda i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+  .q1{background:var(--furnas)} .q0{background:#fff;box-shadow:inset 0 0 0 1.5px #9BA9B0} .q-{background:#E6ECEE}
+  .busca-ver{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+  .busca-ver input,.busca-ver select{font:500 16px var(--f);border:1.5px solid var(--linha);border-radius:10px;padding:10px 12px;background:#fff;color:var(--tinta);flex:1 1 220px}
+
+  .ver{border-top:2px solid var(--tinta);padding:20px 0 18px}
+  .ver:last-child{border-bottom:2px solid var(--tinta)}
+  .ver-topo{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+  .ver h3{font-size:26px;letter-spacing:-.02em;font-weight:800;margin:0;line-height:1.15}
+  .ver .partido{font-weight:700;color:var(--furnas)}
+  .ver .nomecompleto{color:var(--cinza);font-size:15px;width:100%}
+  .selo{font-size:13px;font-weight:600;border-radius:6px;padding:2px 8px;background:var(--agua);color:var(--furnas)}
+  .selo.fora{background:var(--alerta-fundo);color:var(--alerta)}
+  .colunas{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:26px;margin-top:14px}
+  @media (max-width:820px){.colunas{grid-template-columns:1fr;gap:18px}}
+  .rotulo{font-size:14px;color:var(--cinza);margin:0 0 4px}
+  .valor{font-weight:800;font-size:19px;margin:0 0 6px;line-height:1.3}
+  .valor small{font-weight:500;font-size:15px;color:var(--cinza)}
+  .mapa{display:grid;grid-template-columns:repeat(auto-fill,11px);gap:3px;margin:8px 0 4px}
+  .mapa i{width:11px;height:11px;border-radius:2px}
+  .nota{font-size:14px;color:var(--cinza);margin:4px 0 0;max-width:60ch}
+  .lista-num{list-style:none;padding:0;margin:0;font-size:15px}
+  .lista-num li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px dotted var(--linha)}
+  .lista-num b{font-weight:800}
+  details.mais-info{margin-top:16px}
+  details.mais-info summary{cursor:pointer;font-weight:700;color:var(--furnas);list-style:none;display:inline-flex;gap:8px;align-items:center}
+  details.mais-info summary::-webkit-details-marker{display:none}
+  details.mais-info summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:6px;background:var(--agua);font-weight:800}
+  details.mais-info[open] summary::before{content:"−"}
+  .detalhe{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:8px 28px;margin-top:10px}
+  .detalhe h4{font-size:16px;margin:14px 0 4px}
+  .detalhe ul{padding-left:18px;margin:0;font-size:15px}
+  .detalhe li{margin:5px 0}
+  .detalhe .exp{font-weight:400;color:var(--cinza);font-size:14px}
+
+  .metodo{columns:2 380px;column-gap:40px;padding:0;margin:0;list-style:none}
+  .metodo li{break-inside:avoid;margin:0 0 18px;font-size:16px}
+  .metodo li strong{display:block;font-size:17px;margin-bottom:2px}
+
+  footer{margin-top:80px;background:var(--tinta);color:#C9D4D8;font-size:15px}
+  footer .w{padding-top:28px;padding-bottom:36px}
+  footer a{color:#fff}
+  .falha{display:block;background:var(--alerta-fundo);color:var(--alerta);padding:14px;border-radius:12px}
 </style>
 </head>
 <body>
-<div class="topo"><div class="wrap">
-  <span>Projeto independente de um morador de Alfenas. Sem vínculo com a Câmara, a Prefeitura ou partidos. <span id="atualizado"></span></span>
-  <a class="erro" href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Achou um erro? Avise aqui</a>
+<div class="faixa"><div class="w">
+  <span>Projeto independente de um morador de Alfenas, sem vínculo com a Câmara, a Prefeitura ou partidos.</span>
+  <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Achou um erro? Avise aqui</a>
 </div></div>
 
-<main class="wrap">
-<header>
-  <h1>O que a Câmara de Alfenas faz, em linguagem simples</h1>
-  <p class="sub">Tudo aqui vem do sistema oficial da Câmara Municipal de Alfenas (SAPL). Este site só organiza: cada número tem link para o registro original, para você conferir. Não damos nota nem opinião.</p>
-  <nav class="atalhos">
-    <a href="#busca">O que pediram pela sua rua</a>
-    <a href="#vereadores">Os vereadores</a>
-    <a href="#metodo">De onde vêm os números</a>
-  </nav>
-  <div class="numeros" id="numeros"></div>
-</header>
-
-<section id="busca">
-  <h2>O que pediram pela sua rua ou bairro?</h2>
-  <p class="sub">Digite o nome de uma rua, bairro ou assunto. A busca procura a palavra no texto oficial de cada proposta.</p>
-  <div class="linha">
-    <input type="search" id="q" placeholder="Ex.: Jardim América, iluminação, buraco" autocomplete="off">
-    <select id="qautor"><option value="">Todos os autores</option></select>
+<div class="w">
+  <div class="marca">
+    <b>SAPL Fácil</b><span>Câmara Municipal de Alfenas</span>
+    <nav class="menu" aria-label="Seções">
+      <a href="#vereadores">Vereadores</a>
+      <a href="#metodo">De onde vêm os números</a>
+    </nav>
   </div>
-  <div class="chips" id="qtipos"></div>
-  <div class="aviso">Pedido não é obra feita: o sistema da Câmara não mostra se a Prefeitura atendeu. E a busca é por palavra: um mesmo nome pode aparecer em lugares diferentes, ou o texto pode não citar o local.</div>
-  <div class="contagem" id="qcont"></div>
-  <div id="qres"></div>
-  <button class="mais" id="qmais" hidden>Mostrar mais</button>
-</section>
 
-<section id="vereadores">
-  <h2>Os vereadores</h2>
-  <p class="sub" id="legtxt"></p>
-  <div class="linha">
-    <input type="search" id="vnome" placeholder="Buscar pelo nome" autocomplete="off">
-    <select id="vpartido"><option value="">Todos os partidos</option></select>
+  <main>
+  <div class="abertura">
+    <label for="q">Qual é a sua rua?</label>
+    <div class="caixa">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7"/><path d="m20 20-4.5-4.5"/></svg>
+      <input type="search" id="q" placeholder="Rua, bairro ou assunto" autocomplete="off" enterkeyhint="search">
+    </div>
+    <div class="filtros" role="group" aria-label="Tipo de proposta">
+      <span id="tipos" style="display:contents"></span>
+      <select id="qautor" aria-label="Filtrar por vereador"><option value="">De qualquer vereador</option></select>
+    </div>
+    <p class="resumo" id="resumo">Carregando os dados da Câmara…</p>
+
+    <div class="resultados" aria-live="polite">
+      <p class="contagem" id="qcont"></p>
+      <div id="qres"></div>
+      <button class="mais" id="qmais" hidden>Mostrar mais resultados</button>
+    </div>
+    <p class="aviso">Pedido não é obra feita: o sistema da Câmara não mostra se a Prefeitura atendeu. A busca procura a palavra no texto oficial, então o mesmo nome pode ser de lugares diferentes, e nem todo pedido cita o local.</p>
   </div>
-  <div class="cards" id="cards"></div>
-</section>
 
-<section id="metodo">
-  <h2>De onde vêm os números</h2>
-  <ul class="metodo" id="metodo-lista"></ul>
-</section>
-</main>
+  <section id="vereadores">
+    <h2>Os vereadores</h2>
+    <p class="intro" id="legtxt"></p>
+    <div class="legenda" aria-hidden="true">
+      <span><i class="q1"></i>Presença registrada</span>
+      <span><i class="q0"></i>Sem presença registrada</span>
+      <span><i class="q-"></i>Ainda não estava no cargo</span>
+    </div>
+    <div class="busca-ver">
+      <input type="search" id="vnome" placeholder="Buscar vereador pelo nome" autocomplete="off">
+      <select id="vpartido" aria-label="Filtrar por partido"><option value="">Todos os partidos</option></select>
+    </div>
+    <div id="lista"></div>
+  </section>
 
-<footer><div class="wrap">
-  <p>Fonte: <a href="https://sapl.alfenas.mg.leg.br" target="_blank" rel="noopener">SAPL da Câmara Municipal de Alfenas</a>, consultado automaticamente pela API pública. Se a Câmara corrigir um registro, o site muda na próxima atualização.</p>
-  <p>Código aberto: <a href="https://github.com/sauloteixeira-dev/SAPLFacil" target="_blank" rel="noopener">github.com/sauloteixeira-dev/SAPLFacil</a>. Erros podem ser avisados <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">aqui</a>.</p>
+  <section id="metodo">
+    <h2>De onde vêm os números</h2>
+    <p class="intro">Tudo vem do sistema oficial da Câmara. Aqui está exatamente o que contamos, o que deixamos de fora e por quê.</p>
+    <ul class="metodo" id="metodo-lista"></ul>
+  </section>
+  </main>
+</div>
+
+<footer><div class="w">
+  <p>Fonte: <a href="https://sapl.alfenas.mg.leg.br" target="_blank" rel="noopener">SAPL da Câmara Municipal de Alfenas</a>, consultado automaticamente. Quando a Câmara corrige um registro, o site muda na próxima atualização.</p>
+  <p>Código aberto em <a href="https://github.com/sauloteixeira-dev/SAPLFacil" target="_blank" rel="noopener">github.com/sauloteixeira-dev/SAPLFacil</a>. Encontrou algo errado? <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Avise aqui</a>.</p>
 </div></footer>
 
 <script>
 const SAPL = "https://sapl.alfenas.mg.leg.br";
-const NOMES_TIPO = {IND:"Indicações",REQ:"Requerimentos",MOC:"Moções",PLO:"Projetos de lei",PLC:"Projetos de lei complementar",PDL:"Projetos de decreto legislativo",PR:"Projetos de resolução",PELO:"Emendas à Lei Orgânica",EME:"Emendas",SUBE:"Subemendas",SUBS:"Substitutivos"};
+const PLURAL = {IND:"Indicações",REQ:"Requerimentos",MOC:"Moções",PLO:"Projetos de lei",PLC:"Projetos de lei complementar",PDL:"Projetos de decreto legislativo",PR:"Projetos de resolução",PELO:"Emendas à Lei Orgânica",EME:"Emendas",SUBE:"Subemendas",SUBS:"Substitutivos"};
 const SING = {IND:"Indicação",REQ:"Requerimento",MOC:"Moção",PLO:"Projeto de lei",PLC:"Projeto de lei complementar",PDL:"Projeto de decreto legislativo",PR:"Projeto de resolução",PELO:"Emenda à Lei Orgânica",EME:"Emenda",SUBE:"Subemenda",SUBS:"Substitutivo",RESP:"Resposta",MSG:"Mensagem",VETO:"Veto"};
-const EXPLICA = {IND:"pedido ou sugestão enviado à Prefeitura",REQ:"pedido de informação ou providência",MOC:"manifestação (aplauso, pesar, apoio, repúdio)",PLO:"proposta de lei",PLC:"proposta de lei complementar",PDL:"usado, por exemplo, para títulos e honrarias",PR:"assunto interno da Câmara",PELO:"mudança na Lei Orgânica",EME:"mudança em uma proposta",SUBE:"mudança em uma emenda"};
-const BUSCA_TIPOS = [["IND","Indicações"],["REQ","Requerimentos"],["MOC","Moções"],["LEI","Projetos de lei"],["","Tudo"]];
+const EXPLICA = {IND:"pedido ou sugestão enviado à Prefeitura",REQ:"pedido de informação ou de providência",MOC:"aplauso, pesar, apoio ou repúdio",PLO:"proposta de lei",PLC:"proposta de lei complementar",PDL:"usado, por exemplo, para títulos e honrarias",PR:"assunto interno da Câmara",PELO:"mudança na Lei Orgânica",EME:"mudança em uma proposta",SUBE:"mudança em uma emenda"};
+const TIPOS = [["IND","Indicações"],["REQ","Requerimentos"],["MOC","Moções"],["LEI","Projetos"],["","Tudo"]];
 const LEIS = new Set(["PLO","PLC","PDL","PR","PELO"]);
 
-const el = id => document.getElementById(id);
+const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const dataBR = d => d ? d.slice(0,10).split("-").reverse().join("/") : "";
 const n = x => Number(x).toLocaleString("pt-BR");
-const sem = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const mesAno = d => `${MESES[+d.slice(5,7)-1]} de ${d.slice(0,4)}`;
 
-let D, filtroTipo = "IND", limite = 30;
+let D, tipo = "IND", limite = 25;
 
-fetch("dados.json", {cache:"no-cache"}).then(r => r.json()).then(dados => { D = dados; iniciar(); })
-  .catch(() => { el("cards").innerHTML = '<p class="aviso">Não foi possível carregar os dados agora. Tente de novo em instantes.</p>'; });
+fetch("dados.json", {cache:"no-cache"}).then(r => { if(!r.ok) throw 0; return r.json(); })
+  .then(d => { D = d; iniciar(); })
+  .catch(() => { $("resumo").innerHTML = '<span class="falha">Os dados não carregaram. Recarregue a página. Se você abriu o arquivo direto do computador, rode um servidor local (veja o README).</span>'; });
 
 function iniciar(){
-  el("atualizado").textContent = "Dados coletados em " + dataBR(D.coleta.coletado_em || D.gerado_em) + ".";
-  const emEx = D.fichas.filter(f => f.em_exercicio).length;
-  el("numeros").innerHTML = [
-    [emEx, "vereadores em exercício"],
-    [D.sessoes.com_presenca, "sessões com presença registrada"],
-    [D.materias.length, "propostas apresentadas"],
-    [D.votacoes.total, "votações registradas"],
-  ].map(([v,t]) => `<div class="num"><b>${n(v)}</b><span>${t}</span></div>`).join("");
-  el("legtxt").textContent = `Legislatura ${D.legislatura.numero} (${D.legislatura.inicio.slice(0,4)}–${D.legislatura.fim.slice(0,4)}). Os números contam desde ${dataBR(D.legislatura.inicio)}. Quem não está mais em exercício aparece no fim da lista.`;
+  const coleta = (D.coleta && D.coleta.coletado_em) || D.gerado_em;
+  $("resumo").textContent = `${n(D.materias.length)} propostas, ${n(D.sessoes.com_presenca)} sessões com presença registrada e ${n(D.votacoes.total)} votações desde ${mesAno(D.legislatura.inicio)}. Dados do sistema da Câmara, coletados em ${dataBR(coleta)}.`;
+  $("legtxt").textContent = `Cada quadradinho é uma sessão com presença registrada no sistema, em ordem de data, desde ${mesAno(D.legislatura.inicio)}. Mesma régua para todos. Quem não está mais em exercício aparece no fim.`;
 
-  // busca
-  el("qtipos").innerHTML = BUSCA_TIPOS.map(([k,t]) => `<button class="chip" data-t="${k}" aria-pressed="${k===filtroTipo}">${t}</button>`).join("");
-  el("qtipos").onclick = e => { const b = e.target.closest(".chip"); if(!b) return; filtroTipo = b.dataset.t;
-    el("qtipos").querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c===b)); limite = 30; buscar(); };
-  const autores = [...new Set(D.fichas.map(f => f.nome))].sort((a,b)=>a.localeCompare(b,"pt"));
-  el("qautor").innerHTML += autores.map(a => `<option>${esc(a)}</option>`).join("");
-  D.materias.forEach(m => m._t = sem(m.ementa + " " + m.autores.join(" ")));
-  el("q").oninput = () => { limite = 30; buscar(); };
-  el("qautor").onchange = () => { limite = 30; buscar(); };
-  el("qmais").onclick = () => { limite += 30; buscar(); };
+  $("tipos").innerHTML = TIPOS.map(([k,t]) => `<button class="tipo" data-t="${k}" aria-pressed="${k===tipo}">${t}</button>`).join("");
+  $("tipos").onclick = e => { const b = e.target.closest(".tipo"); if(!b) return; tipo = b.dataset.t;
+    $("tipos").querySelectorAll(".tipo").forEach(c => c.setAttribute("aria-pressed", c===b)); limite = 25; buscar(); };
+  const nomes = D.fichas.map(f => f.nome).sort((a,b)=>a.localeCompare(b,"pt"));
+  $("qautor").innerHTML += nomes.map(a => `<option>${esc(a)}</option>`).join("");
+  D.materias.forEach(m => m._t = norm(m.ementa + " " + m.autores.join(" ")));
+  let t; $("q").oninput = () => { clearTimeout(t); t = setTimeout(() => { limite = 25; buscar(); }, 120); };
+  $("qautor").onchange = () => { limite = 25; buscar(); };
+  $("qmais").onclick = () => { limite += 25; buscar(); };
   buscar();
 
-  // vereadores
   const partidos = [...new Set(D.fichas.map(f => f.partido).filter(Boolean))].sort();
-  el("vpartido").innerHTML += partidos.map(p => `<option>${esc(p)}</option>`).join("");
-  el("vnome").oninput = cards; el("vpartido").onchange = cards;
-  cards();
+  $("vpartido").innerHTML += partidos.map(p => `<option>${esc(p)}</option>`).join("");
+  $("vnome").oninput = lista; $("vpartido").onchange = lista;
+  lista();
   metodo();
 }
 
+function destacar(texto, termos){
+  if(!termos.length) return esc(texto);
+  const base = norm(texto);
+  if(base.length !== texto.length) return esc(texto); // segurança: só destaca quando as posições batem
+  const marcas = [];
+  termos.forEach(t => { let i = base.indexOf(t); while(i >= 0){ marcas.push([i, i + t.length]); i = base.indexOf(t, i + t.length); } });
+  marcas.sort((a,b)=>a[0]-b[0]);
+  let out = "", pos = 0;
+  for(const [a,b] of marcas){ if(a < pos) continue; out += esc(texto.slice(pos,a)) + "<mark>" + esc(texto.slice(a,b)) + "</mark>"; pos = b; }
+  return out + esc(texto.slice(pos));
+}
+
 function buscar(){
-  const termos = sem(el("q").value).split(/\s+/).filter(Boolean);
-  const autor = el("qautor").value;
-  const lista = D.materias.filter(m =>
-    (filtroTipo === "" ? true : filtroTipo === "LEI" ? LEIS.has(m.tipo) : m.tipo === filtroTipo) &&
+  const termos = norm($("q").value).split(/\s+/).filter(Boolean);
+  const autor = $("qautor").value;
+  const achados = D.materias.filter(m =>
+    (tipo === "" || (tipo === "LEI" ? LEIS.has(m.tipo) : m.tipo === tipo)) &&
     (!autor || m.autores.includes(autor)) &&
     termos.every(t => m._t.includes(t)));
-  el("qcont").textContent = `${n(lista.length)} resultado${lista.length===1?"":"s"}` + (termos.length ? "" : " (mais recentes primeiro)");
-  el("qres").innerHTML = lista.slice(0, limite).map(m => `
-    <div class="resultado">
-      <div class="meta">${esc(SING[m.tipo] || m.tipo)} nº ${m.numero}/${m.ano} · ${dataBR(m.data)} · ${esc(m.autores.join(", "))}</div>
-      <p>${esc(m.ementa) || "<em>sem resumo no sistema</em>"}</p>
-      <a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">Ver no site da Câmara</a>
-    </div>`).join("");
-  el("qmais").hidden = lista.length <= limite;
+  $("qcont").textContent = termos.length || autor
+    ? `${n(achados.length)} ${achados.length === 1 ? "proposta encontrada" : "propostas encontradas"}`
+    : `As mais recentes de ${n(achados.length)}`;
+  $("qres").innerHTML = achados.slice(0, limite).map(m => `
+    <article class="pedido">
+      <div class="quando"><strong>${esc(SING[m.tipo] || m.tipo)}</strong>${dataBR(m.data)}</div>
+      <div>
+        <p>${m.ementa ? destacar(m.ementa, termos) : "<em>Sem resumo no sistema</em>"}</p>
+        <div class="por">Por ${esc(m.autores.join(", "))}<a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">Ver nº ${m.numero}/${m.ano} no site da Câmara</a></div>
+      </div>
+    </article>`).join("") || `<p>Nenhuma proposta com essas palavras. Tente só o nome do bairro, sem "rua" ou "bairro", ou escolha "Tudo".</p>`;
+  $("qmais").hidden = achados.length <= limite;
 }
 
-function cards(){
-  const nome = sem(el("vnome").value), partido = el("vpartido").value;
-  const lista = D.fichas.filter(f => (!nome || sem(f.nome + " " + f.nome_completo).includes(nome)) && (!partido || f.partido === partido));
-  el("cards").innerHTML = lista.map(card).join("") || "<p>Ninguém encontrado.</p>";
+function lista(){
+  const nome = norm($("vnome").value), partido = $("vpartido").value;
+  const fs = D.fichas.filter(f => (!nome || norm(f.nome + " " + f.nome_completo).includes(nome)) && (!partido || f.partido === partido));
+  $("lista").innerHTML = fs.map(ficha).join("") || "<p>Nenhum vereador encontrado.</p>";
 }
 
-function card(f){
+function ficha(f){
   const p = f.presenca, v = f.votos;
-  const presenca = p.periodo_confiavel
-    ? `<b>Presente em ${n(p.presente)} de ${n(p.sessoes_no_periodo)} sessões</b> com presença registrada desde que assumiu.${p.sem_presenca.length ? ` Não consta presença em ${p.sem_presenca.length}.` : ""}`
-    : `<b>Presença registrada em ${n(p.presente)} sessões</b>${p.primeira ? ` (de ${dataBR(p.primeira)} a ${dataBR(p.ultima)})` : ""}.<div class="mini">O período exato no cargo não pode ser confirmado pelo sistema, por isso não calculamos sessões sem presença.</div>`;
-  const mesa = f.cargos_mesa.map(c => `<span class="tag">${esc(c.cargo)} em ${c.ano}</span>`).join("");
-  const mats = Object.entries(f.materias).sort((a,b)=>b[1].length-a[1].length);
   const presidente = f.cargos_mesa.some(c => c.cargo === "Presidente");
-  const naoVotou = v["Não Votou"] ? `<div class="mini">"Não votou" ${n(v["Não Votou"])}x: o sistema não informa o motivo.${presidente ? " Foi presidente da Câmara (mesa diretora cadastrada no sistema); quem preside conduz a sessão. Confira no Regimento Interno em que casos o presidente vota." : ""}</div>` : "";
+  let pres;
+  if(p.periodo_confiavel && p.mapa){
+    const datas = D.sessoes.datas;
+    const rot = {"1":"presença registrada","0":"sem presença registrada","-":"ainda não estava no cargo"};
+    const qs = [...p.mapa].map((c,i) => `<i class="q${c}" title="${dataBR(datas[i])}: ${rot[c]}"></i>`).join("");
+    pres = `<p class="rotulo">Presença</p>
+      <p class="valor">${n(p.presente)} de ${n(p.sessoes_no_periodo)} sessões <small>${p.sem_presenca.length ? `sem registro em ${p.sem_presenca.length}` : "presença em todas"}</small></p>
+      <div class="mapa" role="img" aria-label="Presença registrada em ${p.presente} de ${p.sessoes_no_periodo} sessões">${qs}</div>`;
+  } else {
+    pres = `<p class="rotulo">Presença</p>
+      <p class="valor">Registrada em ${n(p.presente)} sessões</p>
+      <p class="nota">${p.primeira ? `Entre ${dataBR(p.primeira)} e ${dataBR(p.ultima)}. ` : ""}O sistema não confirma o período exato no cargo, por isso não contamos sessões sem presença.</p>`;
+  }
+  const mats = Object.entries(f.materias).sort((a,b)=>b[1].length-a[1].length);
   const totalVotos = v.Sim + v["Não"] + v["Abstenção"] + v["Não Votou"];
-  return `<article class="card">
-    <div>
-      <h3>${esc(f.nome)}</h3>
-      <div class="quem">${esc(f.nome_completo)}${f.partido ? " · " + esc(f.partido) : ""}</div>
-      <div style="margin-top:6px">${f.em_exercicio ? "" : '<span class="tag fora">Não está em exercício</span>'}${f.titular ? "" : '<span class="tag">Suplente que assumiu</span>'}${mesa}</div>
+  const mesa = f.cargos_mesa.map(c => `<span class="selo">${esc(c.cargo)} em ${c.ano}</span>`).join(" ");
+  return `<article class="ver">
+    <div class="ver-topo">
+      <h3>${esc(f.nome)}</h3>${f.partido ? `<span class="partido">${esc(f.partido)}</span>` : ""}
+      ${f.em_exercicio ? "" : '<span class="selo fora">Não está mais em exercício</span>'}
+      ${f.titular ? "" : '<span class="selo">Suplente que assumiu</span>'} ${mesa}
+      <span class="nomecompleto">${esc(f.nome_completo)}</span>
     </div>
-    <div class="bloco">${presenca}</div>
-    <div class="bloco"><b>Propostas apresentadas</b> <span class="mini">(inclui as feitas em conjunto)</span>
-      <div class="grade">${mats.map(([t,ids]) => `<span>${esc(NOMES_TIPO[t]||t)}: <b>${n(ids.length)}</b></span>`).join("") || "<span>Nenhuma</span>"}</div></div>
-    <div class="bloco"><b>Votos registrados</b> <span class="mini">(${n(totalVotos)} no total)</span>
-      <div class="grade"><span>Sim: <b>${n(v.Sim)}</b></span><span>Não: <b>${n(v["Não"])}</b></span><span>Abstenção: <b>${n(v["Abstenção"])}</b></span><span>Não votou: <b>${n(v["Não Votou"])}</b></span></div>${naoVotou}</div>
-    <details><summary>Ver detalhes e conferir</summary>
-      ${p.periodo_confiavel && p.sem_presenca.length ? `<h3>Sessões sem presença registrada</h3><ul>${p.sem_presenca.map(s => `<li>${dataBR(s.data)} · <a href="${s.link}" target="_blank" rel="noopener">${esc(s.sessao)}</a></li>`).join("")}</ul><p class="mini">O sistema da Câmara não informa se houve justificativa.</p>` : ""}
-      ${f.votos_nao_abstencao.length ? `<h3>Votos "Não" e abstenções</h3><ul>${f.votos_nao_abstencao.map(x => `<li><b>${esc(x.voto)}</b> · ${dataBR(x.data)} · ${x.link ? `<a href="${x.link}" target="_blank" rel="noopener">${esc(x.descricao)}</a>` : esc(x.descricao)}</li>`).join("")}</ul>` : ""}
-      ${mats.map(([t,ids]) => `<h3>${esc(NOMES_TIPO[t]||t)} <span class="mini">(${EXPLICA[t]||""})</span></h3>${listaMat(ids)}`).join("")}
-      <h3>Contato público</h3>
-      <p class="mini">${f.telefone_gabinete ? "Gabinete: " + esc(f.telefone_gabinete) + "<br>" : ""}${f.email ? "E-mail: " + esc(f.email) + "<br>" : ""}<a href="${f.link}" target="_blank" rel="noopener">Ficha oficial no site da Câmara</a></p>
+    <div class="colunas">
+      <div>${pres}</div>
+      <div>
+        <p class="rotulo">Propostas apresentadas</p>
+        <ul class="lista-num">${mats.map(([t,ids]) => `<li><span>${esc(PLURAL[t]||t)}</span><b>${n(ids.length)}</b></li>`).join("") || "<li>Nenhuma</li>"}</ul>
+      </div>
+      <div>
+        <p class="rotulo">Votos em ${n(totalVotos)} votações</p>
+        <ul class="lista-num">
+          <li><span>Sim</span><b>${n(v.Sim)}</b></li><li><span>Não</span><b>${n(v["Não"])}</b></li>
+          <li><span>Abstenção</span><b>${n(v["Abstenção"])}</b></li><li><span>Não votou</span><b>${n(v["Não Votou"])}</b></li>
+        </ul>
+        ${v["Não Votou"] ? `<p class="nota">O sistema não informa o motivo de "não votou".${presidente ? " Foi presidente da Câmara segundo a mesa diretora cadastrada; quem preside conduz a sessão. Confira no Regimento Interno em que casos o presidente vota." : ""}</p>` : ""}
+      </div>
+    </div>
+    <details class="mais-info"><summary>Ver tudo e conferir no site da Câmara</summary>
+      <div class="detalhe">
+        ${p.periodo_confiavel && p.sem_presenca.length ? `<div><h4>Sessões sem presença registrada</h4><ul>${p.sem_presenca.map(s => `<li><a href="${s.link}" target="_blank" rel="noopener">${dataBR(s.data)}, ${esc(s.sessao)}</a></li>`).join("")}</ul><p class="nota">O sistema da Câmara não informa se houve justificativa.</p></div>` : ""}
+        ${f.votos_nao_abstencao.length ? `<div><h4>Votos "não" e abstenções</h4><ul>${f.votos_nao_abstencao.map(x => `<li><b>${esc(x.voto)}</b> em ${dataBR(x.data)}: ${x.link ? `<a href="${x.link}" target="_blank" rel="noopener">${esc(curto(x.descricao))}</a>` : esc(curto(x.descricao))}</li>`).join("")}</ul></div>` : ""}
+        ${mats.map(([t,ids]) => `<div><h4>${esc(PLURAL[t]||t)} <span class="exp">(${EXPLICA[t]||""})</span></h4>${listaMat(ids, f.nome)}</div>`).join("")}
+        <div><h4>Contato público</h4><p class="nota">${f.telefone_gabinete ? "Gabinete: " + esc(f.telefone_gabinete) + "<br>" : ""}${f.email ? "E-mail: " + esc(f.email) + "<br>" : ""}<a href="${f.link}" target="_blank" rel="noopener">Ficha oficial no site da Câmara</a></p></div>
+      </div>
     </details>
   </article>`;
 }
 
-function listaMat(ids){
+function curto(s){
+  const [antes, resultado] = s.split(/\s*-\s*Votação:\s*/);
+  const limpo = antes.replace(/ em \d+ª .*$/, "");
+  return resultado ? `${limpo} (${resultado})` : limpo;
+}
+
+function listaMat(ids, nome){
   const idx = D._idx || (D._idx = Object.fromEntries(D.materias.map(m => [m.id, m])));
   const itens = ids.map(i => idx[i]).filter(Boolean);
-  const mostrar = itens.slice(0, 15);
-  return `<ul>${mostrar.map(m => `<li><a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">nº ${m.numero}/${m.ano}</a> · ${dataBR(m.data)} · ${esc(m.ementa.length > 160 ? m.ementa.slice(0,160) + "…" : m.ementa)}</li>`).join("")}</ul>${itens.length > 15 ? `<p class="mini">Mostrando as 15 mais recentes de ${n(itens.length)}. Use a busca acima, escolhendo o autor, para ver todas.</p>` : ""}`;
+  return `<ul>${itens.slice(0,10).map(m => `<li><a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">${dataBR(m.data)}</a>: ${esc(m.ementa.length > 140 ? m.ementa.slice(0,140) + "…" : m.ementa)}</li>`).join("")}</ul>${itens.length > 10 ? `<p class="nota">As 10 mais recentes de ${n(itens.length)}. Para ver todas, use a busca no topo e escolha ${esc(nome)}.</p>` : ""}`;
 }
 
 function metodo(){
   const s = D.sessoes;
-  const mesaAnos = Object.entries(D.mesa);
+  const mesa = Object.entries(D.mesa).map(([a,l]) => l.length ? `Em ${a}: ${l.map(x => esc(x.cargo).toLowerCase() + ", " + esc(x.nome)).join("; ")}.` : `Em ${a}: a mesa não está cadastrada no sistema.`).join(" ");
   const itens = [
-    `<b>Fonte única:</b> a API pública do <a href="${SAPL}" target="_blank" rel="noopener">SAPL da Câmara de Alfenas</a>. Nada é digitado à mão. Os textos das propostas aparecem exatamente como estão no sistema.`,
-    `<b>Atualização:</b> um robô consulta o sistema duas vezes por dia. Se a coleta vier incompleta ou com números caindo sem explicação, o site não é atualizado e fica com a última versão boa.`,
-    `<b>Presença:</b> contamos só as sessões desta legislatura que têm presença registrada no sistema (${n(s.com_presenca)} de ${n(s.total)}). ${s.sem_lancamento.length ? `Não há nenhuma presença lançada em ${s.sem_lancamento.length} sessões (${s.sem_lancamento.map(x => dataBR(x.data) + ", " + esc(x.tipo)).join("; ")}); elas ficam fora da conta para ninguém ser contado como ausente por falta de registro.` : ""}`,
-    `<b>"Não consta presença" não é o mesmo que falta.</b> O sistema tem um campo para justificativas de ausência, mas ${D.justificativas_registradas === 0 ? "nenhuma justificativa está registrada nele" : n(D.justificativas_registradas) + " justificativas estão registradas"}. Por isso não dá para saber, pelo sistema, se uma ausência foi justificada.`,
-    `<b>Período no cargo:</b> cada vereador é contado só a partir de quando assumiu. Quando o período informado pelo sistema não combina com os registros de presença (por exemplo, quem saiu ou assumiu no meio do mandato), mostramos só o número de presenças, sem calcular ausências.`,
-    `<b>Votos:</b> votos nominais registrados desde ${dataBR(D.legislatura.inicio)} (${n(D.votacoes.votos)} votos em ${n(D.votacoes.total)} votações). "Não votou" é como o sistema registra; o motivo não é informado.${D.votacoes.divergentes.length ? ` Em ${D.votacoes.divergentes.length} votação(ões) a soma dos votos individuais não bate com o total registrado: ${D.votacoes.divergentes.map(d => `<a href="${d.link}" target="_blank" rel="noopener">${esc(d.descricao)}</a> (registro: ${d.registro}; votos individuais: ${d.individuais})`).join("; ")}.` : " Conferimos: em todas as votações, a soma dos votos individuais bate com o total registrado."}`,
-    `<b>Mesa diretora:</b> ${mesaAnos.map(([a,l]) => l.length ? `${a}: ${l.map(x => esc(x.cargo) + " " + esc(x.nome)).join(", ")}` : `${a}: não cadastrada no sistema`).join(". ")}.`,
-    `<b>Propostas:</b> usamos a classificação oficial da Câmara (indicação, requerimento, moção, projeto de lei etc.). Quando uma proposta tem mais de um autor, ela conta para cada um. Moções e decretos legislativos podem incluir homenagens; o tipo sozinho não diz se é homenagem.`,
-    `<b>Busca por rua ou bairro:</b> procura a palavra no texto oficial. Não sabemos o endereço exato de cada pedido, e um texto pode não citar o local.`,
-    `<b>Contato:</b> mostramos só o telefone do gabinete e o e-mail cadastrados no sistema da Câmara. Nunca contato pessoal.`,
-    `<b>Correções:</b> cada número tem link para o registro oficial. Se encontrar algo errado, <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">avise aqui</a>.`,
+    ["Uma fonte só", `A API pública do <a href="${SAPL}" target="_blank" rel="noopener">SAPL da Câmara de Alfenas</a>. Nada é digitado à mão, e o texto das propostas aparece exatamente como está no sistema.`],
+    ["Atualização", "Um robô consulta o sistema duas vezes por dia. Se a coleta vier incompleta ou algum total cair sem explicação, o site não é atualizado e fica com a última versão boa."],
+    ["Presença", `Contamos só as sessões desta legislatura com presença registrada (${n(s.com_presenca)} de ${n(s.total)}).${s.sem_lancamento.length ? ` Em ${s.sem_lancamento.length} sessões não há nenhuma presença lançada (${s.sem_lancamento.map(x => dataBR(x.data)).join(", ")}); elas ficam fora da conta para ninguém aparecer como ausente por falta de registro.` : ""}`],
+    ["Sem registro não é falta", `O sistema tem um campo para justificar ausências, mas ${D.justificativas_registradas === 0 ? "nenhuma justificativa está registrada nele" : n(D.justificativas_registradas) + " estão registradas"}. Por isso mostramos "sem presença registrada", e não "falta".`],
+    ["Período no cargo", "Cada vereador é contado a partir de quando assumiu. Quando o período informado pelo sistema não combina com os registros de presença, mostramos só o número de presenças."],
+    ["Votos", `Votos nominais registrados desde ${dataBR(D.legislatura.inicio)}: ${n(D.votacoes.votos)} votos em ${n(D.votacoes.total)} votações. ${D.votacoes.divergentes.length ? `Em ${D.votacoes.divergentes.length} votação(ões) a soma dos votos individuais não bate com o total registrado.` : "Em todas, a soma dos votos individuais bate com o total registrado."} "Não votou" é como o sistema registra; o motivo não é informado.`],
+    ["Mesa diretora", mesa],
+    ["Propostas", "Usamos a classificação oficial da Câmara. Uma proposta com mais de um autor conta para cada um. Moções e decretos legislativos podem ser homenagens, mas o tipo sozinho não diz isso."],
+    ["Busca", "Procura a palavra no texto oficial. Não sabemos o endereço exato de cada pedido, e nem todo pedido cita o local."],
+    ["Contato", "Só o telefone do gabinete e o e-mail cadastrados no sistema da Câmara. Nunca contato pessoal."],
   ];
-  el("metodo-lista").innerHTML = itens.map(i => `<li>${i}</li>`).join("");
+  $("metodo-lista").innerHTML = itens.map(([t,x]) => `<li><strong>${t}</strong>${x}</li>`).join("");
 }
 </script>
 </body>
