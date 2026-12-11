@@ -260,7 +260,8 @@ function cracha(f){
       ${f.ocultar_votos ? "" : f.votos_presidente ? `<div class="caixas">
         <div><b>${n(v.votou + v.nao_votou)}</b><span>votações nas sessões em que esteve</span></div>
         <div><b>${n(v.votou)}</b><span>vezes que votou</span></div>
-      </div>` : `<div class="caixas">
+      </div>
+      <p class="explica-votos">Ele preside as sessões. Em regra, quem preside comanda a votação e só vota em casos como desempate. Por isso o número é baixo.</p>` : `<div class="caixas">
         <div><b>${n(v.votou)}</b><span>votações em que votou</span></div>
         <div><b>${n(v.nao_votou)}</b><span>vezes que não votou</span></div>
       </div>`}

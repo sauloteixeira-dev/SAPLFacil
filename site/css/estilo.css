@@ -260,3 +260,4 @@ section{scroll-margin-top:12px}
 .cracha .rodape-cracha{margin-top:auto}
 .cracha .lista-tipos{margin-bottom:14px}
 @media (min-width:700px){ .crachas{grid-auto-rows:1fr} }
+.explica-votos{margin:8px 0 2px;padding:10px 12px;border-radius:12px;background:var(--soft);font-size:14px;line-height:1.45;color:var(--ink)}
