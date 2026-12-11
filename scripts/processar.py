@@ -112,6 +112,8 @@ def main():
             return parl[a["object_id"]]["nome_parlamentar"]
         return a["nome"]
 
+    caminho_resumos = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "dados_fixos", "resumos.json")
+    resumos = json.load(open(caminho_resumos, encoding="utf-8")) if os.path.exists(caminho_resumos) else {}
     busca = []
     mat_por_parl = defaultdict(lambda: defaultdict(list))
     for m in materias:
@@ -119,6 +121,10 @@ def main():
         item = {"id": m["id"], "tipo": t["sigla"], "numero": m["numero"], "ano": m["ano"],
                 "data": m["data_apresentacao"], "ementa": (m["ementa"] or "").strip(),
                 "autores": [nome_autor(a) for a in m["autores"]]}
+        if resumos.get(str(m["id"])):
+            item["resumo"] = resumos[str(m["id"])]
+        if (m["data_apresentacao"] or "") > hoje:
+            item["data_futura"] = True  # data registrada pela Câmara ainda não chegou: provável erro de digitação
         busca.append(item)
         for a in m["autores"]:
             au = autores.get(a)
@@ -319,7 +325,8 @@ def main():
         "votacoes": {"total": len(por_votacao), "votos": len(votos_leg), "divergentes": divergentes},
         "tipos_materia": {t["sigla"]: t["descricao"] for t in tipos_mat.values()},
         "fichas": fichas,
-        "materias": sorted(busca, key=lambda x: (x["data"] or "", x["id"]), reverse=True),
+        # data futura (erro da Câmara) não pode ficar no topo: ordena como se fosse de hoje
+        "materias": sorted(busca, key=lambda x: (min(x["data"] or "", hoje), x["id"]), reverse=True),
     }
 
     validar(dados, publicado)

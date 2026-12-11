@@ -21,7 +21,7 @@ const iniciais = nome => nome.split(/\s+/).filter(p => /^[A-ZÁÉÍÓÚÂÊÔÃ�
 let D, IDX, tipo = "", autor = "", limite = 8;
 
 fetch("dados.json", {cache:"no-cache"}).then(r => { if(!r.ok) throw 0; return r.json(); })
-  .then(d => { D = d; D.materias.forEach(m => m._t = norm(m.ementa + " " + m.autores.join(" "))); IDX = Object.fromEntries(D.materias.map(m => [m.id, m])); iniciar(); })
+  .then(d => { D = d; D.materias.forEach(m => m._t = norm(m.ementa + " " + (m.resumo || "") + " " + m.autores.join(" "))); IDX = Object.fromEntries(D.materias.map(m => [m.id, m])); iniciar(); })
   .catch(() => { $("pilula").textContent = "Os dados não carregaram"; $("qres").innerHTML = '<p class="falha">Recarregue a página. Se você abriu o arquivo direto do computador, rode um servidor local (veja o README).</p>'; });
 
 function contar(t){ return D.materias.filter(m => m.tipo === t).length; }
@@ -94,10 +94,32 @@ function localTxt(m){
   return "";
 }
 
+// ---------- glossário: explica termos técnicos sem mudar o texto ----------
+const LETRAS = "A-Za-zÀ-ÖØ-öø-ÿ";
+const GLOSS = (typeof GLOSSARIO !== "undefined" ? GLOSSARIO : []).slice().sort((a,b) => b[0].length - a[0].length);
+const GLOSS_MAPA = new Map(GLOSS.map(([t,d]) => [norm(t), d]));
+const GLOSS_RE = GLOSS.length ? new RegExp(`(?<![${LETRAS}])(${GLOSS.map(([t]) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/-/g, "[-\\s]?")).join("|")})(?![${LETRAS}])`, "gi") : null;
+
+function glossar(html){
+  if(!GLOSS_RE) return html;
+  const usados = new Set();
+  return html.split(/(<[^>]+>)/).map(parte => {
+    if(parte.startsWith("<")) return parte;
+    return parte.replace(GLOSS_RE, achado => {
+      const chave = norm(achado).replace(/\s+/g, " ");
+      const def = GLOSS_MAPA.get(chave) || GLOSS_MAPA.get(chave.replace(" ", "-"));
+      if(!def || usados.has(def)) return achado;
+      usados.add(def);
+      return `<span class="termo" tabindex="0" data-def="${esc(def)}">${achado}</span>`;
+    });
+  }).join("");
+}
+
 function cartao(m, termos){
   return `<article class="prop"><i class="bolinha" style="background:${cor(m.tipo)}"></i>
-    <p>${m.ementa ? destacar(m.ementa, termos || []) : "<em>Sem resumo no sistema</em>"}</p>
-    <div class="meta"><span class="etq" style="background:${cor(m.tipo)}">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>${localTxt(m)}
+    <p>${m.ementa ? glossar(destacar(m.ementa, termos || [])) : "<em>Sem resumo no sistema</em>"}</p>
+    ${m.resumo ? `<div class="simples"><b>Em palavras simples:</b> ${glossar(destacar(m.resumo, termos || []))} <span class="simples-aviso">Resumo nosso, para facilitar a leitura. Vale o texto oficial acima.</span></div>` : ""}
+    <div class="meta"><span class="etq" style="background:${cor(m.tipo)}">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}${m.data_futura ? ` <span class="data-suspeita" title="Esta data ainda não chegou. Provável erro de digitação no sistema da Câmara; mostramos como está registrado.">(data futura, provável erro no sistema da Câmara)</span>` : ""}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>${localTxt(m)}
     <a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`;
 }
 
@@ -284,6 +306,7 @@ function metodo(){
     ["Votos", `Mostramos em quantas votações cada um votou e quantas vezes o sistema registra "não votou", sem separar sim e não. São ${n(D.votacoes.total)} votações desde a posse. O motivo de "não votou" não é informado. O crachá do presidente da Câmara não mostra votos, porque quem preside as sessões em geral não vota. ${mesa}`],
     ["Propostas", "Usamos a classificação oficial da Câmara. Uma proposta com mais de um autor conta para cada um. O texto aparece exatamente como está no sistema."],
     ["Bairros e temas", `O bairro vem do texto da indicação. Quando o texto só cita a rua, buscamos a rua no cadastro de CEP dos Correios; nas ruas que passam por vários bairros, usamos o número da casa, se houver. Conferimos esse método com indicações que trazem rua e bairro: ele erra em cerca de 1 a cada 8. Os temas são separados por palavras do texto e também podem errar.`],
+    ["Palavras simples e glossário", "Em projetos de lei, vetos e resoluções, escrevemos abaixo do texto oficial um resumo \"em palavras simples\". Cada resumo foi conferido para não trazer número, nome ou valor que não esteja no texto oficial. Termos técnicos sublinhados mostram uma explicação ao tocar. Na dúvida, vale sempre o texto oficial."],
     ["Pedido não é obra feita", "Uma indicação é um pedido. O sistema da Câmara não informa se a Prefeitura atendeu."],
     ["Só esta legislatura", `Os dados começam na posse dos eleitos em 2024, em ${dataBR(D.legislatura.inicio)}. O robô consulta o sistema duas vezes por dia e não publica se a coleta vier incompleta.`],
     ["Achou um erro?", `Abra a ficha oficial pelo link do crachá e compare. Se a Câmara corrigir o registro, o número daqui muda na atualização seguinte. <a href="https://github.com/sauloteixeira-dev/SAPLFacil/issues/new" target="_blank" rel="noopener">Avise aqui</a>.`],

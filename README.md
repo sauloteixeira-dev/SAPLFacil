@@ -48,3 +48,16 @@ pelo cadastro de CEP dos Correios (ViaCEP). O resultado fica em `dados_fixos/rua
 ```
 python scripts/locais.py raw/materias.json dados_fixos/ruas_viacep.json
 ```
+
+## Glossário e "em palavras simples"
+
+- `site/js/glossario.js`: termos técnicos e explicações curtas. Aparecem sublinhados no texto oficial; tocar mostra a explicação.
+- `dados_fixos/resumos.json`: resumos em linguagem simples (id da matéria → resumo) para projetos de lei, leis complementares,
+  resoluções, vetos e emenda à Lei Orgânica. Cada resumo foi conferido para não ter número, nome ou valor fora do texto oficial.
+  O site mostra o resumo **abaixo** do texto oficial, com o aviso de que vale o texto oficial.
+  Projetos novos que chegarem não ganham resumo automático: precisam ser escritos e conferidos.
+
+## Datas futuras
+
+Se a Câmara registrar uma data que ainda não chegou (erro de digitação), o site mostra a data como está e marca
+"data futura, provável erro no sistema da Câmara".

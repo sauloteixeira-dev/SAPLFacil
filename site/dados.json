@@ -5775,7 +5775,7 @@
 ]
 }
 },
-"gerado_em": "2026-12-11T01:54:58-0300",
+"gerado_em": "2026-12-11T02:18:05-0300",
 "coleta": {
 "coletado_em": "2026-12-11T00:21:22-0300"
 },
@@ -9468,7 +9468,8 @@
 "ementa": "Resposta ao requerimento de n.º 103/2026 de autoria do vereador: Márcio Fernando Costa oriunda da Secretaria Municipal de Defesa Social / setor de trânsito.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"data_futura": true
 },
 {
 "id": 6844,
@@ -9849,7 +9850,8 @@
 "ementa": "Altera a Lei Municipal nº 4.246, de 6 de janeiro de 2011, e suas posteriores modificações, para instituir a Carreira de Serviços Operacionais Educacionais, criar o cargo de provimento efetivo de Agente Operacional Educacional, autorizar, em caráter excepcional e transitório, a prorrogação de contratos administrativos temporários no âmbito da Secretaria Municipal de Educação e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a Lei Municipal nº 4.246 para criar uma carreira e um cargo de concurso (Agente Operacional Educacional) na área da educação, e permite estender por um tempo contratos temporários na Secretaria de Educação."
 },
 {
 "id": 6811,
@@ -10271,7 +10273,8 @@
 "ementa": "Altera a Lei Municipal nº 3.864, de 30 de novembro de 2005, que dispõe sobre o Plano de Cargos, Carreiras e Vencimentos da Câmara Municipal de Alfenas, e dá outras providências.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Muda o plano de cargos e salários dos servidores da Câmara Municipal."
 },
 {
 "id": 6777,
@@ -10293,7 +10296,8 @@
 "ementa": "Estabelece normas para a alienação, mediante doação, de bens imóveis pertencentes ao patrimônio público municipal, revoga a Lei Municipal n° 5.316, de 17 de dezembro de 2024, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria regras para a Prefeitura doar imóveis públicos e cancela a lei anterior sobre o mesmo assunto."
 },
 {
 "id": 6775,
@@ -10304,7 +10308,8 @@
 "ementa": "Autoriza a desafetação e a doação de imóvel público municipal ao Consórcio Intermunicipal de Saúde dos Municípios da Região dos Lagos do Sul de Minas Gerais — CISLAGOS, com encargos, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Permite que a Prefeitura doe um imóvel público ao consórcio de saúde da região (CISLAGOS), com condições que o consórcio precisa cumprir."
 },
 {
 "id": 6774,
@@ -10382,7 +10387,8 @@
 "Matheus Paccini",
 "Rodolfo Inácio",
 "Thalles Gomes"
-]
+],
+"resumo": "Permite que servidores da Câmara trabalhem temporariamente em outro órgão público."
 },
 {
 "id": 6767,
@@ -10546,7 +10552,8 @@
 "ementa": "Altera a Lei Municipal nº 4.985, de 4 de janeiro de 2021, que dispõe sobre a Estrutura Administrativa do Município de Alfenas, sobre os Cargos em Comissão, dá nova organização e outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a lei que organiza as secretarias da Prefeitura e os cargos de chefia sem concurso."
 },
 {
 "id": 6753,
@@ -10763,7 +10770,8 @@
 "ementa": "Institui, no âmbito do Município de Alfenas, a Carteira de Identificação da Mãe Atípica e do Responsável por Pessoa com Deficiência ou Condição que Demande Cuidados Contínuos, e dá outras providências.\nA Câmara Municipal de Alfenas, Estado de Minas Gerais, por seus representantes legais, aprova, e o Prefeito Municipal sanciona a seguinte Lei:\nArt. 1º Fica instituída, no âmbito do Município de Alfenas, a Carteira de Identificação da Mãe Atípica, destinada à identificação e ao reconhecimento das mães que exerçam, de forma habitual, cuidados de filhos com deficiência, transtorno do espectro autista (TEA) ou outras condições de saúde que comprovadamente demandem cuidados contínuos ou apoio significativo.",
 "autores": [
 "Márcio Dunga"
-]
+],
+"resumo": "Cria uma carteira de identificação para mães atípicas e responsáveis por pessoas com deficiência ou que precisam de cuidados contínuos."
 },
 {
 "id": 6737,
@@ -10893,7 +10901,8 @@
 "ementa": "DÁ DENOMINAÇÃO À PISTA DE CAMINHADA LOCALIZADA NO BAIRRO JARDIM AEROPORTO, PARALELA À AVENIDA MANOEL ALVES TAVEIRA, NO MUNICÍPIO DE ALFENAS/MG, E DÁ OUTRAS PROVIDÊNCIAS.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Dá nome oficial à pista de caminhada do bairro Jardim Aeroporto, ao lado da Avenida Manoel Alves Taveira."
 },
 {
 "id": 6726,
@@ -11909,7 +11918,8 @@
 "ementa": "Autoriza a desafetação e a doação de imóvel público municipal ao Consórcio Intermunicipal de Saúde dos Municípios da Região dos Lagos do Sul de Minas Gerais – CISLAGOS, com encargos, e dá outras providências",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Permite que a Prefeitura doe um imóvel público ao consórcio de saúde da região (CISLAGOS), com condições que o consórcio precisa cumprir."
 },
 {
 "id": 6649,
@@ -12037,7 +12047,8 @@
 "ementa": "Institui diretrizes para o combate à cultura de ódio e a promoção da cultura de paz nas escolas da rede municipal de ensino de Alfenas, com atenção especial aos grupos historicamente vulnerabilizados, e dá outras providências.",
 "autores": [
 "Marina Gissi"
-]
+],
+"resumo": "Cria orientações para combater o ódio e promover a paz nas escolas municipais."
 },
 {
 "id": 6636,
@@ -12938,7 +12949,8 @@
 "Matheus Paccini",
 "Rodolfo Inácio",
 "Thalles Gomes"
-]
+],
+"resumo": "Garante que servidores e terceirizados da Câmara continuem recebendo o auxílio-alimentação quando estiverem afastados por motivos previstos em lei."
 },
 {
 "id": 6566,
@@ -13366,7 +13378,8 @@
 "Idalina do Santa Rita",
 "Márcio Dunga",
 "Thalles Gomes"
-]
+],
+"resumo": "Cria o Estatuto Municipal da Pessoa com Autismo (TEA), reunindo princípios e direitos."
 },
 {
 "id": 6526,
@@ -13377,7 +13390,8 @@
 "ementa": "Institui a Política Municipal de Promoção, Prevenção e Proteção da Saúde Mental, em consonância com a Lei Federal nº 10.216/2001 e com a Rede de Atenção Psicossocial, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria a política da cidade para cuidar da saúde mental, seguindo a lei federal e a rede de atendimento psicossocial."
 },
 {
 "id": 6525,
@@ -13581,7 +13595,8 @@
 "ementa": "Institui o Programa Municipal “Alfenas Hidratada” e autoriza o Poder Executivo a fomentar a criação de ilhas de hidratação para pessoas e animais em espaços públicos do Município de Alfenas e dá outras providências.",
 "autores": [
 "Marina Gissi"
-]
+],
+"resumo": "Cria o programa \"Alfenas Hidratada\" e permite que a Prefeitura incentive pontos de água para pessoas e animais em espaços públicos."
 },
 {
 "id": 6509,
@@ -13737,7 +13752,8 @@
 "ementa": "Dispõe sobre o fornecimento de sensores de monitoramento contínuo de glicose aos pacientes com diabetes mellitus tipo 1 residentes no Município de Alfenas e dá outras providências.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Prevê o fornecimento de sensores que medem a glicose o tempo todo para pacientes com diabetes tipo 1 que moram em Alfenas."
 },
 {
 "id": 6496,
@@ -13810,7 +13826,8 @@
 "ementa": "Dispõe sobre a instalação de busto em homenagem ao Dr. Marcos Antônio Fernandes na Praça Padre Afonso Van Graaf, no Município de Alfenas, e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Prevê a instalação de um busto em homenagem ao Dr. Marcos Antônio Fernandes na Praça Padre Afonso Van Graaf."
 },
 {
 "id": 6491,
@@ -13887,7 +13904,8 @@
 "ementa": "Institui o Selo “Unidade de Saúde Amiga da Diversidade no âmbito do Município de Alfenas, destinado ao reconhecimento de boas práticas de acolhimento, atendimento humanizado e promoção da saúde integral da população LGBTIAPN+, e dá outras providências.",
 "autores": [
 "Marina Gissi"
-]
+],
+"resumo": "Cria um selo para reconhecer unidades de saúde com bom acolhimento e atendimento à população LGBTIAPN+."
 },
 {
 "id": 6485,
@@ -14065,7 +14083,8 @@
 "ementa": "Institui, no âmbito do Município de Alfenas, o Programa Municipal Permanente de Valorização da Vida e Promoção da Saúde Mental, com intensificação das ações durante o Setembro Amarelo, e dá outras providências.",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Cria um programa permanente de valorização da vida e saúde mental, com mais ações no Setembro Amarelo."
 },
 {
 "id": 6471,
@@ -14152,7 +14171,8 @@
 "ementa": "Altera a Lei Municipal nº 4.505, de 3 de abril de 2014, que institui meia-entrada para professores da Rede Pública Municipal de Ensino, para ampliar o benefício aos profissionais da educação básica em efetivo exercício no Município de Alfenas e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Amplia a meia-entrada, que hoje vale para professores da rede municipal, para os profissionais da educação básica que trabalham em Alfenas."
 },
 {
 "id": 6465,
@@ -14293,7 +14313,8 @@
 "ementa": "Institui o Fundo Municipal dos Direitos das Mulheres de Alfenas — FMDM, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria um fundo municipal para financiar ações pelos direitos das mulheres."
 },
 {
 "id": 6453,
@@ -14313,7 +14334,8 @@
 "ementa": "Adota o diário oficial dos municípios do Estado de Minas Gerais, instituído e administrado pela AMM, como meio oficial de comunicação dos atos normativos e administrativos do município de alfenas.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Define que os atos oficiais da cidade serão publicados no diário oficial dos municípios de Minas Gerais, mantido pela AMM."
 },
 {
 "id": 6451,
@@ -14340,7 +14362,8 @@
 "ano": 2026,
 "data": "2026-09-18",
 "ementa": "Altera a Lei Municipal nº 5.121, de 16 de dezembro de 2021, para substituir o objeto da contraprestação imobiliária relacionada às obras de asfaltamento da Rodovia Ottoni Ferreira Barbosa, autorizar a desafetação e a transferência do imóvel de matrícula nº 65.307 e dar outras providências.",
-"autores": []
+"autores": [],
+"resumo": "Muda o que o Município dá em troca pelas obras de asfalto da Rodovia Ottoni Ferreira Barbosa e permite transferir um imóvel público ligado a esse acordo."
 },
 {
 "id": 6448,
@@ -14843,7 +14866,8 @@
 "ementa": "Dispõe sobre a implantação gradativa de dispositivos temporizadores regressivos nos semáforos do Município de Alfenas e dá outras providências.",
 "autores": [
 "Jefferson Guigui"
-]
+],
+"resumo": "Prevê a instalação, aos poucos, de contadores de tempo regressivo nos semáforos da cidade."
 },
 {
 "id": 6410,
@@ -15016,7 +15040,8 @@
 "ementa": "Autoriza a abertura de Crédito Adicional Suplementar no Orçamento do Município de Alfenas para o exercício financeiro de 2026, destinado à adequação das dotações orçamentárias relativas às Emendas Impositivas dos Vereadores, em decorrência da redução do percentual de 2% para 1,55% da Receita Corrente Líquida, nos termos da Emenda à Lei Orgânica Municipal nº 29/2026, e dá outras providências",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Ajusta o orçamento de 2026 para as emendas impositivas dos vereadores, porque a parte do orçamento reservada a elas caiu de 2% para 1,55% da receita."
 },
 {
 "id": 6397,
@@ -15192,7 +15217,8 @@
 "ementa": "Institui, no âmbito do Município de Alfenas-MG, o Programa Municipal \"MÃES QUE CRIAM\" – Feiras Inclusivas de Artesanato e Economia Solidária, destinado às mães e cuidadoras atípicas, e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria o programa \"Mães que Criam\", com feiras de artesanato para mães e cuidadoras atípicas."
 },
 {
 "id": 6384,
@@ -15662,7 +15688,8 @@
 "ementa": "Dispõe sobre a fixação, em caráter excepcional, de prazos complementares para conclusão das obras de instalação e/ou expansão dos empreendimentos das empresas que menciona, beneficiárias de doações de imóveis pelo Município de Alfenas-MG, e dá outras providências",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Dá mais prazo para empresas que receberam terrenos da Prefeitura terminarem as obras de instalação ou expansão."
 },
 {
 "id": 6345,
@@ -15684,7 +15711,8 @@
 "ementa": "Estima a receita e fixa a despesa do Município de Alfenas para o exercício financeiro de 2027.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "É o orçamento da cidade para 2027: quanto a Prefeitura prevê arrecadar e quanto pode gastar."
 },
 {
 "id": 6341,
@@ -16412,7 +16440,8 @@
 "ementa": "Institui a Lei Municipal de Integridade e Proteção às Mulheres no Serviço Público, no âmbito do Município de Alfenas/MG, estabelece critérios relacionados à investidura e ao exercício de cargos, funções e contratações públicas por pessoas condenadas por crimes cometidos no contexto de violência doméstica e familiar contra a mulher e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Impede que pessoas condenadas por violência doméstica contra a mulher ocupem cargos ou sejam contratadas pelo Município, e cria regras de proteção às mulheres no serviço público."
 },
 {
 "id": 6283,
@@ -16460,7 +16489,8 @@
 "ementa": "Autoriza a abertura de crédito adicional especial, referente a tendência a excesso de arrecadação nas dotações do orçamento de 2026, no Município de Alfenas",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Coloca no orçamento de 2026 novas despesas, usando dinheiro que a Prefeitura espera arrecadar além do previsto."
 },
 {
 "id": 6280,
@@ -16608,7 +16638,8 @@
 "ementa": "Dispõe sobre a tramitação prioritária dos processos administrativos em que figure como parte ou interessada pessoa em situação de violência doméstica e familiar no âmbito da administração pública municipal direta e indireta de Alfenas/MG, e dá outras providências.",
 "autores": [
 "Marina Gissi"
-]
+],
+"resumo": "Dá prioridade, na Prefeitura, aos processos de pessoas em situação de violência doméstica."
 },
 {
 "id": 6265,
@@ -16791,7 +16822,8 @@
 "ementa": "Institui os Jogos Escolares de Alfenas – JOESA como política pública municipal permanente de esporte educacional e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Torna os Jogos Escolares de Alfenas (JOESA) uma política permanente de esporte nas escolas."
 },
 {
 "id": 6250,
@@ -16941,7 +16973,8 @@
 "ementa": "Altera a composição da Comissão Permanente de Orçamento e Finanças Públicas para o restante do biênio 2025/2026, em decorrência de vacância por falecimento, e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Troca um membro da Comissão de Orçamento e Finanças da Câmara até o fim de 2026, porque a vaga ficou aberta."
 },
 {
 "id": 6238,
@@ -17006,7 +17039,8 @@
 "ementa": "Altera dispositivos da Lei Complementar Municipal nº 1, de 30 de dezembro de 1997, que institui o Código Tributário do Município de Alfenas, relativos ao Imposto sobre a Transmissão Inter Vivos, a qualquer título, por ato oneroso, de bens imóveis e de direitos a eles relativos – ITBI, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda regras do imposto pago quando um imóvel é vendido ou transferido (ITBI), no Código Tributário da cidade."
 },
 {
 "id": 6233,
@@ -17028,7 +17062,8 @@
 "ementa": "Autoriza o Município de Alfenas a manter sua filiação à Associação do Circuito Turístico Lago de Furnas -ACILAGO, autoriza o pagamento de contribuição associativa e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Mantém Alfenas na associação do circuito turístico do Lago de Furnas (ACILAGO) e autoriza pagar a contribuição."
 },
 {
 "id": 6231,
@@ -17039,7 +17074,8 @@
 "ementa": "Institui a Política Municipal de Alfabetização (PMA) no âmbito do Município de Alfenas, estabelece seus fundamentos, princípios, objetivos e diretrizes, aprova o respectivo Plano Municipal de Alfabetização (PMA) e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria a política e o plano da cidade para a alfabetização."
 },
 {
 "id": 6230,
@@ -17050,7 +17086,8 @@
 "ementa": "Encaminha Projeto de Lei que institui o Fórum Municipal de Educação e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria o Fórum Municipal de Educação."
 },
 {
 "id": 6229,
@@ -17061,7 +17098,8 @@
 "ementa": "Autoriza a abertura de Crédito Adicional Especial ao Orçamento do Município de Alfenas para o exercício de 2026 e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Coloca no orçamento de 2026 uma despesa que não estava prevista."
 },
 {
 "id": 6228,
@@ -17149,7 +17187,8 @@
 "ementa": "Institui o Programa de Incentivo à Regularização Fiscal com a Fazenda Pública do Município de Alfenas – PROREFIS 2026 e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria o PROREFIS 2026, um programa para quem deve impostos à Prefeitura regularizar a dívida."
 },
 {
 "id": 6220,
@@ -17160,7 +17199,8 @@
 "ementa": "Altera a Lei Municipal nº 3.254, de 19 de junho de 2001, que dispõe sobre o sistema de concessão de Gratificação de Resultado de Atividade Fiscal - G.R.A.F. e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda as regras de uma gratificação paga aos fiscais da Prefeitura por resultado."
 },
 {
 "id": 6219,
@@ -17171,7 +17211,8 @@
 "ementa": "Altera a Lei Municipal nº 3.244, de 2 de maio de 2001, que Cria a Gratificação de Desempenho por Atividade Fiscal Fazendária GDAFF - e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda as regras de uma gratificação paga aos servidores da fiscalização fazendária."
 },
 {
 "id": 6218,
@@ -17229,7 +17270,8 @@
 "ementa": "Dispõe sobre a proibição de queimadas e da incineração de objetos, resíduos ou materiais como forma de descarte em quaisquer áreas urbanas e rurais no Município de Alfenas – MG, estabelece infrações e sanções administrativas e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Proíbe queimar lixo, resíduos ou objetos para descartá-los, na cidade e na zona rural, e prevê multas."
 },
 {
 "id": 6214,
@@ -17577,7 +17619,8 @@
 "ementa": "Projeto que dispõe sobre a divulgação da relação de medicamentos disponíveis e indisponíveis na Rede Pública Municipal de Saúde de Alfenas e dá outras providências.",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Obriga a divulgar a lista de remédios que há e que faltam na rede municipal de saúde."
 },
 {
 "id": 6189,
@@ -17647,7 +17690,8 @@
 "ementa": "Encaminha VETO TOTAL ao Projeto de Lei nº 83/2025, que dispõe sobre a continuidade mínima dos serviços de saúde durante feriados prolongados e recessos municipais e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "O prefeito barrou inteira a lei aprovada pela Câmara que tratava de manter serviços mínimos de saúde em feriados prolongados e recessos."
 },
 {
 "id": 6184,
@@ -17658,7 +17702,8 @@
 "ementa": "Institui a Política Municipal de Reconhecimento, Demarcação Cultural, Proteção e Valorização dos Povos de Terreiro e das Religiões de Matrizes Africanas no Município de Alfenas, e dá outras providências.",
 "autores": [
 "Marina Gissi"
-]
+],
+"resumo": "Cria uma política para reconhecer, proteger e valorizar os povos de terreiro e as religiões de matriz africana."
 },
 {
 "id": 6183,
@@ -17726,7 +17771,8 @@
 "ementa": "Dispõe sobre critérios de transparência, publicidade, participação popular e motivação técnica para a instalação, manutenção e reavaliação de equipamentos eletrônicos de fiscalização de trânsito no Município de Alfenas e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria regras de transparência e participação da população para instalar e manter radares e outros equipamentos de fiscalização de trânsito."
 },
 {
 "id": 6178,
@@ -17754,7 +17800,8 @@
 "ementa": "Encaminha VETO TOTAL ao Projeto de Lei nº 62/2025, que dispõe sobre a autorização e regulamentação das cavalgadas nos limites do Município de Alfenas e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "O prefeito barrou inteira a lei aprovada pela Câmara que autorizava e regulamentava as cavalgadas na cidade."
 },
 {
 "id": 6176,
@@ -17853,7 +17900,8 @@
 "ementa": "Altera a Lei Municipal nº 4.026, de 02 de abril de 2008, que criou a premiação por produtividade na área de atendimento da Arrecadação, Dívida Ativa e Valor Agregado Fiscal - PPADV e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda as regras de um prêmio por produtividade pago a servidores da arrecadação e da dívida ativa."
 },
 {
 "id": 6167,
@@ -17897,7 +17945,8 @@
 "ementa": "Autoriza nova cessão da servidora pública que menciona, da Prefeitura Municipal de Alfenas para o Fórum Milton Campos da Comarca de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza que uma servidora da Prefeitura continue trabalhando no Fórum de Alfenas."
 },
 {
 "id": 6163,
@@ -18090,7 +18139,8 @@
 "ementa": "Institui a \"Meia-Entrada Pedagógica\" no âmbito do Município de Alfenas, assegura aos profissionais da educação básica o direito ao pagamento de meia-entrada em eventos culturais, artísticos, esportivos e de lazer, e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Garante meia-entrada em eventos culturais, esportivos e de lazer para profissionais da educação básica."
 },
 {
 "id": 6147,
@@ -18263,7 +18313,8 @@
 "ementa": "Altera a Lei Municipal nº 4.709, de 4 de janeiro de 2017, que regulamenta a Lei Municipal nº 4.331, de 11 de outubro de 2011, dispondo sobre a concessão de diárias de viagens aos Vereadores e servidores da Câmara Municipal de Alfenas.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Muda as regras de diárias de viagem pagas a vereadores e servidores da Câmara."
 },
 {
 "id": 6133,
@@ -18731,7 +18782,8 @@
 "ementa": "Autoriza a abertura de crédito adicional especial, referente a tendência a excesso de arrecadação nas dotações do orçamento de 2026, no Município de Alfenas",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Coloca no orçamento de 2026 novas despesas, usando dinheiro que a Prefeitura espera arrecadar além do previsto."
 },
 {
 "id": 6095,
@@ -18859,7 +18911,8 @@
 "ementa": "“Altera Lei N. 5.370, de 19 de dezembro de 2025, que autorizou a reprogramação parcial das emendas impositivas aprovadas e incluídas nas leis orçamentárias anuais referentes aos exercícios financeiros de 2024 e 2025, já modificada pela Lei N. 5.376, de 27 de fevereiro de 2026. ”",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Muda de novo a lei que permitiu remanejar parte das emendas impositivas dos vereadores de 2024 e 2025."
 },
 {
 "id": 6085,
@@ -19056,7 +19109,8 @@
 "ementa": "Autoriza a abertura de crédito adicional especial, referente a tendência a excesso de arrecadação nas dotações do orçamento de 2026, no Município de Alfenas",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Coloca no orçamento de 2026 novas despesas, usando dinheiro que a Prefeitura espera arrecadar além do previsto."
 },
 {
 "id": 6071,
@@ -19067,7 +19121,8 @@
 "ementa": "Altera a Lei Municipal nº 4.026, de 02 de abril de 2008, que criou a premiação por produtividade na área de atendimento da Arrecadação, Dívida Ativa e Valor Agregado Fiscal - PPADV e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda as regras de um prêmio por produtividade pago a servidores da arrecadação e da dívida ativa."
 },
 {
 "id": 6070,
@@ -19203,7 +19258,8 @@
 "ementa": "Institui o Hino Oficial do Município de Alfenas e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Oficializa o hino de Alfenas."
 },
 {
 "id": 6057,
@@ -19537,7 +19593,8 @@
 "ementa": "Institui diretrizes para o incentivo à utilização de tecnologias de Inteligência Artificial no âmbito da Administração Pública do Município de Alfenas.",
 "autores": [
 "Rodolfo Inácio"
-]
+],
+"resumo": "Cria orientações para a Prefeitura usar inteligência artificial."
 },
 {
 "id": 6034,
@@ -19883,7 +19940,8 @@
 "ementa": "Altera o artigo 106-A da Lei Orgânica do Município de Alfenas.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Muda um artigo da Lei Orgânica, a 'constituição' da cidade."
 },
 {
 "id": 6006,
@@ -20163,7 +20221,8 @@
 "ementa": "Institui a Lei Prata da Casa de Alfenas e estabelece contrapartida cultural mínima em favor dos artistas e agentes culturais locais nos eventos financiados com recursos públicos municipais.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Garante uma participação mínima de artistas e agentes culturais da cidade nos eventos pagos com dinheiro público municipal."
 },
 {
 "id": 5984,
@@ -20236,7 +20295,8 @@
 "ementa": "DISPÕE SOBRE DIRETRIZES DE TRANSPARÊNCIA, PLANEJAMENTO E PRIORIZAÇÃO DA APLICAÇÃO DOS RECURSOS ARRECADADOS COM MULTAS DE TRÂNSITO EM AÇÕES DE SEGURANÇA VIÁRIA, ENGENHARIA DE TRÁFEGO E CORREÇÃO DE PONTOS CRÍTICOS DA MALHA VIÁRIA DO MUNICÍPIO DE ALFENAS/MG, E DÁ OUTRAS PROVIDÊNCIAS.",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Define que o dinheiro das multas de trânsito seja usado com transparência em segurança no trânsito e na correção de pontos perigosos das vias."
 },
 {
 "id": 5978,
@@ -20565,7 +20625,8 @@
 "ementa": "Institui o Programa Municipal de Cidadania Fiscal “Alfenas Premia” e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria o programa de cidadania fiscal \"Alfenas Premia\"."
 },
 {
 "id": 5954,
@@ -20696,7 +20757,8 @@
 "ementa": "Dispõe sobre a regulamentação da circulação, fiscalização e apreensão administrativa de bicicletas motorizadas, ciclomotores elétricos, motos elétricas e veículos análogos que produzam poluição sonora, especialmente em razão de escapamentos adulterados, no âmbito do Município de Alfenas, e dá outras providências.",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Cria regras para fiscalizar e apreender bicicletas motorizadas e motos elétricas que fazem barulho, principalmente com escapamento adulterado."
 },
 {
 "id": 5944,
@@ -20821,7 +20883,8 @@
 "ementa": "Dispõe sobre a denominação de ‘Centro Cultural: Coração de Estudante’, em homenagem à obra do maestro Wagner Tiso, a Casa da Cultura de Alfenas.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Dá à Casa da Cultura de Alfenas o nome de \"Centro Cultural: Coração de Estudante\", em homenagem à obra do maestro Wagner Tiso."
 },
 {
 "id": 5934,
@@ -20910,7 +20973,8 @@
 "ementa": "Autoriza o Poder Executivo Municipal a conceder apoio financeiro à Associação Comercial e Industrial de Alfenas — ACIA, para realização do evento ACIA Experience.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Permite que a Prefeitura dê apoio em dinheiro à Associação Comercial e Industrial de Alfenas (ACIA) para o evento ACIA Experience."
 },
 {
 "id": 5926,
@@ -20961,7 +21025,8 @@
 "ementa": "Altera a redação do Art. 39 da Lei n9 5.227, de 04 de agosto de 2023, que dispõe sobre a prorrogação contratual do serviço público de transporte coletivo, para adequá-lo às condições estabelecidas em Termo de Ajustamento de Conduta (TAC) a ser celebrado com a concessionária ALFENAS TRANSPORTE E TURISMO LTDA - ALFETUR.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda um artigo da lei que prorrogou o contrato do ônibus da cidade, para seguir um acordo com o Ministério Público (TAC) que será feito com a empresa ALFETUR."
 },
 {
 "id": 5923,
@@ -20972,7 +21037,8 @@
 "ementa": "Promove a revisão geral anual da remuneração dos agentes públicos municipais, nos termos do inciso X do art. 37 da Constituição Federal de 1988, reajusta o valor do Bônus-Alimentação do Servidor, instituído pela Lei n° 4.895, de 17 de dezembro de 2019, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Dá o reajuste anual dos salários dos servidores e agentes públicos da cidade e aumenta o valor do bônus-alimentação dos servidores."
 },
 {
 "id": 5922,
@@ -21005,7 +21071,8 @@
 "ementa": "DÁ DENOMINAÇÃO DE “PARQUE DAS ÁGUAS VEREADOR JOSÉ BATISTA NETO” AO EQUIPAMENTO PÚBLICO MUNICIPAL CONHECIDO COMO PARQUE DAS ÁGUAS, NO MUNICÍPIO DE ALFENAS/MG, E DÁ OUTRAS PROVIDÊNCIAS.",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Dá ao Parque das Águas o nome oficial de \"Parque das Águas Vereador José Batista Neto\"."
 },
 {
 "id": 5919,
@@ -21521,7 +21588,8 @@
 "ementa": "Institui o Programa \"INVESTE ALFENAS\", destinado ao fomento, atração e captação de investimentos para o desenvolvimento econômico do Município de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria o programa \"Investe Alfenas\", para atrair investimentos e desenvolver a economia da cidade."
 },
 {
 "id": 5874,
@@ -21532,7 +21600,8 @@
 "ementa": "Autoriza nova cessão do servidor público que menciona, da Prefeitura Municipal de Alfenas para a Santa Casa de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza que um servidor da Prefeitura continue trabalhando na Santa Casa de Alfenas."
 },
 {
 "id": 5873,
@@ -22030,7 +22099,8 @@
 "ementa": "Institui a gratificação pela participação como membro de Comissão de Processo Administrativo Disciplinar - CPAD, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria uma gratificação para servidores que participam de comissões que investigam faltas de outros servidores."
 },
 {
 "id": 5833,
@@ -22041,7 +22111,8 @@
 "ementa": "Altera a Lei Municipal nº 4.231, de 3 de dezembro de 2010, que dispõe sobre o Sistema Municipal de Ensino, o Estatuto e o Plano de Cargos, Carreiras e Vencimentos dos Profissionais da Educação, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a lei do ensino municipal e do plano de cargos e salários dos profissionais da educação."
 },
 {
 "id": 5832,
@@ -22470,7 +22541,8 @@
 "ementa": "Institui o Estatuto Municipal da Transparência e Eficiência nas Nomeações para cargos de primeiro escalão do Poder Executivo Municipal e dá outras providências.",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Cria regras de transparência para a nomeação de secretários e outros cargos do primeiro escalão da Prefeitura."
 },
 {
 "id": 5798,
@@ -22810,7 +22882,8 @@
 "ementa": "Dispõe sobre as diretrizes para a elaboração da Lei Orçamentária Anual referente ao exercício financeiro de 2027 e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "É a LDO de 2027: define as prioridades e regras para montar o orçamento de 2027."
 },
 {
 "id": 5773,
@@ -22822,7 +22895,8 @@
 "autores": [
 "Gilmar Costa",
 "Idalina do Santa Rita"
-]
+],
+"resumo": "Obriga as placas de obras públicas da cidade a terem um QR Code, para a população acompanhar e fiscalizar."
 },
 {
 "id": 5772,
@@ -22988,7 +23062,8 @@
 "ementa": "Institui a Lei Municipal de Integridade e Proteção às Mulheres no Serviço Público no âmbito do Município de Alfenas/MG e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria regras de proteção às mulheres no serviço público municipal."
 },
 {
 "id": 5758,
@@ -23476,7 +23551,8 @@
 "ementa": "Altera a Resolução nº 04, de 14 de dezembro de 2016 – Novo Regimento Interno da Câmara Municipal de Alfenas - MG e dá outras providências.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Muda o Regimento Interno, o livro de regras da Câmara."
 },
 {
 "id": 5720,
@@ -23549,7 +23625,8 @@
 "ementa": "Prorroga o prazo para término da obra de instalação da sede da empresa Serv.. Motor Ltda ME no imóvel objeto de doação autorizada pela Lei Municipal n° 5.263/2023, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Dá mais prazo para uma empresa terminar a obra da sede no terreno que recebeu da Prefeitura."
 },
 {
 "id": 5714,
@@ -23877,7 +23954,8 @@
 "ementa": "Altera a Resolução nº 04, de 14 de dezembro de 2016 – Novo Regimento Interno da Câmara Municipal de Alfenas - MG e dá outras providências.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Muda o Regimento Interno, o livro de regras da Câmara."
 },
 {
 "id": 5689,
@@ -24678,7 +24756,8 @@
 "autores": [
 "Márcio Dunga",
 "Rodolfo Inácio"
-]
+],
+"resumo": "Cria coleta de sangue e vacinação em casa para pessoas com autismo (TEA), síndrome de Down e outras condições atípicas."
 },
 {
 "id": 5630,
@@ -25120,7 +25199,8 @@
 "ementa": "Institui no Município de Alfenas o Programa “Cuidar de Quem Cuida”, voltado ao apoio e à promoção da saúde física e mental de mães, pais e responsáveis legais por pessoas com Transtorno do Espectro Autista (TEA).",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Cria o programa \"Cuidar de Quem Cuida\", de apoio à saúde física e mental de pais, mães e responsáveis por pessoas com autismo (TEA)."
 },
 {
 "id": 5598,
@@ -25734,7 +25814,8 @@
 "ementa": "Revoga a Lei Municipal nº 4.855, de 18 de junho de 2019, que cria incentivo à Educação, atividades complementares e/ou afins e Bônus Social para pagamento da dívida ativa municipal e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cancela uma lei que criava incentivos e um bônus social ligados ao pagamento de dívidas com a Prefeitura."
 },
 {
 "id": 5549,
@@ -26093,7 +26174,8 @@
 "ementa": "Institui a Semana Municipal de Saúde Mental e Bem-Estar Emocional nas escolas da Rede Municipal de Ensino e dá outras providências.",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Cria uma semana de saúde mental e bem-estar emocional nas escolas municipais."
 },
 {
 "id": 5521,
@@ -26126,7 +26208,8 @@
 "ementa": "Altera a Lei Municipal nº 5.370, de 19 de dezembro de 2025, que autorizou a reprogramação parcial das emendas impositivas\r\naprovadas e incluídas nas leis orçamentárias anuais referentes aos exercícios financeiros de 2024 e 2025, e deu outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a lei que permitiu remanejar parte das emendas impositivas dos vereadores de 2024 e 2025."
 },
 {
 "id": 5518,
@@ -26722,7 +26805,8 @@
 "ementa": "Ficam unificadas as Reuniões Ordinárias do dia 19/02/2026 e do dia 23/02/2026, bem como do dia 22/04/2026 e do dia 27/04/2026, sendo realizadas de forma única, respectivamente, em 23 de fevereiro de 2026 e 27 de abril de 2026.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Junta duas reuniões da Câmara em uma só: as de 19/02/2026 e 23/02/2026 viram uma em 23 de fevereiro, e as de 22/04/2026 e 27/04/2026 viram uma em 27 de abril."
 },
 {
 "id": 5471,
@@ -27160,7 +27244,8 @@
 "ementa": "Autoriza o Poder Executivo Municipal a conceder subvenção social à Associação de Pais e Amigos dos Excepcionais de Alfenas – APAE, aprova o respectivo Plano de Trabalho e autoriza a adoção das providências orçamentárias necessárias à sua execução",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Permite que a Prefeitura repasse dinheiro à APAE de Alfenas e aprova o plano de trabalho da entidade."
 },
 {
 "id": 5439,
@@ -27171,7 +27256,8 @@
 "ementa": "Aprova o contrato de consórcio público e o estatuto social do Consórcio Interfederativo Minas Gerais - CIMINAS e da Associação dos Municípios Integrados Minas Gerais – AMIMG, autorizando o ingresso do município de Alfenas, Estado de Minas Gerais e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Aprova a entrada de Alfenas no consórcio de municípios CIMINAS e na associação AMIMG."
 },
 {
 "id": 5438,
@@ -27412,7 +27498,8 @@
 "ementa": "Altera a Lei nº 4.569, de 16 de dezembro de 2014, que denomina a via pública que menciona de Joaquim Nunes Terra, regulariza a denominação de via pública no Loteamento Residencial Júlio Alves e dá outras providências.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Corrige o nome oficial de uma rua no loteamento Residencial Júlio Alves, mudando uma lei anterior sobre o nome Joaquim Nunes Terra."
 },
 {
 "id": 5419,
@@ -27604,7 +27691,8 @@
 "ementa": "Autoriza o Poder Executivo Municipal a promover indenização a terceiro, decorrente de danos a estes causados e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza a Prefeitura a pagar indenização a uma pessoa por danos causados a ela."
 },
 {
 "id": 5404,
@@ -27832,7 +27920,8 @@
 "ementa": "Altera a Lei Municipal nº 4.546, de 10 de julho de 2014 que Dispõe sobre a concessão de diárias no âmbito do Poder Executivo do Município de Alfenas e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda as regras de diárias de viagem pagas pela Prefeitura."
 },
 {
 "id": 5387,
@@ -28157,7 +28246,8 @@
 "ementa": "Projeto que institui o \"janeiro branco\" e a campanha estímulo ao cuidado da saúde mental no município de Alfenas, e dá outras providências.",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Cria o Janeiro Branco, campanha de cuidado com a saúde mental."
 },
 {
 "id": 5363,
@@ -28605,7 +28695,8 @@
 "ementa": "Dispõe sobre a obrigatoriedade da realização do teste de glicemia capilar na triagem de atendimentos de urgência e emergência e nas demais unidades de saúde do Município de Alfenas MG, e dá outras providências.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Obriga a fazer o teste de glicemia (furinho no dedo) na triagem dos atendimentos de urgência e nas unidades de saúde da cidade."
 },
 {
 "id": 5329,
@@ -28800,7 +28891,8 @@
 "ementa": "Dispõe sobre a doação de imóveis ao Fundo de Arrendamento Residencial (FAR) para construção de moradias destinadas a alienação para famílias do Programa Minha Casa Minha Vida – Faixa 1 e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Doa terrenos da Prefeitura ao fundo do Minha Casa Minha Vida (FAR) para construir moradias para famílias da Faixa 1 do programa."
 },
 {
 "id": 5312,
@@ -28824,7 +28916,8 @@
 "Braz da Máquina",
 "Cirlei",
 "Rodolfo Inácio"
-]
+],
+"resumo": "Muda as regras para dar nomes a ruas e prédios públicos e para conceder o título de cidadão honorário."
 },
 {
 "id": 5310,
@@ -28896,7 +28989,8 @@
 "ementa": "Institui a obrigatoriedade de realização de plebiscito municipal para decisões relacionadas à prestação dos serviços de abastecimento de água e esgotamento sanitário no município de Alfenas, e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Obriga a fazer plebiscito (votação da população) para decisões sobre o serviço de água e esgoto da cidade."
 },
 {
 "id": 5304,
@@ -29091,7 +29185,8 @@
 "autores": [
 "Márcio Dunga",
 "Matheus Paccini"
-]
+],
+"resumo": "Cria o projeto \"Cinema Acolhe\", com sessões de cinema adaptadas para pessoas com autismo (TEA), na Escola do Legislativo."
 },
 {
 "id": 5290,
@@ -29323,7 +29418,8 @@
 "ementa": "Autoriza a reprogramação parcial das emendas impositivas aprovadas e incluídas nas leis orçamentárias anuais referentes aos exercícios\r\nfinanceiros de 2024 e 2025, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Permite remanejar parte das emendas impositivas dos vereadores dos orçamentos de 2024 e 2025."
 },
 {
 "id": 5271,
@@ -29345,7 +29441,8 @@
 "ementa": "Dispõe sobre a fixação, em caráter excepcional, de prazos complementares para conclusão das obras de instalação e/ou expansão dos empreendimentos das empresas que menciona, beneficiárias de doações de imóveis pelo Município de Alfenas/MG, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Dá mais prazo para empresas que receberam terrenos da Prefeitura terminarem as obras."
 },
 {
 "id": 5269,
@@ -29356,7 +29453,8 @@
 "ementa": "Dispõe sobre a prorrogação, em caráter excepcional, dos prazos de conclusão de obras e instalação de empreendimentos nos imóveis doados às empresas que menciona, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Dá mais prazo para empresas que receberam terrenos da Prefeitura terminarem as obras."
 },
 {
 "id": 5268,
@@ -29367,7 +29465,8 @@
 "ementa": "Altera a Lei Complementar nº 1, de 19 de dezembro de 1997 (Código Tributário Municipal), para adequá-la à Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM e à Declaração de Direitos de Liberdade Econômicа",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda o Código Tributário da cidade para se adequar ao sistema nacional que simplifica a abertura de empresas (REDESIM) e à Lei de Liberdade Econômica."
 },
 {
 "id": 5267,
@@ -29378,7 +29477,8 @@
 "ementa": "Altera a Lei nº 1.344, de 19 de dezembro de 1975 (Código Administrativo Municipal), para disciplinar a emissão eletrônica de alvarás de localização e funcionamento, em conformidade com a Rede Nacional para a Simplificação do Registro e da Legalização de Empresas e Negócios - REDESIM e com a Lei de Liberdade Econômica, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Permite emitir pela internet o alvará de funcionamento de empresas, seguindo o sistema nacional REDESIM e a Lei de Liberdade Econômica."
 },
 {
 "id": 5266,
@@ -29389,7 +29489,8 @@
 "ementa": "Revoga a Lei Municipal nº 4.908, de 20 de dezembro de 2019, que Dispõe sobre a doação de imóvel pertencente ao Município de Alfenas/MG, com obrigação de fazer, para fins empresariais.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cancela uma lei que doava um terreno da Prefeitura para uso de empresa."
 },
 {
 "id": 5265,
@@ -29547,7 +29648,8 @@
 "ementa": "Institui a Política Municipal de Capacitação Permanente dos Servidores Municipais para Identificação, Acolhimento e Encaminhamento de Situações de Violência contra a Mulher, e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria capacitação permanente para servidores identificarem, acolherem e encaminharem casos de violência contra a mulher."
 },
 {
 "id": 5252,
@@ -29630,7 +29732,8 @@
 "ementa": "“Dispõe sobre a continuidade mínima dos serviços de saúde durante feriados prolongados e recessos municipais e dá outras providências. ”",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Prevê manter um mínimo de serviços de saúde funcionando em feriados prolongados e recessos."
 },
 {
 "id": 5245,
@@ -30025,7 +30128,8 @@
 "ementa": "Dispõe sobre a conscientização, no âmbito do Município de Alfenas, para o tratamento e destinação dos materiais recicláveis e dá outras providências.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Prevê ações de conscientização sobre a separação e o destino dos materiais recicláveis."
 },
 {
 "id": 5214,
@@ -30099,7 +30203,8 @@
 "ementa": "Dispõe sobre a identificação obrigatória dos veículos oficiais pertencentes à Câmara Municipal de Alfenas e dá outras providências. ”",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Obriga os veículos oficiais da Câmara a terem identificação."
 },
 {
 "id": 5208,
@@ -31087,7 +31192,8 @@
 "ementa": "Institui o Programa Municipal de Cidadania Fiscal \"Alfenas Premia\", e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria o programa de cidadania fiscal \"Alfenas Premia\"."
 },
 {
 "id": 5130,
@@ -31211,7 +31317,8 @@
 "ementa": "Autoriza a doação de imóvel à Augusta e Respeitável Loja Simbólica Fraternidade Cleuton Cândido Landre, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza a doação de um imóvel da Prefeitura à Loja Simbólica Fraternidade Cleuton Cândido Landre."
 },
 {
 "id": 5120,
@@ -31222,7 +31329,8 @@
 "ementa": "Autoriza a permuta de imóveis entre o Município de Alfenas e o Sindicato dos Agricultores Familiares de Alfenas, com torna em favor do Município, para instalação da sede do Sindicato, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza a troca de imóveis entre a Prefeitura e o Sindicato dos Agricultores Familiares de Alfenas, para a sede do sindicato, com o sindicato pagando a diferença ao Município."
 },
 {
 "id": 5119,
@@ -31363,7 +31471,8 @@
 "ementa": "Altera a Lei Municipal n. 5.109 de 16 de dezembro de 2021, que \"Autoriza permuta de áreas públicas por obras e serviços públicos e dá outras providências\".",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a lei que permite trocar áreas públicas por obras e serviços."
 },
 {
 "id": 5108,
@@ -31858,7 +31967,8 @@
 "ementa": "Autoriza a doação, com encargos, dos bens imóveis que menciona, pertencentes ao Município de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza a doação de imóveis da Prefeitura com condições que quem recebe precisa cumprir."
 },
 {
 "id": 5070,
@@ -33444,7 +33554,8 @@
 "ementa": "Institui, no âmbito do Município de Alfenas, a “Lei Ficha Limpa Municipal contra Crimes de Ódio e Violência”, que proíbe a nomeação para cargos em comissão, funções gratificadas ou de confiança de pessoas condenadas por violência contra a mulher, racismo, crimes hediondos e outros delitos graves, e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria a \"Ficha Limpa Municipal\": proíbe nomear para cargos de confiança pessoas condenadas por violência contra a mulher, racismo, crimes hediondos e outros crimes graves."
 },
 {
 "id": 4950,
@@ -33791,7 +33902,8 @@
 "ementa": "Assunto: Dispõe sobre a obrigatoriedade da utilização de sacos plásticos transparentes para o acondicionamento de materiais recicláveis no Município de Alfenas, e dá outras providências.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Obriga a usar sacos plásticos transparentes para colocar os recicláveis."
 },
 {
 "id": 4921,
@@ -33896,7 +34008,8 @@
 "ementa": "Dispõe sobre a regularização, no âmbito do Município de Alfenas, de edificações irregulares e clandestinas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria regras para regularizar construções irregulares e clandestinas na cidade."
 },
 {
 "id": 4912,
@@ -33918,7 +34031,8 @@
 "ementa": "Altera a Lei Municipal nº 3.534, de 17 de abril de 2003, que estabelece critérios para instalação de antenas de telefonia celular, de microcélulas de telefonia, estações de rádio bases e equipamentos afins, no Município de Alfenas e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda as regras para instalar antenas de celular e equipamentos parecidos na cidade."
 },
 {
 "id": 4910,
@@ -34375,7 +34489,8 @@
 "ementa": "Estima a receita e fixa as despesas do Município de Alfenas para o exercício financeiro de 2026.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "É o orçamento da cidade para 2026: quanto a Prefeitura prevê arrecadar e quanto pode gastar."
 },
 {
 "id": 4873,
@@ -34386,7 +34501,8 @@
 "ementa": "Altera a Lei Municipal nº 5.344, de 18 de julho de 2025 - Lei de Diretrizes Orçamentárias para o exercício financeiro de 2026.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a LDO de 2026, a lei que define as regras para o orçamento de 2026."
 },
 {
 "id": 4872,
@@ -34397,7 +34513,8 @@
 "ementa": "Dispõe sobre o Plano Plurianual do Município de Alfenas para o período de 2026/2029.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "É o PPA 2026/2029: o plano de metas e gastos da Prefeitura para quatro anos."
 },
 {
 "id": 4871,
@@ -34441,7 +34558,8 @@
 "ementa": "Dispõe sobre a instituição e organização, no âmbito do Município de Alfenas, do Sistema Municipal de Políticas Públicas Sobre Drogas – SIMPOD, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria e organiza o sistema municipal de políticas públicas sobre drogas (SIMPOD)."
 },
 {
 "id": 4867,
@@ -34452,7 +34570,8 @@
 "ementa": "Altera a Lei Municipal nº 2.415, de 11 de maio de 1993, que instituiu o Conselho Municipal de Conservação e Defesa do Meio Ambiente - CODEMA, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a lei do conselho municipal de meio ambiente (CODEMA)."
 },
 {
 "id": 4866,
@@ -34983,7 +35102,8 @@
 "ementa": "Autoriza a doação, com encargos, dos bens imóveis que menciona, pertencentes ao Município de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza a doação de imóveis da Prefeitura com condições que quem recebe precisa cumprir."
 },
 {
 "id": 4821,
@@ -35038,7 +35158,8 @@
 "ementa": "Dispõe Sobre a autorização e regulamentação das cavalgadas nos limites da cidade de Alfenas/MG, e dá outras providencias",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Autoriza e cria regras para as cavalgadas na cidade."
 },
 {
 "id": 4816,
@@ -35468,7 +35589,8 @@
 "ementa": "Autoriza a desafetação de imóvel público municipal, objeto da Lei n9 - 5.012/2021, alterada pela Lei nº 5.314/2024, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a finalidade de um imóvel público, para que possa ter outro uso."
 },
 {
 "id": 4783,
@@ -35479,7 +35601,8 @@
 "ementa": "Altera o detalhamento das despesas da Câmara Municipal de Alfenas para o exercício financeiro de 2025.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Muda a divisão das despesas da Câmara no orçamento de 2025."
 },
 {
 "id": 4782,
@@ -35658,7 +35781,8 @@
 "ementa": "Institui no âmbito da Câmara Municipal de Alfenas, a Medalha de Honra ao Mérito Maria Olimpia da Cruz. Destinada à valorização de profissionais negras e negros que se destacam em diversas áreas de atuação.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria na Câmara a Medalha de Honra ao Mérito Maria Olimpia da Cruz, para valorizar profissionais negras e negros que se destacam."
 },
 {
 "id": 4766,
@@ -35680,7 +35804,8 @@
 "ementa": "Institui o Sistema Digital de Gestão de Cemitérios Públicos no Município de Alfenas, abrangendo módulos de administração, digitalização de documentos, mapeamento e localização de jazigos por QR Code, criação de painel digital para familiares, acesso público às informações básicas, infraestrutura tecnológica segura e mecanismos de transparência e controle, com a finalidade de modernizar, organizar e dar maior eficiência e clareza à gestão dos cemitérios municipais",
 "autores": [
 "Jefferson Guigui"
-]
+],
+"resumo": "Cria um sistema digital para os cemitérios públicos, com localização de túmulos por QR Code e informações para as famílias."
 },
 {
 "id": 4764,
@@ -35702,7 +35827,8 @@
 "ementa": "Projeto de Lei que criam as Comissões de Mães e Pais de Crianças Atípicas no âmbito do Município de Alfenas.",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Cria comissões de mães e pais de crianças atípicas na cidade."
 },
 {
 "id": 4761,
@@ -36051,7 +36177,8 @@
 "ementa": "Autoriza o Poder Executivo a ceder a instituições financeiras direitos creditórios relativos a royalties, participações especiais e compensações financeiras relacionados à exploração de petróleo e gás natural, recursos hídricos e minerais e dá outras providências",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Permite que a Prefeitura antecipe com bancos dinheiro que tem a receber de royalties e compensações (petróleo, gás, recursos hídricos e minerais)."
 },
 {
 "id": 4732,
@@ -36073,7 +36200,8 @@
 "ementa": "Dispõe sobre o reconhecimento de crédito relativo a contrapartida financeira efetuada em favor do Município de Alfenas, com base na revogada Lei Municipal nº 4.931/2021, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Reconhece um crédito de um valor pago ao Município com base numa lei que já foi cancelada."
 },
 {
 "id": 4730,
@@ -36106,7 +36234,8 @@
 "ementa": "Dispõe sobre a instituição de adicional de penosidade aos servidores ocupantes do cargo de Auxiliar de Desenvolvimento Humano – ADH, bem\r\ncomo os agentes públicos contratados temporariamente para as mesmas funções, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria um adicional por trabalho penoso para Auxiliares de Desenvolvimento Humano (ADH), inclusive os contratados temporariamente."
 },
 {
 "id": 4727,
@@ -36117,7 +36246,8 @@
 "ementa": "Institui a institui a Loteria Municipal no âmbito do Município de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria a Loteria Municipal de Alfenas."
 },
 {
 "id": 4726,
@@ -36297,7 +36427,8 @@
 "ementa": "Projeto de Lei que dispõe sobre a divulgação listagens de pacientes que aguardam exames, consultas e cirurgias na rede pública de saúde municipal de Alfenas, garantindo transparência e eficiência no gerenciamento da fila de espera, em observância aos princípios da publicidade e eficiência administrativa.",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Obriga a divulgar a lista de pacientes que esperam exames, consultas e cirurgias na rede municipal de saúde, para dar transparência à fila."
 },
 {
 "id": 4713,
@@ -36484,7 +36615,8 @@
 "ementa": "Assunto: Dispõe sobre a ampliação e alteração da composição do Conselho Municipal de Transporte e Trânsito de Alfenas – CMTT, incluindo representantes dos motoristas por aplicativo e dos prestadores de serviços de motoboy.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Amplia o conselho municipal de trânsito (CMTT), incluindo representantes de motoristas de aplicativo e motoboys."
 },
 {
 "id": 4698,
@@ -36546,7 +36678,8 @@
 "ementa": "DISPÕE SOBRE A FILIAÇÃO DESTA CÂMARA MUNICIPAL À ASSOCIAÇÃO PARA A MOBILIZAÇÃO E UNIÃO DAS CÂMARAS MUNICIPAIS DE MINAS GERAIS",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Filia a Câmara de Alfenas a uma associação de câmaras municipais de Minas Gerais."
 },
 {
 "id": 4691,
@@ -36582,7 +36715,8 @@
 "ementa": "Dispõe sobre normas de proteção e bem-estar de equídeos (equinos, muares e asininos) em cavalgadas e eventos equestres no Município de Alfenas, institui a obrigatoriedade de alvará específico, e dá outras providências",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Cria regras de proteção a cavalos, mulas e jumentos em cavalgadas e eventos, com alvará obrigatório."
 },
 {
 "id": 4688,
@@ -36657,7 +36791,8 @@
 "ementa": "Institui o Programa de Naming Rights para cessão onerosa de direito à nomeação de eventos, bens e equipamentos públicos do Município de Alfenas e dá outras providências",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Permite que a Prefeitura cobre para dar nome a eventos, bens e equipamentos públicos (naming rights)."
 },
 {
 "id": 4682,
@@ -37081,7 +37216,8 @@
 "ementa": "Dispõe sobre a obrigatoriedade de comunicação às autoridades competentes, por síndicos e administradores de condomínios residenciais e comerciais, em caso de ocorrência ou indícios de violência doméstica e familiar, no âmbito do Município de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Obriga síndicos e administradores de condomínios a avisar as autoridades quando houver violência doméstica ou sinais dela."
 },
 {
 "id": 4649,
@@ -37259,7 +37395,8 @@
 "ementa": "Dispõe sobre a proteção da imagem de crianças e adolescentes nas redes sociais, combate à adultização e à hipersexualização infantil, e dá outras providências, no âmbito do Município de Alfenas.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria regras para proteger a imagem de crianças e adolescentes nas redes sociais e combater a adultização e a hipersexualização infantil."
 },
 {
 "id": 4633,
@@ -37753,7 +37890,8 @@
 "ementa": "Denomina o Complexo Esportivo da Vila Formosa e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Dá nome ao Complexo Esportivo da Vila Formosa."
 },
 {
 "id": 4593,
@@ -37907,7 +38045,8 @@
 "ementa": "Institui o Programa Municipal de Casamento Coletivo como forma de garantir a união civil entre pessoas em situação de vulnerabilidade social.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria um programa de casamento coletivo para pessoas em situação de vulnerabilidade social."
 },
 {
 "id": 4579,
@@ -37940,7 +38079,8 @@
 "ementa": "Institui o Programa de Incentivo à Regularização Fiscal com a Fazenda Pública do Município de Alfenas – PROREFIS 2025 e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria o PROREFIS 2025, um programa para quem deve impostos à Prefeitura regularizar a dívida."
 },
 {
 "id": 4576,
@@ -37973,7 +38113,8 @@
 "ementa": "Altera a Lei Municipal nº 4.231, de 3 de dezembro de 2010, que dispõe sobre o Sistema Municipal de Ensino, o Estatuto e o Plano de Cargos, Carreiras e Vencimentos dos Profissionais da Educação, promovendo a criação dos cargos de Monitor de Transporte Escolar, Secretário Escolar e Profissional de Apoio, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda o plano de cargos da educação e cria os cargos de Monitor de Transporte Escolar, Secretário Escolar e Profissional de Apoio."
 },
 {
 "id": 4573,
@@ -38911,7 +39052,8 @@
 "ementa": "Institui, no Município de Alfenas, a Semana Municipal de Prevenção, Conscientização e Combate ao Uso de Drogas.",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Cria uma semana municipal de prevenção e combate ao uso de drogas."
 },
 {
 "id": 4536,
@@ -38968,7 +39110,8 @@
 "Rodolfo Inácio",
 "Thalles Gomes",
 "Zé Batista"
-]
+],
+"resumo": "Cria no PPA uma ação de fortalecimento da segurança pública chamada \"Alfenas Protegida\", dentro do programa Alfenas Segura."
 },
 {
 "id": 4493,
@@ -38990,7 +39133,8 @@
 "ementa": "Autoriza a doação, com encargos, dos bens imóveis que menciona, pertencentes ao Município de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza a doação de imóveis da Prefeitura com condições que quem recebe precisa cumprir."
 },
 {
 "id": 4491,
@@ -39001,7 +39145,8 @@
 "ementa": "Dispõe sobre a obrigatoriedade de consulta prévia à comunidade escolar pelo Município de Alfenas, para fins de absorção dos anos iniciais e finais do ensino fundamental das escolas públicas estaduais e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Obriga a Prefeitura a consultar a comunidade escolar antes de assumir anos do ensino fundamental de escolas estaduais."
 },
 {
 "id": 4490,
@@ -39041,7 +39186,8 @@
 "ementa": "Altera a denominação da política pública descrita na Lei Municipal n. 5.291, de 09 de julho de 2024, de SIMPAD - Sistema Municipal Antidrogas  para SIMPAD - Sistema Municipal Sobre Drogas  e dá outras providências",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda o nome do sistema municipal sobre drogas: de \"Sistema Municipal Antidrogas\" para \"Sistema Municipal Sobre Drogas\" (SIMPAD)."
 },
 {
 "id": 4487,
@@ -40149,7 +40295,8 @@
 "ementa": "Autoriza a abertura de crédito adicional suplementar e especial, para atender o remanejamento das emendas impositivas previstas na Lei Municipal nº 5.310, nos moldes do inciso III do §6° do art. 106- A da Lei Orgânica Município de Alfenas, inseridos pela emenda 28, de 04 de dezembro de 2023.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Ajusta o orçamento para remanejar as emendas impositivas dos vereadores previstas na Lei Orçamentária Anual (Lei nº 5.310)."
 },
 {
 "id": 4398,
@@ -40508,7 +40655,8 @@
 "ementa": "Institui a Campanha Permanente de Arrecadação de Alimentos não perecíveis e/ou produtos de limpeza e higiene, durante o período de realização de eventos públicos artísticos, realizados pelo Poder Público Municipal, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria uma campanha permanente de arrecadação de alimentos e produtos de limpeza e higiene nos eventos artísticos da Prefeitura."
 },
 {
 "id": 4369,
@@ -40519,7 +40667,8 @@
 "ementa": "Dispõe sobre o prazo de vinculação ao Município dos Agentes Comunitários de Saúde e Agentes de Combate às Endemias contratados através do processo seletivo público deflagrado pelo Edital nº 001/2023.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Define por quanto tempo os Agentes Comunitários de Saúde e Agentes de Combate às Endemias contratados pelo processo seletivo de 2023 ficam vinculados ao Município."
 },
 {
 "id": 4368,
@@ -40633,7 +40782,8 @@
 "ementa": "Dispõe sobre a obrigatoriedade de prestação de socorro a animais atropelados no Município de Alfenas - MG e dá outras providências..",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Obriga a prestar socorro a animais atropelados na cidade."
 },
 {
 "id": 4359,
@@ -41012,7 +41162,8 @@
 "ementa": "Dispõe sobre a criação de espaço reservado e acessível para pessoas com deficiência física em eventos culturais, shows artísticos, esportivos e similares.",
 "autores": [
 "Cirlei"
-]
+],
+"resumo": "Cria espaço reservado e acessível para pessoas com deficiência física em shows, eventos culturais e esportivos."
 },
 {
 "id": 4330,
@@ -41057,7 +41208,8 @@
 "autores": [
 "Cirlei",
 "Matheus Paccini"
-]
+],
+"resumo": "Muda o nome da Praça da Saudade para \"Praça da Saudade Hesse Luiz Pereira\"."
 },
 {
 "id": 4326,
@@ -41575,7 +41727,8 @@
 "autores": [
 "Cirlei",
 "Matheus Paccini"
-]
+],
+"resumo": "Muda o nome da Praça da Saudade para \"Praça da Saudade Prefeito Hesse Luiz Pereira\"."
 },
 {
 "id": 4285,
@@ -41619,7 +41772,8 @@
 "ementa": "Reajusta o valor do Bônus-Alimentação do Servidor instituído pela Lei Municipal nº 4.895, de 17 de dezembro de 2019, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Aumenta o valor do bônus-alimentação dos servidores."
 },
 {
 "id": 4281,
@@ -41630,7 +41784,8 @@
 "ementa": "Promove a revisão geral anual da remuneração dos agentes públicos municipais, nos termos do inciso X do art. 37 da Constituição Federal de 1988, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Dá o reajuste anual dos salários dos servidores e agentes públicos da cidade."
 },
 {
 "id": 4280,
@@ -41783,7 +41938,8 @@
 "ementa": "Institui a Política Municipal de Educação para o Trânsito nas Escolas Públicas.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria a política de educação para o trânsito nas escolas públicas."
 },
 {
 "id": 4268,
@@ -42051,7 +42207,8 @@
 "ementa": "Altera a Lei nº 4.895, de 17 de dezembro de 2019, que instituiu o BônusAlimentação e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a lei do bônus-alimentação dos servidores."
 },
 {
 "id": 4248,
@@ -42062,7 +42219,8 @@
 "ementa": "Concede a recomposição salarial aos servidores ocupantes de cargos de provimento efetivo, comissionados, contratados e inativos junto ao Poder Executivo, bem como aos Conselheiros Tutelares, e garante a recomposição inflacionária dos subsídios do Prefeito e Vice-Prefeito Municipal, no âmbito do Município de Alfenas e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Dá a recomposição salarial aos servidores da Prefeitura (efetivos, comissionados, contratados e aposentados) e aos conselheiros tutelares, e corrige pela inflação o salário do prefeito e do vice."
 },
 {
 "id": 4247,
@@ -42259,7 +42417,8 @@
 "Márcio Dunga",
 "Matheus Paccini",
 "Thalles Gomes"
-]
+],
+"resumo": "Cria uma campanha e um dia municipal de conscientização sobre os perigos e o vício em jogos de azar online (apostas)."
 },
 {
 "id": 4232,
@@ -42480,7 +42639,8 @@
 "ementa": "Projeto de Lei que institui o mês de maio como “Maio Laranja” para Conscientização e Prevenção Contra o Abuso Sexual de Crianças e Adolescentes no Município de Alfenas, bem como o dia 18 de maio como o dia Municipal de prevenção e combate contra o abuso e a exploração sexual de crianças e adolescentes e dá outras providências”",
 "autores": [
 "Gilmar Costa"
-]
+],
+"resumo": "Cria o Maio Laranja e o dia 18 de maio como dia municipal de combate ao abuso e à exploração sexual de crianças e adolescentes."
 },
 {
 "id": 4216,
@@ -42675,7 +42835,8 @@
 "ementa": "Garante, no âmbito do Município de Alfenas, o pagamento do piso salarial aos profissionais da Odontologia, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Garante o pagamento do piso salarial aos profissionais da odontologia."
 },
 {
 "id": 4200,
@@ -42697,7 +42858,8 @@
 "ementa": "Dispõe sobre o Regime Jurídico dos servidores públicos do Município de Alfenas, suas autarquias e fundações, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cria o Regime Jurídico dos servidores públicos da cidade: as regras gerais do trabalho deles."
 },
 {
 "id": 4198,
@@ -42708,7 +42870,8 @@
 "ementa": "Dispõe sobre o auxílio alimentação aos servidores do Poder Legislativo, incluindo os funcionários terceirizados.",
 "autores": [
 "Mesa Diretora 2025-2026"
-]
+],
+"resumo": "Cria o auxílio-alimentação para servidores e terceirizados da Câmara."
 },
 {
 "id": 4197,
@@ -42756,7 +42919,8 @@
 "Idalina do Santa Rita",
 "Márcio Dunga",
 "Thalles Gomes"
-]
+],
+"resumo": "Cria o Estatuto Municipal da Pessoa com Autismo (TEA) e uma política de atendimento aos seus direitos."
 },
 {
 "id": 4193,
@@ -42845,7 +43009,8 @@
 "Rodolfo Inácio",
 "Thalles Gomes",
 "Zé Batista"
-]
+],
+"resumo": "Remaneja as emendas impositivas dos vereadores previstas na Lei Orçamentária Anual (Lei nº 5.310)."
 },
 {
 "id": 4187,
@@ -43920,7 +44085,8 @@
 "Gilmar Costa",
 "Idalina do Santa Rita",
 "Thalles Gomes"
-]
+],
+"resumo": "Inclui educação financeira nas escolas municipais, com planejamento, consumo consciente e prevenção às apostas online."
 },
 {
 "id": 4064,
@@ -44080,7 +44246,8 @@
 "ementa": "Revoga a Lei Municipal n° Lei n° 4.929, de 20 de dezembro de 2019, que autorizou a doação de imóvel pertencente ao Município de Alfenas, com obrigação de fazer, para fins empresariais.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cancela uma lei que doava um terreno da Prefeitura para uso de empresa."
 },
 {
 "id": 4047,
@@ -44103,7 +44270,8 @@
 "autores": [
 "Ednilson",
 "Thalles Gomes"
-]
+],
+"resumo": "Cria a Declaração Municipal de Direitos de Liberdade Econômica, aplicando na cidade a lei federal e a lei estadual sobre o tema."
 },
 {
 "id": 4045,
@@ -44147,7 +44315,8 @@
 "ementa": "Dispõe sobre as diretrizes para a elaboração da Lei Orçamentária Anual referente ao exercício financeiro de 2026 e dá outras providências",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "É a LDO de 2026: define as prioridades e regras para montar o orçamento de 2026."
 },
 {
 "id": 4042,
@@ -44550,7 +44719,8 @@
 "ementa": "Institui no âmbito da Câmara Municipal de Alfenas, a Medalha Educacional Stela Rogati e dá outras providências.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria na Câmara a Medalha Educacional Stela Rogati."
 },
 {
 "id": 4015,
@@ -44729,7 +44899,8 @@
 "ementa": "Instituir a Política de Vigilância da Rede Municipal de Ensino de Alfenas;",
 "autores": [
 "Thalles Gomes"
-]
+],
+"resumo": "Cria uma política de vigilância nas escolas municipais."
 },
 {
 "id": 4002,
@@ -46078,7 +46249,8 @@
 "ementa": "Revoga a Lei Municipal nº Lei n° 4.931, de 20 de dezembro de 2019, que autorizou a doação de imóvel pertencente ao Município de Alfenas, com obrigação de fazer, para fins empresariais.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Cancela uma lei que doava um terreno da Prefeitura para uso de empresa."
 },
 {
 "id": 3908,
@@ -46089,7 +46261,8 @@
 "ementa": "Autoriza nova cessão da servidora pública que menciona, do Poder Executivo para o Poder Legislativo do Município de Alfenas, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza que uma servidora da Prefeitura continue trabalhando na Câmara."
 },
 {
 "id": 3907,
@@ -46100,7 +46273,8 @@
 "ementa": "Altera a Lei Municipal nº 4.550, de 9 de setembro de 2014, que instituiu o Conselho Municipal de Proteção e Defesa dos Animais e deu outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda a lei do conselho municipal de proteção e defesa dos animais."
 },
 {
 "id": 3906,
@@ -46111,7 +46285,8 @@
 "ementa": "Equipara o cargo de Procurador-Geral do Município de Alfenas ao cargo de Secretário Municipal, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Coloca o cargo de Procurador-Geral do Município no mesmo nível de secretário municipal."
 },
 {
 "id": 3905,
@@ -46122,7 +46297,8 @@
 "ementa": "Autoriza a cessão do servidor público que menciona, do Poder Executivo do Município de Alfenas ao Ministério Público do Estado de Minas Gerais, e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Autoriza que um servidor da Prefeitura trabalhe no Ministério Público de Minas Gerais."
 },
 {
 "id": 3904,
@@ -46133,7 +46309,8 @@
 "ementa": "Altera a Lei Municipal nº 3.137, de 22 de setembro de 1999, que dispõe sobre a aprovação de loteamentos fechados condominiais para formação de chácaras ou sítios de recreio localizados em zona rural e dá outras providências.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"resumo": "Muda as regras para aprovar loteamentos fechados de chácaras e sítios na zona rural."
 },
 {
 "id": 3903,
@@ -46287,7 +46464,8 @@
 "ementa": "Reconhece a cavalgada tradicional como relevante interesse cultural de Alfenas e institui o \"Dia da Cavalgada\", no calendário oficial de eventos e dá outras providências.",
 "autores": [
 "Braz da Máquina"
-]
+],
+"resumo": "Reconhece a cavalgada tradicional como de interesse cultural e cria o Dia da Cavalgada no calendário da cidade."
 },
 {
 "id": 3894,
@@ -46794,7 +46972,8 @@
 "ementa": "Institui o Projeto Câmara Mirim no âmbito do Poder Legislativo Alfenense.",
 "autores": [
 "Matheus Paccini"
-]
+],
+"resumo": "Cria o projeto Câmara Mirim na Câmara de Alfenas."
 },
 {
 "id": 3860,
@@ -47190,7 +47369,8 @@
 "ementa": "Autoriza a convocação do(a) suplente do Vereador que menciona.",
 "autores": [
 "Mesa Diretora - MD"
-]
+],
+"resumo": "Autoriza chamar o suplente de um vereador para assumir a vaga."
 },
 {
 "id": 3837,
@@ -47676,7 +47856,8 @@
 "ementa": "Ficam unificadas as Reuniões Ordinárias do dia 06/03/2025 e do dia 10/03/2025, sendo realizadas de forma única em 10 de março de 2022.",
 "autores": [
 "Mesa Diretora - MD"
-]
+],
+"resumo": "Junta as reuniões ordinárias de 06/03/2025 e 10/03/2025 em uma só."
 },
 {
 "id": 3808,
@@ -48722,7 +48903,8 @@
 "ementa": "Dispõe sobre a aplicação de sanções administrativas pelo Município de Alfenas às pessoas flagradas portando ou consumindo drogas ilícitas em espaços públicos e dá outras providências.",
 "autores": [
 "Pedrinho Minas Acontece"
-]
+],
+"resumo": "Prevê punições administrativas, aplicadas pela Prefeitura, para quem for flagrado portando ou usando drogas ilícitas em espaços públicos."
 },
 {
 "id": 3730,
