@@ -18,6 +18,7 @@
 <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
+<a class="pular" href="#busca">Pular para a busca</a>
 <nav class="menu" id="menu" aria-label="Seções do site">
   <div class="menu-in">
     <a class="menu-marca" href="#topo">Alfenas <span>em Dados</span></a>
@@ -110,7 +111,8 @@
             <button class="af" data-f="pedestre" aria-pressed="false">Atropelamentos</button>
             <button class="af" data-f="grave" aria-pressed="false">Com morte ou ferido grave</button>
           </div>
-          <div id="acid-mapa" class="acid-mapa" role="img" aria-label="Mapa de Alfenas com os acidentes de trânsito com vítima"><p class="acid-carregando">Carregando o mapa…</p></div>
+          <p class="so-leitor">O mapa abaixo é visual. Os mesmos locais estão em texto na lista "Os pontos com mais acidentes", logo depois do mapa.</p>
+          <div id="acid-mapa" class="acid-mapa" role="region" aria-label="Mapa de Alfenas com os acidentes de trânsito com vítima"><p class="acid-carregando">Carregando o mapa…</p></div>
           <div class="acid-legenda" aria-hidden="true">
             <span><i style="background:#FF4D4D"></i>Morte</span><span><i style="background:#FF9F1C"></i>Ferido grave</span><span><i style="background:#FFD84D"></i>Ferido leve</span><span><i style="background:#9AA9B3"></i>Sem lesão ou não informado</span>
           </div>

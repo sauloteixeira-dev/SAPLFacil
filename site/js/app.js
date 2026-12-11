@@ -60,7 +60,7 @@ function iniciar(){
   $("rodape-coleta").textContent = `Coleta de ${dataCurta(coleta)}.`;
 
   const tiles = [["", D.materias.length, "documentos na Câmara desde a posse"],["IND", contar("IND"), "indicações"],["MOC", contar("MOC"), "moções"],["PLO", contar("PLO"), "projetos de lei"]];
-  $("tiles").innerHTML = tiles.map(([t,v,txt]) => `<button class="tile" data-t="${t}"><b style="color:${t ? cor(t) : "var(--ink)"}">${n(v)}</b><span>${txt}</span></button>`).join("");
+  $("tiles").innerHTML = tiles.map(([t,v,txt]) => `<button class="tile" data-t="${t}"><b style="--c:${t ? cor(t) : "var(--ink)"}">${n(v)}</b><span>${txt}</span></button>`).join("");
   $("tiles").onclick = e => { const b = e.target.closest(".tile"); if(b) irParaBusca(b.dataset.t); };
 
   $("chips").innerHTML = CHIPS.map(([k,t]) => `<button class="chip" data-t="${k}">${t}</button>`).join("")
@@ -76,8 +76,8 @@ function iniciar(){
   const soma = principais.reduce((s,t) => s + cont[t], 0);
   $("tipos-sub").textContent = `${n(soma)} propostas apresentadas na Câmara desde ${dataBR(D.legislatura.inicio)}, por vereadores e pela Prefeitura. Usamos a classificação oficial da Câmara. Toque em um tipo para ler uma por uma.`;
   $("barra").innerHTML = principais.map(t => `<i style="flex:${cont[t]};background:${cor(t)}"></i>`).join("");
-  $("tipos-cards").innerHTML = principais.map(t => `<button class="tipo-card" data-t="${t}" style="background:color-mix(in srgb, ${cor(t)} 12%, var(--card))">
-      <b style="color:${cor(t)}">${n(cont[t])}</b><strong>${PLURAL[t]}</strong><span>${EXPLICA[t] || ""}</span><em style="color:${cor(t)}">Ver todas</em></button>`).join("");
+  $("tipos-cards").innerHTML = principais.map(t => `<button class="tipo-card" data-t="${t}" style="--c:${cor(t)};background:color-mix(in srgb, ${cor(t)} 12%, var(--card))">
+      <b>${n(cont[t])}</b><strong>${PLURAL[t]}</strong><span>${EXPLICA[t] || ""}</span><em>Ver todas</em></button>`).join("");
   $("tipos-cards").onclick = e => { const b = e.target.closest(".tipo-card"); if(b) irParaBusca(b.dataset.t); };
 
   const emEx = D.fichas.filter(f => f.em_exercicio).length;
@@ -141,11 +141,25 @@ function glossar(html){
   }).join("");
 }
 
+// resposta da Prefeitura registrada no sistema da Câmara (ligada pelo número citado na resposta)
+function respostaTxt(m){
+  const rs = (m.resp || []);
+  const resp = rs.filter(r => r.k === "resposta"), prazo = rs.filter(r => r.k === "prazo");
+  if(resp.length){
+    const r = resp[resp.length - 1];
+    return `<p class="resposta ok"><b>A Prefeitura respondeu</b> em ${dataCurta(r.data)}. <a href="${SAPL}/materia/${r.id}" target="_blank" rel="noopener">Ler a resposta</a></p>`;
+  }
+  if(prazo.length) return `<p class="resposta prazo"><b>A Prefeitura pediu mais prazo</b> em ${dataCurta(prazo[prazo.length - 1].data)}. <a href="${SAPL}/materia/${prazo[prazo.length - 1].id}" target="_blank" rel="noopener">Ver o pedido</a></p>`;
+  if(m.tipo === "REQ") return `<p class="resposta nada">Nenhuma resposta da Prefeitura registrada no sistema da Câmara até agora.</p>`;
+  return "";
+}
+
 function cartao(m, termos){
   return `<article class="prop"><i class="bolinha" style="background:${cor(m.tipo)}"></i>
     <p>${m.ementa ? glossar(destacar(m.ementa, termos || [])) : "<em>Sem resumo no sistema</em>"}</p>
     ${m.resumo ? `<div class="simples"><b>Em palavras simples:</b> ${glossar(destacar(m.resumo, termos || []))} <span class="simples-aviso">Resumo nosso. Vale o texto oficial.</span></div>` : ""}
-    <div class="meta"><span class="etq" style="background:${cor(m.tipo)}">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}${m.data_futura ? ` <span class="data-suspeita" title="Esta data ainda não chegou. Provável erro de digitação no sistema da Câmara; mostramos como está registrado.">(data futura, provável erro no sistema da Câmara)</span>` : ""}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>${localTxt(m)}
+    ${respostaTxt(m)}
+    <div class="meta"><span class="etq" style="background:color-mix(in srgb, ${cor(m.tipo)} 68%, #000)">${esc(SING[m.tipo] || m.tipo)}</span><span>${dataCurta(m.data)}${m.data_futura ? ` <span class="data-suspeita" title="Esta data ainda não chegou. Provável erro de digitação no sistema da Câmara; mostramos como está registrado.">(data futura, provável erro no sistema da Câmara)</span>` : ""}</span><span>nº ${m.numero}/${m.ano}</span><span>${esc(m.autores.join(", "))}</span>${localTxt(m)}
     <a href="${SAPL}/materia/${m.id}" target="_blank" rel="noopener">Abrir na Câmara</a></div></article>`;
 }
 
@@ -279,8 +293,8 @@ function cracha(f){
         <div><b>${n(v.votou)}</b><span>vezes que votou</span></div>
       </div>
       <p class="explica-votos">Ele preside as sessões. Em regra, quem preside comanda a votação e só vota em casos como desempate. Por isso o número é baixo.</p>` : `<div class="caixas">
-        <div><b>${n(v.votou)}</b><span>votações em que votou</span></div>
-        <div><b>${n(v.nao_votou)}</b><span>vezes que não votou</span></div>
+        <div><b>${n(v.votou + v.nao_votou)}</b><span>votações nas sessões em que esteve</span></div>
+        <div><b>${n(v.votou)}</b><span>vezes que votou</span></div>
       </div>`}
       <p class="titulo-bloco">O que propôs desde a posse (${n(total)})</p>
       <div class="barra" aria-hidden="true">${mats.map(([t,ids]) => `<i style="flex:${ids.length};background:${cor(t)}"></i>`).join("")}</div>
@@ -369,7 +383,7 @@ function metodo(){
     ["Presença", `Conta a presença registrada em cada sessão. Foram ${n(s.total)} sessões desde a posse; ${s.sem_lancamento.length ? `${s.sem_lancamento.length} ficaram de fora porque o sistema não registrou a presença de ninguém nelas.` : "todas têm presença registrada."}`],
     ["Sem registro não é falta", `O sistema tem um campo para justificar ausências, mas ${D.justificativas_registradas === 0 ? "nenhuma justificativa está registrada nele" : n(D.justificativas_registradas) + " estão registradas"}. Por isso mostramos "sem presença registrada", e não "falta".`],
     ["Quem entrou ou saiu no meio", "Cada vereador é contado a partir de quando assumiu. Quando o sistema não informa a data de entrada, usamos uma fonte pública, registrada no código aberto. Sem fonte, mostramos só o número de presenças, sem porcentagem."],
-    ["Votos", `Mostramos em quantas votações cada um votou e quantas vezes o sistema registra "não votou", sem separar sim e não. São ${n(D.votacoes.total)} votações desde a posse. O motivo de "não votou" não é informado. No crachá do presidente da Câmara há uma explicação: quem preside as sessões em regra só vota em casos como desempate. ${mesa}`],
+    ["Votos", `Mostramos quantas votações aconteceram nas sessões em que cada vereador estava presente e em quantas ele votou, sem separar sim e não. São ${n(D.votacoes.total)} votações desde a posse. O sistema não informa por que alguém deixou de votar (licença, saída da sessão, impedimento), então o site não mostra essa diferença como falta. No crachá do presidente da Câmara há uma explicação: quem preside as sessões em regra só vota em casos como desempate. ${mesa}`],
     ["Propostas", "Usamos a classificação oficial da Câmara. Uma proposta com mais de um autor conta para cada um. O texto aparece exatamente como está no sistema."],
     ["Bairros e temas", `O bairro vem do texto da indicação. Quando o texto só cita a rua, buscamos a rua no cadastro de CEP dos Correios; nas ruas que passam por vários bairros, usamos o número da casa, se houver. Conferimos esse método com indicações que trazem rua e bairro: ele erra em cerca de 1 a cada 8. Os temas são separados por palavras do texto e também podem errar.`],
     ["Palavras simples e glossário", "Em projetos de lei, vetos e resoluções, escrevemos abaixo do texto oficial um resumo \"em palavras simples\". Cada resumo foi conferido para não trazer número, nome ou valor que não esteja no texto oficial. Termos técnicos sublinhados mostram uma explicação ao tocar. Na dúvida, vale sempre o texto oficial."],
@@ -378,6 +392,7 @@ function metodo(){
     ["Pedido não é obra feita", "Uma indicação é um pedido. O sistema da Câmara não informa se a Prefeitura atendeu."],
     ["Só esta legislatura", `Os dados começam na posse dos eleitos em 2024, em ${dataBR(D.legislatura.inicio)}. O robô consulta o sistema duas vezes por dia e não publica se a coleta vier incompleta.`],
     ["Achou um erro?", `Use o botão <a href="${CORRECAO}?sobre=Geral" target="_blank" rel="noopener">Pedir correção</a>, que também está em cada crachá. Se o erro for do site, a correção sai em até 7 dias. Se o dado estiver assim no sistema da Câmara, o site mantém o registro oficial e acrescenta uma nota dizendo que ele foi contestado.`],
+    ["Respostas da Prefeitura", "Quando a Prefeitura responde um requerimento, a resposta entra no sistema da Câmara como um documento próprio que cita o número do pedido. O site liga os dois por esse número. Se a resposta cita outro vereador, a ligação não é feita. Respostas enviadas só por ofício, fora do sistema, não aparecem aqui."],
     ["Correções feitas", CORRECOES.length ? CORRECOES.map(c => `${c.data}: ${esc(c.texto)}`).join("<br>") : "Nenhuma até agora."],
   ];
   $("metodo-lista").innerHTML = itens.map(([t,x]) => `<div><strong>${t}</strong>${x}</div>`).join("");

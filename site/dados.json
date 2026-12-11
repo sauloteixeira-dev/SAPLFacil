@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-11T10:56:24-0300",
+"gerado_em": "2026-12-11T16:54:37-0300",
 "coleta": {
-"coletado_em": "2026-12-11T10:56:20-0300"
+"coletado_em": "2026-12-11T16:54:29-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6270,6 +6270,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -6564,8 +6565,7 @@
 6375,
 5256
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 20,
@@ -6585,6 +6585,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -6811,8 +6812,7 @@
 4546,
 4407
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 23,
@@ -6832,6 +6832,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -7075,8 +7076,7 @@
 "SUBE": [
 5322
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 18,
@@ -7096,6 +7096,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -7459,8 +7460,7 @@
 6375,
 5256
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 21,
@@ -7480,6 +7480,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -7692,8 +7693,7 @@
 6375,
 5256
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 16,
@@ -7713,6 +7713,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -7969,8 +7970,7 @@
 6375,
 5256
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 24,
@@ -7990,6 +7990,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "https://noticias-do-brasil.news/politica/camaras-municipais/terceira-suplente-assume-na-cmara-de-alfenas.html",
 "fonte_nome": "notícia da posse",
 "inicio_ajustado": "2026-07-15",
@@ -8075,8 +8076,7 @@
 6665,
 6663
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 15,
@@ -8096,6 +8096,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": true,
 "fonte": "https://sapl.alfenas.mg.leg.br/mesa-diretora/",
 "fonte_nome": "mesa diretora no sistema da Câmara",
 "inicio_ajustado": "",
@@ -8368,8 +8369,7 @@
 "EME": [
 5256
 ]
-},
-"votos_presidente": true
+}
 },
 {
 "id": 9,
@@ -8389,6 +8389,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -8708,8 +8709,7 @@
 6375,
 5256
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 11,
@@ -8729,6 +8729,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -8949,8 +8950,7 @@
 "PDL": [
 5452
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 17,
@@ -8970,6 +8970,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -9237,8 +9238,7 @@
 "REQ": [
 6066
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 19,
@@ -9258,6 +9258,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -9560,8 +9561,7 @@
 6375,
 5256
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 14,
@@ -9581,6 +9581,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -9634,8 +9635,7 @@
 "PLO": [
 3733
 ]
-},
-"votos_presidente": false
+}
 },
 {
 "id": 22,
@@ -9655,6 +9655,7 @@
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
+"votos_presidente": false,
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
@@ -9779,8 +9780,7 @@
 "SUBE": [
 4536
 ]
-},
-"votos_presidente": false
+}
 }
 ],
 "materias": [
@@ -10016,7 +10016,8 @@
 "autores": [
 "Fábio Marques Florêncio"
 ],
-"data_futura": true
+"data_futura": true,
+"de": 6681
 },
 {
 "id": 6844,
@@ -10197,7 +10198,8 @@
 "ementa": "Resposta ao Requerimento de n.º 104/2026 de autoria conjunta dos Vereadores: Maria Idalina da Silva e Ednilson Francisco Neto oriunda da Secretaria Municipal de Desenvolvimento Econômico.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6693
 },
 {
 "id": 6828,
@@ -10219,7 +10221,8 @@
 "ementa": "Resposta ao Requerimento de n.º 76/2026 de autoria do vereador: Thalles Silva Gomes oriunda da Secretaria Municipal de Saúde.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6276
 },
 {
 "id": 6827,
@@ -10835,7 +10838,8 @@
 "ementa": "Resposta requerimento de n.º 51/2026 de autoria do vereador: Thalles Silva Gomes Neto oriunda da Secretaria Municipal de Cultura.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5943
 },
 {
 "id": 6776,
@@ -11240,7 +11244,8 @@
 "ementa": "Resposta ao requerimento de n.º 99/2026 de autoria do vereador: Ednilson Francisco Neto oriunda da Secretaria Municipal de Fazenda e Suprimentos em especial do setor de fiscalização de postura.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6627
 },
 {
 "id": 6743,
@@ -11610,7 +11615,8 @@
 "ementa": "Resposta ao Requerimento de n.º 134/2025 de autoria do vereador  Matheus Paccini Pereira a oriunda da Secretaria Municipal de Planejamento e Gestão.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5088
 },
 {
 "id": 6715,
@@ -11900,6 +11906,13 @@
 "autores": [
 "Ednilson",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6830,
+"data": "2026-12-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -12046,6 +12059,13 @@
 "ementa": "Requeiro ao Senhor Prefeito Municipal, após ouvido o Plenário, com fulcro no artigo 106 da Resolução nº 04/2016, especialmente no § 3º, inciso VI, do Regimento Interno desta Casa Legislativa, que sejam encaminhadas a esta Casa informações sobre o cumprimento da Lei Municipal nº 5.193/2023, alterada pela Lei nº 5.231/2023, especialmente quanto aos seguintes questionamentos: Fiscalização das empresas e motoristas: Quais empresas e plataformas de transporte por aplicativos estão regularmente cadastradas e autorizadas a operar em Alfenas? O Município vem fiscalizando o cumprimento das exigências legais, inclusive pelas grandes plataformas que passaram a atuar na cidade?",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 6789,
+"data": "2026-12-30",
+"k": "resposta"
+}
 ]
 },
 {
@@ -12097,7 +12117,8 @@
 "ementa": "Resposta ao requerimento de n.º 96/2026 de autoria conjunta dos vereadores: Gilmar Costa da Silva e Maria Idalina da Silva oriunda da Secretaria Municipal de Educação.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6551
 },
 {
 "id": 6676,
@@ -12446,7 +12467,8 @@
 "ementa": "Resposta ao requerimento de n.º 109/2025 de autoria da vereadora: Maria Idalina da Silva oriunda da Secretaria Municipal de Desenvolvimento Estratégico.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4807
 },
 {
 "id": 6648,
@@ -12666,7 +12688,8 @@
 "ementa": "Resposta ao requerimento de n.º 75/2026 de autoria do vereador: Ednilson Francisco Neto oriunda da Secretaria Municipal do Servidor Público.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6272
 },
 {
 "id": 6631,
@@ -12724,6 +12747,13 @@
 "ementa": "Solicita informações sobre os procedimentos para concessão de alvarás para festas e eventos, cobrança de taxas de ocupação do solo, participação de comerciantes e disponibilização de estruturas pelo Município.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 6748,
+"data": "2026-11-23",
+"k": "resposta"
+}
 ]
 },
 {
@@ -12768,7 +12798,8 @@
 "ementa": "Resposta ao requerimento de n.º 91/2026 de autoria do vereador: Thalles Silva Gomes oriunda da Secretaria Municipal de Fazenda e Suprimentos",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6442
 },
 {
 "id": 6622,
@@ -12886,7 +12917,8 @@
 "ementa": "Resposta ao requerimento de n.º 95/2026 de autoria do vereador: Ednilson Francisco Neto oriunda da Secretaria Municipal de Defesa Social",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6513
 },
 {
 "id": 6613,
@@ -12930,7 +12962,8 @@
 "ementa": "Resposta ao requerimento de n.º 26/2026 de autoria do vereador: Thalles Silva Gomes oriunda da Secretaria Municipal de Saúde",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5628
 },
 {
 "id": 6611,
@@ -12941,7 +12974,8 @@
 "ementa": "Resposta ao requerimento de n.º 62/2026 de autoria conjunta dos vereadores: Maria Idalina da Silva e Edinilson Francisco Neto oriunda da Secretaria Municipal de Saúde",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6112
 },
 {
 "id": 6610,
@@ -12952,7 +12986,8 @@
 "ementa": "Resposta ao requerimento de n.º 78/2026 de autoria conjunta dos vereadores: Maria Idalina da Silva e Edinilson Francisco Neto oriunda da Secretaria Municipal de Saúde",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6301
 },
 {
 "id": 6609,
@@ -12963,7 +12998,8 @@
 "ementa": "Resposta ao requerimento de n.º 90/2026 de autoria do vereador: Gilmar Costa da Silva  oriunda da Secretaria Municipal de Saúde",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6426
 },
 {
 "id": 6606,
@@ -12996,7 +13032,8 @@
 "ementa": "resposta ao requerimento de n.º 61/2026 de autoria conjunta dos vereadores: Gilmar Costa da Silva; Maria Idalina da Silva e Ednilson Francisco Neto oriunda da Secretaria Municipal de Fazenda e Suprimentos.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6075
 },
 {
 "id": 6603,
@@ -13310,7 +13347,8 @@
 "ementa": "Resposta ao requerimento de n.º 83/2026 de autoria da Nobre Vereador : Márcio Fernando Costa oriunda da Secretaria Municipal de Desenvolvimento Estratégico.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6367
 },
 {
 "id": 6579,
@@ -13321,7 +13359,8 @@
 "ementa": "Resposta ao requerimento de n.º 82/2026 de autoria da Nobre Vereador : Thalles Silva Gomes oriunda da Secretaria Municipal de Desenvolvimento Estratégico.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6366
 },
 {
 "id": 6578,
@@ -13349,7 +13388,8 @@
 "ementa": "Resposta ao requerimento de n.º 28/2026 de autoria da Nobre Vereador : Thalles Silva Gomes oriunda da Secretaria Municipal de Saúde.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5651
 },
 {
 "id": 6576,
@@ -13360,7 +13400,8 @@
 "ementa": "Resposta ao requerimento de n.º 48/2026 de autoria da Nobre Vereadora: Maria Idalina da Silva oriunda da Secretaria Municipal de Saúde.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5910
 },
 {
 "id": 6575,
@@ -13371,7 +13412,8 @@
 "ementa": "Resposta ao requerimento de n.º 62/2026 de autoria Dos Nobres Vereadores: Maria Idalina da Silva e Ednilson Francisco Neto oriunda da Secretaria Municipal de Saúde.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6112
 },
 {
 "id": 6574,
@@ -13408,7 +13450,8 @@
 "ementa": "Resposta ao requerimento de n.º 73/2026 de autoria de vossa senhoria oriunda da Secretaria Municipal de Planejamento e Gestão.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6254
 },
 {
 "id": 6570,
@@ -13463,7 +13506,8 @@
 "ementa": "Resposta ao requerimento de n.º 92/2026 de autoria do Ilustre Vereador Gilmar Costa da Silva, oriunda da Secretaria Municipal de Educação e Secretaria Municipal de Saúde",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6473
 },
 {
 "id": 6567,
@@ -13474,7 +13518,8 @@
 "ementa": "Solicitação de dilação de prazo para resposta ao requerimento de n.º 80/2026 de autoria do Ilustre Vereador Evanilson Pereira de Andrade; uma vez a necessidade de documentação que não está disponível dentro da esfera da administração pública municipal.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6359
 },
 {
 "id": 6563,
@@ -13511,7 +13556,8 @@
 "ementa": "Resposta ao requerimento de n.º 52/2026 de autoria do Ilustre Vereador Evanilson Pereira de Andrade oriundo da Secretaria Municipal de Planejamento e Gestão",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5969
 },
 {
 "id": 6561,
@@ -13553,7 +13599,8 @@
 "ano": 2026,
 "data": "2026-10-09",
 "ementa": "Resposta ao Requerimento de n.º 87/2026 de autoria da Ilustre Vereadora Maria Idalina da Silva",
-"autores": []
+"autores": [],
+"de": 6401
 },
 {
 "id": 6556,
@@ -13562,7 +13609,8 @@
 "ano": 2026,
 "data": "2026-10-09",
 "ementa": "Resposta ao Requerimento de n.º 93/2026 de autoria da Ilustre Vereadora Maria Idalina da Silva",
-"autores": []
+"autores": [],
+"de": 6475
 },
 {
 "id": 6555,
@@ -13624,6 +13672,13 @@
 "ementa": "Enquadramento das Auxiliares de Desenvolvimento Humano (ADHs) na carreira do magistério.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6678,
+"data": "2026-11-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -13711,7 +13766,8 @@
 "ano": 2026,
 "data": "2026-10-09",
 "ementa": "Resposta ao Requerimento de n.º 11 - reiterando o de nº115/2025 de autoria da Ilustre Vereadora Maria Idalina da Silva.",
-"autores": []
+"autores": [],
+"de": 5461
 },
 {
 "id": 6543,
@@ -13720,7 +13776,8 @@
 "ano": 2026,
 "data": "2026-10-09",
 "ementa": "Resposta ao Requerimento de n.º 86 autoria da Ilustre Vereador Gilmar Costa da Silva",
-"autores": []
+"autores": [],
+"de": 6393
 },
 {
 "id": 6542,
@@ -13779,7 +13836,8 @@
 "ano": 2026,
 "data": "2026-10-09",
 "ementa": "Resposta ao Requerimento de n.º44/2026 autoria da Ilustre Vereadora Maria Idalina da Silva",
-"autores": []
+"autores": [],
+"de": 5847
 },
 {
 "id": 6537,
@@ -13913,7 +13971,8 @@
 "ementa": "Resposta Requerimento de n.º81/2026 autoria do Vereador Gilmar Costa da Silva.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6360
 },
 {
 "id": 6527,
@@ -14112,6 +14171,13 @@
 "ementa": "Solicita informações acerca do concurso público destinado ao provimento de cargos da Guarda Civil Municipal de Alfenas, bem como das providências atualmente adotadas para recomposição e ampliação do efetivo da corporação.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 6614,
+"data": "2026-10-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -14599,6 +14665,13 @@
 "ementa": "Senhor Presidente,\r\n\r\nA Vereadora que este subscreve, no uso de suas atribuições legais, requer, após ouvido o Plenário, que seja encaminhado ao Poder Executivo, por meio da Secretaria Municipal de Meio Ambiente, o seguinte pedido de informações:\r\n\r\n1. Quantos servidores públicos da Secretaria Municipal de Meio Ambiente, incluindo os que atuam na varrição e em outras funções que necessitam de Equipamentos de Proteção Individual (EPIs), estão atualmente em atividade e fazem uso desses equipamentos?\r\n\r\n2. Quais são os EPIs utilizados por cada função, especificando os equipamentos fornecidos aos servidores que trabalham na varrição e nas demais atividades que exigem proteção individual?\r\n\r\n3. Houve aquisição de EPIs pela Secretaria Municipal de Meio Ambiente no ano de 2026? Em caso positivo, informar os equipamentos adquiridos, quantidades, valores e fornecedores, encaminhando cópias dos respectivos empenhos, notas fiscais e comprovantes/ordens de pagamento.\r\n\r\n4. Em 2026 foi realizada a distribuição geral dos EPIs a todos os servidores que deles necessitam? Informar quando ocorreu a última distribuição, como é realizado o controle e a reposição dos equipamentos e se a reposição é feita individualmente, conforme a necessidade/desgaste, ou se existe período ou cronograma específico para substituição.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6556,
+"data": "2026-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -14622,6 +14695,13 @@
 "ementa": "Solicitação de informações complementares sobre os serviços de transporte prestados pela empresa Nexprime Locadora de Veículos e Transportes Ltda.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6568,
+"data": "2026-10-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -14764,7 +14844,8 @@
 "ano": 2026,
 "data": "2026-09-23",
 "ementa": "Prorrogação de prazo do requerimento de n.º81 autoria do Ilustre Vereador Gilmar Costa da Silva.",
-"autores": []
+"autores": [],
+"de": 6360
 },
 {
 "id": 6461,
@@ -14903,7 +14984,8 @@
 "ano": 2026,
 "data": "2026-09-18",
 "ementa": "Resposta ao Requerimento de n.º74/2026 de autoria da Ilustre Vereadora Maria Idalina da Silva; oriundo da Secretaria Municipal de Saúde.",
-"autores": []
+"autores": [],
+"de": 6260
 },
 {
 "id": 6449,
@@ -14997,6 +15079,13 @@
 "ementa": "Pedido de informações referentes à arrecadação proveniente das infrações registradas por equipamentos de fiscalização eletrônica de trânsito, bem como à execução da receita do IPTU no Município de Alfenas no exercício financeiro de 2026.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6623,
+"data": "2026-10-29",
+"k": "resposta"
+}
 ]
 },
 {
@@ -15227,6 +15316,13 @@
 "ementa": "Reiteração do Requerimento nº 63/2026 – Solicitação de informações sobre atendimento veterinário e planejamento para animais abandonados.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6609,
+"data": "2026-10-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -15361,7 +15457,8 @@
 "ano": 2026,
 "data": "2026-09-14",
 "ementa": "resposta ao requerimento de n.º72/2026 de autoria da Ilustre Vereador Gilmar Costa da Silva; oriundo da Secretaria Municipal de Educação.",
-"autores": []
+"autores": [],
+"de": 6241
 },
 {
 "id": 6415,
@@ -15551,6 +15648,13 @@
 "ementa": "REQUEIRO, após ouvido o Plenário, que seja oficiado ao Chefe do Poder Executivo e à Secretaria Municipal de Ação Social, para que prestem, de forma detalhada e documental, informações acerca das medidas adotadas pelo Município para identificação, atendimento, acolhimento e proteção das pessoas em situação de rua, especialmente diante das diretrizes estabelecidas pela ADPF 976.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6558,
+"data": "2026-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -15659,6 +15763,13 @@
 "ementa": "Solicitação de informações sobre a estrutura, funcionamento, serviços e atuação da Secretaria Municipal de Agricultura, especialmente quanto à manutenção das estradas rurais do Município de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6543,
+"data": "2026-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -15719,7 +15830,8 @@
 "ano": 2026,
 "data": "2026-09-10",
 "ementa": "Resposta ao requerimento de n.º67/2026 de autoria da Ilustre Vereador Jefferson dos Reis Padilha Gonçalves; oriundo da Secretaria Municipal de Defesa Social.",
-"autores": []
+"autores": [],
+"de": 6173
 },
 {
 "id": 6388,
@@ -15728,7 +15840,8 @@
 "ano": 2026,
 "data": "2026-09-10",
 "ementa": "Resposta ao requerimento de n.º77/2026 de autoria da Ilustre Vereador Matheus Paccini Pereira; oriundo da Secretaria Municipal do Clima e da Sustentabilidade.",
-"autores": []
+"autores": [],
+"de": 6289
 },
 {
 "id": 6387,
@@ -15810,7 +15923,8 @@
 "ano": 2026,
 "data": "2026-09-08",
 "ementa": "Resposta ao requerimento de n.º69/2026 de autoria da Ilustre Vereador Gilmar Costa da Silva; oriundo da Secretaria Municipal de Defesa Social.",
-"autores": []
+"autores": [],
+"de": 6204
 },
 {
 "id": 6377,
@@ -15882,7 +15996,8 @@
 "ano": 2026,
 "data": "2026-09-04",
 "ementa": "Resp. Requerimento de n.º68/2026 de autoria da Ilustre Vereador Ednilson Francisco Neto da Silva; oriundo da Secretaria Municipal de Educação.",
-"autores": []
+"autores": [],
+"de": 6183
 },
 {
 "id": 6373,
@@ -15965,6 +16080,13 @@
 "ementa": "Requer ao Senhor Prefeito Municipal, por intermédio da Secretaria competente, que sejam prestadas informações acerca da situação atual das obras dos dois campos de futebol society localizados nas proximidades dos bairros Tupã e Jardim Boa Esperança, bem como sejam adotadas as providências necessárias para a conclusão e entrega dos referidos espaços à população. \r\nI – Qual é a situação atual das obras dos dois campos society;\r\nII – Quais serviços ainda estão pendentes para a conclusão das obras;\r\nIII – Se existe previsão para a retomada e conclusão dos serviços e, em caso positivo, qual o prazo estimado;\r\nIV – Se há algum impedimento técnico, administrativo ou financeiro que esteja ocasionando a paralisação ou demora na conclusão das obras;",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 6580,
+"data": "2026-10-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -15976,6 +16098,13 @@
 "ementa": "Solicita informações detalhadas acerca da execução das emendas parlamentares destinadas ao Município de Alfenas.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6579,
+"data": "2026-10-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -16054,6 +16183,18 @@
 "ementa": "Solicita informações e documentos complementares à resposta apresentada ao Requerimento nº 64/2026, referente à regulamentação e à efetiva aplicação da Lei Municipal nº 4.071, de 09 de outubro de 2008, que dispõe sobre a gratuidade do transporte coletivo urbano às pessoas com mais de 60 (sessenta) anos de idade.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6462,
+"data": "2026-09-23",
+"k": "prazo"
+},
+{
+"id": 6528,
+"data": "2026-10-06",
+"k": "resposta"
+}
 ]
 },
 {
@@ -16065,6 +16206,13 @@
 "ementa": "REQUEIRO após ouvido o Plenário, que seja encaminhado ao Executivo Municipal, por intermédio do setor competente, as informações acerca de uma área remanescente de aproximadamente 200 m², situada aos fundos da residência localizada na Rua João da Cunha Bastos, nº 475, Bairro Vila Betânia, neste Município, trazendo as informações solicitadas neste documento.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 6567,
+"data": "2026-10-19",
+"k": "prazo"
+}
 ]
 },
 {
@@ -16743,6 +16891,13 @@
 "autores": [
 "Ednilson",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6610,
+"data": "2026-10-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -16929,6 +17084,13 @@
 "ementa": "Solicita informações sobre a situação atual e a possibilidade de reabertura do Parque Municipal “Manoel Pedro Rodrigues” (antigo Zoológico Municipal).",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 6388,
+"data": "2026-09-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -16957,7 +17119,8 @@
 "ementa": "Protocolo nº 25/2026 - Sistema 1Doc\r\nOfício nº139 -GAB/PREF/CEG                    \r\nAssunto: RE REQUERIMENTO (faço)\r\nExmo Presidente,\r\nSirvo-me do presente expediente, para cumprimentá-lo, e ao final requerer o que segue:\r\nEncaminho resposta ao requerimento de n.º70/2026 de autoria da Ilustre Vereadora Maria Idalina da Silva; oriundo da Secretaria Municipal de Saúde.\r\nConfiante na boa acolhida, ratifico, nesta oportunidade protestos de consideração e apreço\r\nAtenciosamente,\r\n\r\n\r\nAntônio Carlos Esteves Pereira\r\nSecretário Executivo Municipal\r\nSecretaria de Coordenação de Governo",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6206
 },
 {
 "id": 6286,
@@ -17082,6 +17245,13 @@
 "ementa": "Solicitação de informações e documentos acerca da responsabilidade pelo custeio do Pronto-Socorro de Alfenas, dos recursos destinados à assistência hospitalar e das orientações expedidas pela Regional de Saúde.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6829,
+"data": "2026-12-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -17126,6 +17296,13 @@
 "ementa": "O Vereador que este subscreve, na forma regimental, requer, após ouvido o Plenário, que seja encaminhado ao Excelentíssimo Senhor Prefeito Municipal, para que, por intermédio dos setores competentes, preste esclarecimentos acerca da retirada do Projeto de Lei que dispõe sobre o Regime Jurídico dos Servidores Públicos Municipais, especialmente quanto aos motivos que fundamentaram a decisão do Poder Executivo.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 6632,
+"data": "2026-10-30",
+"k": "resposta"
+}
 ]
 },
 {
@@ -17251,6 +17428,13 @@
 "ementa": "Assunto: Prestação de contas dos recursos de emendas parlamentares recebidas, referente ao  meses de Novembro e Dezembro de 2025, destinados ao incremento do MAC.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6450,
+"data": "2026-09-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -17296,7 +17480,8 @@
 "ano": 2026,
 "data": "2026-08-20",
 "ementa": "resposta ao requerimento de n.º66/2026 de autoria do Ilustre Vereador Márcio Fernando Costa.",
-"autores": []
+"autores": [],
+"de": 6142
 },
 {
 "id": 6256,
@@ -17305,7 +17490,8 @@
 "ano": 2026,
 "data": "2026-08-20",
 "ementa": "Encaminho resposta ao requerimento de n.º71/2026 de autoria do Ilustre Vereador Thalles Silva Gomes",
-"autores": []
+"autores": [],
+"de": 6218
 },
 {
 "id": 6255,
@@ -17333,6 +17519,13 @@
 "ementa": "Solicita informações sobre a previsão de realização de concurso público no Município de Alfenas em 2026.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 6573,
+"data": "2026-10-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -17501,6 +17694,13 @@
 "ementa": "Solicita informações e documentos referentes à execução do Termo Aditivo à Ata de Registro de Preços nº 058/2025, decorrente do Pregão Eletrônico nº 001/2025, cujo objeto contempla a prestação de serviços de transporte escolar de alunos com necessidades especiais e de transporte de pacientes em tratamento de fisioterapia.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6416,
+"data": "2026-09-14",
+"k": "resposta"
+}
 ]
 },
 {
@@ -17773,6 +17973,13 @@
 "ementa": "Solicita informações sobre o cronograma de manutenção, paisagismo e zeladoria da Praça Getúlio Vargas, bem como sobre a existência de servidor ou equipe responsável pela conservação permanente do local.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6256,
+"data": "2026-08-20",
+"k": "resposta"
+}
 ]
 },
 {
@@ -17944,6 +18151,13 @@
 "ementa": "A Vereadora que este subscreve, no uso de suas atribuições legais e regimentais, requer, após ouvido o Plenário, que seja encaminhado ao Poder Executivo Municipal, por meio da Secretaria Municipal de Saúde, o presente requerimento, solicitando informações detalhadas sobre a realização de exames de imagem, prestadores cadastrados no CNES, mutirões e fila de espera no Município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6287,
+"data": "2026-08-25",
+"k": "resposta"
+}
 ]
 },
 {
@@ -17973,6 +18187,13 @@
 "ementa": "Solicita informações e documentos complementares referentes ao processo de implantação e operação dos equipamentos de fiscalização eletrônica no Município de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6378,
+"data": "2026-09-08",
+"k": "resposta"
+}
 ]
 },
 {
@@ -18264,6 +18485,13 @@
 "ementa": "Solicita informações acerca de eventual ação judicial e recebimento de recursos decorrentes dos precatórios do FUNDEF.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 6374,
+"data": "2026-09-04",
+"k": "resposta"
+}
 ]
 },
 {
@@ -18362,7 +18590,8 @@
 "ementa": "resposta ao requerimento 45/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3970
 },
 {
 "id": 6175,
@@ -18373,7 +18602,8 @@
 "ementa": "Resposta ao requerimento 64.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6136
 },
 {
 "id": 6174,
@@ -18384,7 +18614,8 @@
 "ementa": "Resposta ao requerimento 65.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6139
 },
 {
 "id": 6173,
@@ -18395,6 +18626,13 @@
 "ementa": "Solicita informações à empresa concessionária do estacionamento rotativo Azul Parking - sobre acessibilidade, tempo para pagamento da tarifa, procedimentos de fiscalização e cobrança de débitos.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 6389,
+"data": "2026-09-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -18730,7 +18968,8 @@
 "ementa": "solicita prorrogação de prazo requerimento 62.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6112
 },
 {
 "id": 6144,
@@ -18769,6 +19008,13 @@
 "ementa": "nformações sobre a obra de reforma e ampliação do CEMEI Professor Leco, contemplada com recursos provenientes de emenda parlamentar destinada pelo Vereador Márcio Fernando Costa – Márcio Dunga.1. Qual é o estágio atual da obra de reforma e ampliação do CEMEI Professor Leco?2. Qual foi a data de início da obra e qual era o prazo inicialmente previsto para sua conclusão?3. Quais foram os motivos das paralisações ocorridas durante a execução da obra?4. A obra encontra-se atualmente em andamento? Caso contrário, qual o motivo da paralisação? ...",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 6257,
+"data": "2026-08-20",
+"k": "resposta"
+}
 ]
 },
 {
@@ -18802,6 +19048,13 @@
 "ementa": "Requer informações sobre a fiscalização eletrônica dos semáforos do Município, a legalidade da aplicação de multas por avanço do sinal amarelo e os contratos relacionados à operação dos equipamentos.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 6174,
+"data": "2026-07-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -18841,6 +19094,13 @@
 "ementa": "Solicita informações e documentos referentes à regulamentação e à efetiva aplicação da Lei Municipal nº 4.071, de 09 de outubro de 2008, que dispõe sobre a gratuidade do transporte coletivo urbano às pessoas com mais de 60 (sessenta) anos de idade.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6175,
+"data": "2026-07-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -19133,6 +19393,23 @@
 "autores": [
 "Ednilson",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6145,
+"data": "2026-07-09",
+"k": "prazo"
+},
+{
+"id": 6575,
+"data": "2026-10-22",
+"k": "resposta"
+},
+{
+"id": 6611,
+"data": "2026-10-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -19144,7 +19421,8 @@
 "ementa": "Resposta ao requerimento 55.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5998
 },
 {
 "id": 6110,
@@ -19239,7 +19517,8 @@
 "ementa": "resposta ao requerimento 57.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 6015
 },
 {
 "id": 6102,
@@ -19250,7 +19529,8 @@
 "ementa": "ao requerimento 49.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5916
 },
 {
 "id": 6101,
@@ -19620,6 +19900,13 @@
 "Ednilson",
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6604,
+"data": "2026-10-23",
+"k": "resposta"
+}
 ]
 },
 {
@@ -19753,7 +20040,8 @@
 "ementa": "resposta ao requerimento 50.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5936
 },
 {
 "id": 6063,
@@ -19764,7 +20052,8 @@
 "ementa": "resposta ao requerimento 48.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5910
 },
 {
 "id": 6062,
@@ -19775,7 +20064,8 @@
 "ementa": "Resposta ao requerimento 09.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3675
 },
 {
 "id": 6061,
@@ -19786,7 +20076,8 @@
 "ementa": "Resposta ao requerimento 20.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5568
 },
 {
 "id": 6060,
@@ -20011,7 +20302,8 @@
 "ementa": "Resposta ao requerimento 31.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5689
 },
 {
 "id": 6044,
@@ -20132,7 +20424,8 @@
 "ementa": "Resposta ao requerimento 43/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5819
 },
 {
 "id": 6035,
@@ -20166,7 +20459,8 @@
 "ementa": "Resposta ao Requerimento 54.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5992
 },
 {
 "id": 6032,
@@ -20232,7 +20526,8 @@
 "ementa": "Resposta ao requerimento 33.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5708
 },
 {
 "id": 6026,
@@ -20261,7 +20556,8 @@
 "ementa": "resposta ao requerimento 50.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5936
 },
 {
 "id": 6024,
@@ -20272,7 +20568,8 @@
 "ementa": "resposta ao requerimento 45.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5857
 },
 {
 "id": 6023,
@@ -20283,7 +20580,8 @@
 "ementa": "Ref.: ADENDO À RESPOSTA AO REQUERIMENTO Nº 40/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5787
 },
 {
 "id": 6022,
@@ -20294,7 +20592,8 @@
 "ementa": "Resposta ao req 41.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5798
 },
 {
 "id": 6021,
@@ -20305,7 +20604,8 @@
 "ementa": "resposta ao requerimento 16.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5501
 },
 {
 "id": 6020,
@@ -20316,7 +20616,8 @@
 "ementa": "Resposta ao requerimento 48/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4024
 },
 {
 "id": 6019,
@@ -20382,6 +20683,13 @@
 "ementa": "Requer que seja encaminhado expediente à Secretaria Municipal de Saúde para que preste informações referentes à realização do exame de espirometria no município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6103,
+"data": "2026-07-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -20531,7 +20839,8 @@
 "ementa": "Resposta ao requerimento 47/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5907
 },
 {
 "id": 6003,
@@ -20607,6 +20916,13 @@
 "ementa": "Solicita esclarecimentos e providências acerca das políticas de segurança, prevenção da violência e mediação de conflitos nas escolas da rede municipal de ensino, considerando os recentes acontecimentos divulgados envolvendo conflitos no ambiente escolar do município.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6111,
+"data": "2026-07-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -20643,7 +20959,8 @@
 "ementa": "Resposta aos requerimentos 36 e 42.2026 - Ver Gilmar",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5722
 },
 {
 "id": 5994,
@@ -20691,6 +21008,13 @@
 "ementa": "Que informe ao Poder Legislativo Municipal acerca da recente missão internacional realizada à República Popular da China, amplamente divulgada como iniciativa voltada à atração de investimentos e indústrias para o município.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 6033,
+"data": "2026-06-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -20998,6 +21322,13 @@
 "ementa": "Requer informações e providências para uniformização da jornada de trabalho dos Servidores Públicos Municipais de nível operacional, especialmente os ocupantes de funções de Serviços Gerais, contratados por meio de Processo Seletivo, em 6 horas diárias juntamente a Prefeitura Municipal de Alfenas.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 6566,
+"data": "2026-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -21077,7 +21408,8 @@
 "ementa": "Resposta Requerimento nº 46-2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5877
 },
 {
 "id": 5962,
@@ -21330,6 +21662,13 @@
 "ementa": "Solicita informações e documentação acerca dos recursos públicos destinados à contratação de artistas locais, manifestações culturais tradicionais e demais agentes culturais do Município de Alfenas, nos exercícios de 2025 e 2026.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6777,
+"data": "2026-11-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -21422,6 +21761,18 @@
 "Ednilson",
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6025,
+"data": "2026-06-16",
+"k": "resposta"
+},
+{
+"id": 6064,
+"data": "2026-06-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -21666,6 +22017,13 @@
 "ementa": "Solicita informações e documentos acerca da distribuição de leite às famílias residentes nos conjuntos habitacionais do Município de Alfenas.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6102,
+"data": "2026-07-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -21756,6 +22114,18 @@
 "ementa": "Solicitação de informações sobre atendimento à saúde nos bairros rurais do município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6063,
+"data": "2026-06-22",
+"k": "resposta"
+},
+{
+"id": 6576,
+"data": "2026-10-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -21767,7 +22137,8 @@
 "ementa": "resposta ao requerimento 41.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5798
 },
 {
 "id": 5908,
@@ -21789,6 +22160,13 @@
 "ementa": "Esclarecimentos acerca do processo de contratação e instalação dos equipamentos de fiscalização eletrônica no município de Alfenas, especialmente em relação ao Edital nº 054/2025.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6004,
+"data": "2026-06-12",
+"k": "resposta"
+}
 ]
 },
 {
@@ -21896,7 +22274,8 @@
 "ementa": "resposta ao requerimento 38.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5746
 },
 {
 "id": 5894,
@@ -21907,7 +22286,8 @@
 "ementa": "resposta ao requerimento 16.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5501
 },
 {
 "id": 5893,
@@ -21946,7 +22326,8 @@
 "ementa": "RESPOSTA AO REQUERIMENTO 40.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5787
 },
 {
 "id": 5892,
@@ -22116,6 +22497,13 @@
 "ementa": "questionamentos e informações acerca da suspensão das fases do concurso público da Guarda Civil Municipal de Alfenas:",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 5963,
+"data": "2026-06-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -22195,7 +22583,8 @@
 "ementa": "Resposta ao requerimento 37.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5736
 },
 {
 "id": 5869,
@@ -22343,6 +22732,13 @@
 "ementa": "Solicitação de informações técnicas e documentação comprobatória acerca da gestão, capacidade, regularidade sanitária, ambiental, administrativa e operacional dos Cemitérios Municipais",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6024,
+"data": "2026-06-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -22475,6 +22871,13 @@
 "ementa": "Reitera solicitação de informações acerca dos serviços funerários prestados no Município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6538,
+"data": "2026-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -22590,7 +22993,8 @@
 "ementa": "Resposta ao requerimento 34.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5718
 },
 {
 "id": 5838,
@@ -22638,7 +23042,8 @@
 "ementa": "Resposta ao requerimento 21.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5574
 },
 {
 "id": 5834,
@@ -22831,7 +23236,8 @@
 "ementa": "Resposta ao requerimento 32.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5703
 },
 {
 "id": 5819,
@@ -22842,6 +23248,13 @@
 "ementa": "O Vereador que subscreve, no uso de suas atribuições legais, vem respeitosamente requerer, após ouvido o Plenário, que o Executivo Municipal, por meio da Secretaria Municipal de Saúde, encaminhe a esta Casa Legislativa as seguintes informações referentes à marcação de consultas e exames especializados no município.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 6036,
+"data": "2026-06-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -22931,7 +23344,8 @@
 "ementa": "solicita prorrogação de prazo para resposta ao requerimento 38",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5746
 },
 {
 "id": 5811,
@@ -22942,7 +23356,8 @@
 "ementa": "resposta ao requerimento 30.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5676
 },
 {
 "id": 5810,
@@ -23058,7 +23473,8 @@
 "ementa": "resposta ao requerimento 35.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5720
 },
 {
 "id": 5801,
@@ -23103,6 +23519,18 @@
 "ementa": "Solicitação de informações detalhadas acerca dos gastos com publicidade institucional, serviços de imprensa e comunicação social no Município de Alfenas/MG.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5909,
+"data": "2026-05-22",
+"k": "resposta"
+},
+{
+"id": 6022,
+"data": "2026-06-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -23231,6 +23659,18 @@
 "Ednilson",
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5890,
+"data": "2026-05-19",
+"k": "resposta"
+},
+{
+"id": 6023,
+"data": "2026-06-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -23342,7 +23782,8 @@
 "ementa": "Resposta ao requerimento 27.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5644
 },
 {
 "id": 5779,
@@ -23353,7 +23794,8 @@
 "ementa": "Resposta ao requerimento 39.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5752
 },
 {
 "id": 5778,
@@ -23364,7 +23806,8 @@
 "ementa": "Resposta ao requerimento 18.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5537
 },
 {
 "id": 5777,
@@ -23537,7 +23980,8 @@
 "ementa": "resposta ao requerimento 05.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5355
 },
 {
 "id": 5765,
@@ -23590,7 +24034,8 @@
 "ementa": "resposta a indicação 243/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5680
 },
 {
 "id": 5761,
@@ -23601,7 +24046,8 @@
 "ementa": "resposta ao requerimento 22/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5575
 },
 {
 "id": 5759,
@@ -23704,6 +24150,13 @@
 "ementa": "Solicita informações acerca do Programa Criança Feliz.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5779,
+"data": "2026-04-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -23790,6 +24243,18 @@
 "ementa": "Requer apresentação detalhada das ações desenvolvidas pela  Secretaria Municipal do Servidor, desde a sua criação, especialmente no que se refere à promoção, valorização e garantia de direitos dos servidores públicos municipais.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 5812,
+"data": "2026-04-29",
+"k": "prazo"
+},
+{
+"id": 5895,
+"data": "2026-05-20",
+"k": "resposta"
+}
 ]
 },
 {
@@ -23880,7 +24345,8 @@
 "ementa": "resposta ao requerimento 22.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5575
 },
 {
 "id": 5738,
@@ -23920,6 +24386,13 @@
 "ementa": "Requeiro ao Prefeito Municipal, que solicite ao setor responsável, informações sobre a análise da viabilidade de se aplicar um aumento real no valor do IPCA para a recomposição de perdas inflacionárias que afetam servidores (as) públicos e também, verificar a possibilidade de se aplicar um aumento no valor do Vale Alimentação para os servidores(as) da Prefeitura Municipal.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 5870,
+"data": "2026-05-13",
+"k": "resposta"
+}
 ]
 },
 {
@@ -23984,7 +24457,8 @@
 "ementa": "Resposta a indicação 249",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5686
 },
 {
 "id": 5730,
@@ -24050,7 +24524,8 @@
 "ementa": "Resposta ao requerimento 29",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5665
 },
 {
 "id": 5724,
@@ -24090,6 +24565,13 @@
 "ementa": "Indagações sobre a situação dos prédios interditados do conjunto habitacional “Minha Casa, Minha Vida”, localizado no bairro Jardim São Carlos.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5995,
+"data": "2026-06-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24113,6 +24595,13 @@
 "ementa": "REQUER:\r\n1.\tQue o Executivo Municipal informe se já houve análise jurídica por parte da Procuradoria Geral do Município acerca da aplicação da Lei nº 15.326/2026 no âmbito do município de Alfenas;",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5802,
+"data": "2026-04-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24135,6 +24624,13 @@
 "ementa": "Solicita informações ao setor competente da Prefeitura Municipal acerca das obras de drenagem de águas pluviais realizadas na Avenida Dr. Lincoln Westin da Silveira, nas proximidades do nº 1721 (referência: Loja Nova Couro Minas), e na Avenida São José, nas proximidades do nº 671 (referência: Bar do João Márcio), tendo em vista a continuidade de alagamentos nos locais em dias de chuva.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 5839,
+"data": "2026-05-05",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24268,6 +24764,13 @@
 "ementa": "Solicitação de informações detalhadas sobre a implementação e execução do Programa Miguilim no Município de Alfenas/MG, com foco em metodologia de atendimento, recursos empregados, estrutura operacional e eventuais sobrecargas funcionais.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6027,
+"data": "2026-06-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24337,6 +24840,13 @@
 "ementa": "Que sejam respondidas as seguintes indagações relacionadas à obra de drenagem pluvial no Bairro Jardim São Carlos.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5820,
+"data": "2026-04-29",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24373,7 +24883,8 @@
 "ementa": "resposta complementar ao req 19",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5548
 },
 {
 "id": 5699,
@@ -24459,7 +24970,8 @@
 "ementa": "Resposta ao requerimento 25.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5612
 },
 {
 "id": 5693,
@@ -24516,6 +25028,13 @@
 "ementa": "Solicitação de informações técnicas, dados estruturados e documentação comprobatória relativos à formação de preços e aquisição de medicamentos;",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6045,
+"data": "2026-06-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24556,6 +25075,13 @@
 "ementa": "Obras e serviços anteriormente indicados, reitera a Indicação nº 158/2025.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5731,
+"data": "2026-04-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24636,6 +25162,13 @@
 "ementa": "Adoção de medidas urgentes de fiscalização e acompanhamento das ações realizadas pela Companhia de Saneamento de Minas Gerais (COPASA), especialmente quanto à recorrência de vazamentos de água e à falta de finalização adequada de obras em vias públicas, visando garantir a segurança, a mobilidade urbana e a adequada prestação dos serviços à população.",
 "autores": [
 "Rodolfo Inácio"
+],
+"resp": [
+{
+"id": 5762,
+"data": "2026-04-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24689,6 +25222,13 @@
 "ementa": "Solicitação de informações acerca do transporte escolar gratuito no município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5811,
+"data": "2026-04-29",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24837,6 +25377,13 @@
 "ementa": "Solicita informações ao Poder Executivo sobre quem é o responsável pela regulação de internações na área de saúde mental por meio do sistema SUS Fácil, bem como providências para regularização do atendimento diante das falhas no sistema e da espera de pacientes por vagas.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 5725,
+"data": "2026-04-08",
+"k": "resposta"
+}
 ]
 },
 {
@@ -24984,7 +25531,8 @@
 "ementa": "solicita prorrogação de prazo para resposta ao requerimento 19.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5548
 },
 {
 "id": 5653,
@@ -25023,6 +25571,13 @@
 "ementa": "Solicita informações completas acerca da estrutura, funcionamento, profissionais e atendimento das unidades de Estratégia Saúde da Família (ESF) do Município.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6577,
+"data": "2026-10-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -25106,6 +25661,13 @@
 "ementa": "Informar se o Município de Alfenas possui legislação específica que disponha sobre a aplicação do regime de ISS fixo, nos termos do artigo 9º, §§ 1º e 3º, do Decreto-Lei nº 406/1968;",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5780,
+"data": "2026-04-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -25294,7 +25856,8 @@
 "ementa": "Resposta ao requerimento 14.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5497
 },
 {
 "id": 5631,
@@ -25340,6 +25903,13 @@
 "ementa": "informações secretaria de saude",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 6612,
+"data": "2026-10-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -25568,6 +26138,13 @@
 "autores": [
 "Ednilson",
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5694,
+"data": "2026-03-30",
+"k": "resposta"
+}
 ]
 },
 {
@@ -25783,7 +26360,8 @@
 "ementa": "Resposta à indicação 153/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5545
 },
 {
 "id": 5595,
@@ -25794,7 +26372,8 @@
 "ementa": "Resposta às indicações 144 e 145.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5535
 },
 {
 "id": 5594,
@@ -25805,7 +26384,8 @@
 "ementa": "resposta ao requerimento 128.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5009
 },
 {
 "id": 5593,
@@ -25853,7 +26433,8 @@
 "ementa": "Resposta ao requerimento 13.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5494
 },
 {
 "id": 5590,
@@ -26058,6 +26639,18 @@
 "ementa": "Requer, na forma regimental, que após ouvido o plenário, seja encaminhado expediente ao Poder Executivo Municipal, por meio da Secretaria Municipal de Assistência Social, solicitando as seguintes informações referentes ao funcionamento dos programas socioassistenciais PAIF, PAEFI e SCFV, executados nos equipamentos CRAS e CREAS do município:",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5739,
+"data": "2026-04-09",
+"k": "resposta"
+},
+{
+"id": 5761,
+"data": "2026-04-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26069,6 +26662,13 @@
 "ementa": "Requer informações do Poder Executivo Municipal acerca da execução da Lei Municipal nº 4.855/2019, que instituiu o Programa Bônus Social no Município de Alfenas.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5835,
+"data": "2026-05-05",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26142,6 +26742,13 @@
 "ementa": "Que sejam respondidas as seguintes indagações relacionadas ao Chamamento Público nº 01/2026, que prevê a contratação de uma Organização da Sociedade Civil (OSC) para a gestão de diversos serviços da saúde pública no município de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6061,
+"data": "2026-06-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26283,7 +26890,8 @@
 "ementa": "resposta ao requerimento 15.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5500
 },
 {
 "id": 5556,
@@ -26309,7 +26917,8 @@
 "ementa": "resposta ao requerimento 03.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5346
 },
 {
 "id": 5554,
@@ -26320,7 +26929,8 @@
 "ementa": "resposta ao requerimento 17.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5505
 },
 {
 "id": 5553,
@@ -26331,7 +26941,8 @@
 "ementa": "resposta ao requerimento 149",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5236
 },
 {
 "id": 5552,
@@ -26353,7 +26964,8 @@
 "ementa": "resposta ao requerimento 06.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5396
 },
 {
 "id": 5550,
@@ -26387,6 +26999,18 @@
 "ementa": "Solicita informações detalhadas acerca da estrutura administrativa, planejamento, execução orçamentária, maquinário, recursos humanos e mecanismos de controle relativos à manutenção das estradas rurais do Município.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5654,
+"data": "2026-03-23",
+"k": "prazo"
+},
+{
+"id": 5700,
+"data": "2026-03-31",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26420,6 +27044,13 @@
 "ementa": "Indica ao Poder Executivo a criação de Kit Lanche para pacientes que realizam Tratamento Fora do Domicílio (TFD) ou deslocamentos intermunicipais por motivo de saúde.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5596,
+"data": "2026-03-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26525,6 +27156,13 @@
 "ementa": "Solicita envio de cópia integral do Decreto de Contenção de Gastos 08/2026.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5778,
+"data": "2026-04-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26561,7 +27199,14 @@
 "Pinheirinho"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 5595,
+"data": "2026-03-11",
+"k": "resposta"
 }
+]
 },
 {
 "id": 5534,
@@ -26803,7 +27448,8 @@
 "ementa": "resposta ao requerimento 09.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5431
 },
 {
 "id": 5513,
@@ -26814,7 +27460,8 @@
 "ementa": "resposta ao requerimento 12.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5462
 },
 {
 "id": 5512,
@@ -26825,7 +27472,8 @@
 "ementa": "resposta ao requerimento 08.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5423
 },
 {
 "id": 5511,
@@ -26836,7 +27484,8 @@
 "ementa": "resposta ao requerimento 10.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5434
 },
 {
 "id": 5510,
@@ -26858,7 +27507,8 @@
 "ementa": "Resposta ao Oficio 40/2026 e Indicação nº 102/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5465
 },
 {
 "id": 5508,
@@ -26909,6 +27559,13 @@
 "ementa": "Solicitação de informações detalhadas acerca da política municipal de saúde mental, eventual suspensão de marcações de consultas e possível ociosidade de profissionais contratualizados.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5554,
+"data": "2026-03-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26963,6 +27620,23 @@
 "ementa": "Solicita informações acerca dos serviços funerários prestados no Município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5486,
+"data": "2026-02-12",
+"k": "resposta"
+},
+{
+"id": 5894,
+"data": "2026-05-20",
+"k": "resposta"
+},
+{
+"id": 6021,
+"data": "2026-06-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -26974,6 +27648,13 @@
 "ementa": "Solicita informações relacionadas ao Fundo de Participação dos Municípios (FPM) e bloqueios de repasses destinados ao Município de Alfenas que teriam ocorrido no ano de 2025.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5557,
+"data": "2026-03-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -27010,6 +27691,13 @@
 "ementa": "Assunto: Solicitação de informações sobre a vinculação administrativa e funcionamento dos Núcleos de Atendimento ao Autismo no Município de Alfenas",
 "autores": [
 "Cirlei"
+],
+"resp": [
+{
+"id": 5632,
+"data": "2026-03-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -27056,6 +27744,13 @@
 "ementa": "que sejam solicitadas informações ao Poder Executivo Municipal, especialmente à Secretaria Municipal de Esportes e ao setor competente de licitações e compras, acerca da aquisição e distribuição de material esportivo.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 5591,
+"data": "2026-03-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -27119,7 +27814,8 @@
 "ementa": "resposta ao requerimento 115.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4856
 },
 {
 "id": 5489,
@@ -27130,7 +27826,8 @@
 "ementa": "solicita prorrogação de prazo para resposta ao req 05.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5355
 },
 {
 "id": 5488,
@@ -27155,7 +27852,8 @@
 "ementa": "resposta ao requerimento 02.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5340
 },
 {
 "id": 5486,
@@ -27166,7 +27864,8 @@
 "ementa": "resposta ao requerimento 16.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5501
 },
 {
 "id": 5485,
@@ -27333,7 +28032,8 @@
 "ementa": "resposta ao requerimento 01.2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5325
 },
 {
 "id": 5473,
@@ -27344,7 +28044,8 @@
 "ementa": "resposta ao requerimento 07/2026",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5402
 },
 {
 "id": 5472,
@@ -27452,6 +28153,13 @@
 "ementa": "Indica ao Chefe do Poder Executivo Municipal que se manifeste publicamente, por meio de nota oficial ou comunicado, esclarecendo às empresas, contadores e contribuintes do Município de Alfenas/MG acerca da transição do sistema emissor de Notas Fiscais ocorrida entre os exercícios de 2025 e 2026.   Que o Executivo informe, de forma clara e objetiva, que o Portal Nacional de Emissão de Notas Fiscais é de uso obrigatório, bem como esclareça que o Município optou por manter contrato com o sistema Fly Notas, o qual atua apenas como intermediador na emissão das notas fiscais.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5509,
+"data": "2026-02-20",
+"k": "resposta"
+}
 ]
 },
 {
@@ -27485,6 +28193,13 @@
 "ementa": "Solicitação de informações sobre contratações e credenciamento de médicos no âmbito da Secretaria Municipal de Saúde, nos termos da Lei nº 14.133/2021.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5513,
+"data": "2026-02-24",
+"k": "resposta"
+}
 ]
 },
 {
@@ -27496,6 +28211,13 @@
 "ementa": "Reiteração do Requerimento nº 115/2025 – o qual requer informações ao Poder Executivo Municipal sobre a obra do “Parque das Águas”.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6544,
+"data": "2026-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -27862,6 +28584,13 @@
 "ementa": "Reiteração de informações não prestadas – Requerimento nº 127/2025.                \r\nO Requerimento nº 127/2025 solicitou dados objetivos, mensuráveis e verificáveis acerca da oferta de consultas especializadas no município, notadamente: relação das consultas especializadas disponibilizadas, por especialidade, com a quantidade mensal ofertada à população;",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5511,
+"data": "2026-02-24",
+"k": "resposta"
+}
 ]
 },
 {
@@ -27895,6 +28624,13 @@
 "ementa": "Requer-se ao Poder Executivo Municipal, para que oficie a empresa responsável pelos serviços de iluminação pública no município de Alfenas, a fim de que preste esclarecimentos urgentes sobre a execução do contrato, considerando as constantes falhas na prestação do serviço, especialmente nos bairros que permanecem total ou parcialmente sem iluminação.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 5514,
+"data": "2026-02-24",
+"k": "resposta"
+}
 ]
 },
 {
@@ -28001,6 +28737,13 @@
 "ementa": "Solicito  ao Poder Executivo Municipal que sejam prestadas informações referentes à aquisição de medicamentos pelo Município de Alfenas no exercício de 2025.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5512,
+"data": "2026-02-24",
+"k": "resposta"
+}
 ]
 },
 {
@@ -28121,7 +28864,8 @@
 "ementa": "resposta ao requerimento 143",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5179
 },
 {
 "id": 5413,
@@ -28275,6 +29019,13 @@
 "ementa": "Prestar informações, considerando a Medida Provisória do Governo Federal que fixa o novo Piso Salarial Profissional Nacional do Magistério no valor de R$ 5.130,63, bem como a necessidade de realização de estudo de impacto financeiro e do posterior encaminhamento de Projeto de Lei a esta Casa Legislativa para autorização do respectivo reajuste, garantindo previsibilidade e transparência aos profissionais da educação.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 5473,
+"data": "2026-02-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -28352,6 +29103,13 @@
 "Gilmar Costa",
 "Idalina do Santa Rita",
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5551,
+"data": "2026-03-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -28749,7 +29507,8 @@
 "ementa": "resposta ao requerimento 122.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4898
 },
 {
 "id": 5367,
@@ -28808,7 +29567,8 @@
 "ementa": "resposta ao requerimento 148",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5229
 },
 {
 "id": 5362,
@@ -28906,6 +29666,18 @@
 "ementa": "Solicita a Sec. Mun. de Habitação, informações relacionadas a compra de materiais para reforma no ano de 2025.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5489,
+"data": "2026-02-19",
+"k": "prazo"
+},
+{
+"id": 5766,
+"data": "2026-04-15",
+"k": "resposta"
+}
 ]
 },
 {
@@ -29010,7 +29782,8 @@
 "ementa": "solicitando prorrogação de prazo para resposta ao requerimento n.º 150/2025.",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5238
 },
 {
 "id": 5346,
@@ -29021,6 +29794,13 @@
 "ementa": "Solicita informações referentes à Lei Municipal nº 5.370, de 19 de dezembro de 2025, que autorizou a reprogramação parcial das emendas impositivas dos exercícios financeiros de 2024 e 2025.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5555,
+"data": "2026-03-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -29100,6 +29880,13 @@
 "ementa": "Informe a esta Casa Legislativa considerando a grande quantidade de terrenos urbanos não edificados existentes em toda a cidade, muitos dos quais se encontram com mato alto, acúmulo de lixo e entulhos, favorecendo a proliferação de insetos, roedores e animais peçonhentos que vêm adentrando residências vizinhas e colocando em risco a saúde e a segurança da população e considerando ainda as constantes reclamações dos moradores, bem como os transtornos agravados, especialmente em períodos de chuvas.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 5487,
+"data": "2026-02-13",
+"k": "resposta"
+}
 ]
 },
 {
@@ -29310,6 +30097,13 @@
 "ementa": "Requer informações acerca de um barracão inacabado, construído na Rua José Rabelo, nº 25, com aproximadamente 200m² de área construída, em um lote maior com 1.050m².",
 "autores": [
 "Zé Batista"
+],
+"resp": [
+{
+"id": 5474,
+"data": "2026-02-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -29397,7 +30191,8 @@
 "ementa": "Resposta ao requerimento 141/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5158
 },
 {
 "id": 5316,
@@ -29408,7 +30203,8 @@
 "ementa": "resposta ao requerimento 114",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4840
 },
 {
 "id": 5315,
@@ -29419,7 +30215,8 @@
 "ementa": "resposta ao requerimento 142/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5167
 },
 {
 "id": 5314,
@@ -29924,7 +30721,8 @@
 "ementa": "Resposta ao requerimento 135.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5094
 },
 {
 "id": 5275,
@@ -29935,7 +30733,8 @@
 "ementa": "resposta ao requerimento 140.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5156
 },
 {
 "id": 5274,
@@ -29946,7 +30745,8 @@
 "ementa": "Resposta aos requerimentos 139 e 147/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5128
 },
 {
 "id": 5273,
@@ -29957,7 +30757,8 @@
 "ementa": "resposta ao requerimento 136.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5098
 },
 {
 "id": 5272,
@@ -30176,7 +30977,8 @@
 "ementa": "resposta ao req 144",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5182
 },
 {
 "id": 5254,
@@ -30377,6 +31179,13 @@
 "ementa": "Requer o Demonstrativo orçamentário e financeiro detalhado dos gastos realizados no exercício de 2025.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5347,
+"data": "2026-01-15",
+"k": "prazo"
+}
 ]
 },
 {
@@ -30399,6 +31208,13 @@
 "ementa": "Solicita informações detalhadas sobre a obra inacabada localizada no grande terreno situado em frente aos apartamentos do Residencial Tupã, nos fundos do bairro Recreio Vale do Sol, onde há anos foi anunciada a implantação de um campo society, além de equipamentos públicos como academia ao ar livre, parquinho e estrutura com banheiros",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5553,
+"data": "2026-03-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -30491,6 +31307,13 @@
 "ementa": "Solicito que sejam prestadas informações referentes às mudanças de lotação dos profissionais da educação para o ano de 2026.\r\nConsiderando que diversos professores têm relatado que foram informados de que não haverá mudança de lotação para o próximo ano letivo, requer-se ao Executivo Municipal que esclareça.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5363,
+"data": "2026-01-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -30584,7 +31407,8 @@
 "ementa": "Resposta ao requerimento 129",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5017
 },
 {
 "id": 5222,
@@ -30595,7 +31419,8 @@
 "ementa": "resposta ao requerimento 146",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5203
 },
 {
 "id": 5221,
@@ -31097,7 +31922,8 @@
 "ementa": "resposta ao requerimento 132.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5051
 },
 {
 "id": 5203,
@@ -31108,6 +31934,13 @@
 "ementa": "Solicita documentação e informações ao Projeto de Lei nº 74/2025",
 "autores": [
 "CCLJRF - Comissão de Constituição, Legislação, Justiça e Redação Final"
+],
+"resp": [
+{
+"id": 5222,
+"data": "2025-12-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -31119,6 +31952,13 @@
 "ementa": "Solicita ao Executivo Municipal documentação e informações referentes ao Projeto de Lei nº 76/2025, que “autoriza a doação de imóvel à Augusta e Respeitável Loja Simbólica Fraternidade Cleuton Cândido Landre, e dá outras providências”, de autoria do Executivo Municipal, em tramitação ordinária.",
 "autores": [
 "CCLJRF - Comissão de Constituição, Legislação, Justiça e Redação Final"
+],
+"resp": [
+{
+"id": 5255,
+"data": "2025-12-05",
+"k": "resposta"
+}
 ]
 },
 {
@@ -31130,6 +31970,13 @@
 "ementa": "Reitera Requerimento nº 113/2025, solicita documentação para instruir Projeto de Lei Nº 20/2025 - Novo Regime Jurídico único dos Servidores Públicos Municipais.",
 "autores": [
 "CCLJRF - Comissão de Constituição, Legislação, Justiça e Redação Final"
+],
+"resp": [
+{
+"id": 5414,
+"data": "2026-01-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -31170,7 +32017,8 @@
 "ementa": "resposta ao requerimento 137.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5099
 },
 {
 "id": 5173,
@@ -31181,7 +32029,8 @@
 "ementa": "solicita prorrogação de prazo para resposta ao requerimento 133",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5065
 },
 {
 "id": 5172,
@@ -31258,6 +32107,13 @@
 "ementa": "Solicitação de esclarecimentos acerca de declaração pública de Secretário de Governo Municipal sobre captação de recursos no valor de US$ 200 mil para o Município de Alfenas.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5315,
+"data": "2025-12-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -31382,6 +32238,13 @@
 "ementa": "Solicitação de informações sobre a constituição e composição do Conselho Municipal de Transporte e Trânsito.",
 "autores": [
 "Cirlei"
+],
+"resp": [
+{
+"id": 5317,
+"data": "2025-12-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -31413,6 +32276,13 @@
 "Ednilson",
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5275,
+"data": "2025-12-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -31532,7 +32402,8 @@
 "ementa": "resposta ao requerimento 121.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4894
 },
 {
 "id": 5146,
@@ -31782,6 +32653,13 @@
 "ementa": "Solicita informações sobre a realização de exames de ultrassonografia de mama e transvaginal no município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5274,
+"data": "2025-12-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -31977,7 +32855,8 @@
 "ementa": "resposta ao requerimento 126.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4959
 },
 {
 "id": 5112,
@@ -32161,6 +33040,13 @@
 "ementa": "Requer o envio de expediente ao Chefe do Poder Executivo Municipal, bem como aos setores competentes (Secretaria Municipal de Administração, Secretaria Municipal de Fazenda, Setor de Licitações, Controle Interno e demais áreas correlatas), solicitando informações detalhadas sobre todos os contratos, fornecedores e empresas terceirizadas que prestam serviços ao Município de Alfenas/MG.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 5174,
+"data": "2025-11-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -32172,6 +33058,13 @@
 "ementa": "Solicita informações e providências acerca da estrutura de atendimento cardiológico do Município de Alfenas.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5273,
+"data": "2025-12-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -32225,6 +33118,13 @@
 "ementa": "Prestem esclarecimentos sobre a situação atual da Escola Municipal Polivalente, especificamente em relação às reduções de turmas do 6º ano.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5276,
+"data": "2025-12-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -32265,7 +33165,8 @@
 "ementa": "resposta ao requerimento 130",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 5029
 },
 {
 "id": 5090,
@@ -32276,7 +33177,8 @@
 "ementa": "Resposta ao req 127.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4981
 },
 {
 "id": 5089,
@@ -32298,6 +33200,13 @@
 "ementa": "Requer a apresentação de um calendário oficial, com datas definidas, referente à regularização dos seguintes direitos trabalhistas dos servidores da Prefeitura Municipal de Alfenas: vale-refeição; horas extras pendentes e férias não quitadas.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 6716,
+"data": "2026-11-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -32506,7 +33415,8 @@
 "ementa": "resposta ao requerimento 125.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4948
 },
 {
 "id": 5072,
@@ -32540,7 +33450,8 @@
 "ementa": "resposta ao requerimento 110.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4815
 },
 {
 "id": 5068,
@@ -32600,6 +33511,13 @@
 "Idalina do Santa Rita",
 "Márcio Dunga",
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 5173,
+"data": "2025-11-25",
+"k": "prazo"
+}
 ]
 },
 {
@@ -32800,6 +33718,13 @@
 "ementa": "Solicita informações complementares ao Requerimento 108/2025, como objetivo sanar lacunas e inconsistências nas informações encaminhadas pela Administração Municipal.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5177,
+"data": "2025-11-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -32851,7 +33776,8 @@
 "ementa": "Resposta ao requerimento 120",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4883
 },
 {
 "id": 5046,
@@ -33030,7 +33956,8 @@
 "ementa": "resp req 118.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4880
 },
 {
 "id": 5033,
@@ -33041,7 +33968,8 @@
 "ementa": "resp req 105.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4764
 },
 {
 "id": 5032,
@@ -33052,7 +33980,8 @@
 "ementa": "Resposta req 123.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4937
 },
 {
 "id": 5031,
@@ -33063,7 +33992,8 @@
 "ementa": "resposta ao requerimento 108",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4805
 },
 {
 "id": 5030,
@@ -33085,6 +34015,13 @@
 "ementa": "Solicita informações sobre a interrupção de fornecimento de medicamentos pela Farmácia Universitária da Unifal.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 5091,
+"data": "2025-11-06",
+"k": "resposta"
+}
 ]
 },
 {
@@ -33246,6 +34183,13 @@
 "ementa": "Na qualidade de Vereador e autor do Requerimento nº 66/2025, venho por meio deste reiterar a solicitação formulada naquele instrumento, tendo em vista que a resposta enviada pelo Executivo se limitou ao envio do Balanço Patrimonial do Município, sem atendimento ao teor pleno do pleito.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5223,
+"data": "2025-12-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -33329,7 +34273,8 @@
 "ementa": "Resposta Ofício no 263/2025\r\nrequerimento nº 121/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4894
 },
 {
 "id": 5010,
@@ -33351,6 +34296,13 @@
 "ementa": "Solicita informações sobre a situação dos servidores públicos municipais, diante dos relatos de atrasos em pagamentos e descumprimento de direitos trabalhistas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 5594,
+"data": "2026-03-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -33553,7 +34505,8 @@
 "ementa": "Resposta ao requerimento 94.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4668
 },
 {
 "id": 4993,
@@ -33742,6 +34695,13 @@
 "ementa": "Informações referentes às consultas especializadas disponibilizadas à população no município, sendo:\r\n1. Relação das consultas por especialidades e quantidades disponíveis mensal para atender a população de Alfenas.\r\n2. Informar os locais de atendimento onde são realizadas essas consultas (postos de saúde, clínicas conveniadas, ambulatórios, etc.)\r\n3. Nome dos profissionais cadastrados por especialidades e número de atendimentos realizados mensalmente.\r\n4. Existe fila de espera para consultas especializadas? Se sim, quais especialidades? Favor enviar relação por especialidade e quantitativo.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5090,
+"data": "2025-11-06",
+"k": "resposta"
+}
 ]
 },
 {
@@ -33922,7 +34882,8 @@
 "ementa": "Resposta ao req 114.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4840
 },
 {
 "id": 4966,
@@ -33933,7 +34894,8 @@
 "ementa": "resposta ao requerimento 92.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4632
 },
 {
 "id": 4965,
@@ -33944,7 +34906,8 @@
 "ementa": "resposta ao req 91.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4623
 },
 {
 "id": 4964,
@@ -33955,7 +34918,8 @@
 "ementa": "resposta ao requerimento 124.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4938
 },
 {
 "id": 4963,
@@ -34027,6 +34991,13 @@
 "ementa": "Requer informações acerca da responsabilidade administrativa e operacional sobre a Avenida Dr. Lincoln Westin da Silveira, incluindo a definição quanto à titularidade da via (municipal ou delegada à concessionária EPR), bem como sobre a competência pela instalação, manutenção e adequação da sinalização viária (semáforos, faixas de pedestres, passagens elevadas), limpeza urbana, melhorias estruturais e demais serviços públicos prestados na referida avenida. Requer, ainda, a apresentação de documentação formal que comprove e delimite tais responsabilidades.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 5113,
+"data": "2025-11-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34060,7 +35031,8 @@
 "ementa": "resposta ao requerimento 104.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4756
 },
 {
 "id": 4954,
@@ -34071,7 +35043,8 @@
 "ementa": "Resposta ao requerimento 101.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4747
 },
 {
 "id": 4953,
@@ -34116,7 +35089,8 @@
 "ementa": "resposta ao requerimento 90",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4616
 },
 {
 "id": 4949,
@@ -34127,7 +35101,8 @@
 "ementa": "Resposta ao req 90.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4616
 },
 {
 "id": 4948,
@@ -34138,6 +35113,13 @@
 "ementa": "Requer informações detalhadas sobre o projeto em desenvolvimento no Cemitério Municipal de Alfenas, sob responsabilidade da Secretaria Municipal de Assistência Social, incluindo objetivos, ações previstas, cronograma, investimento, responsáveis técnicos, critérios de atendimento às famílias e vínculo com políticas públicas.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 5071,
+"data": "2025-11-04",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34177,7 +35159,8 @@
 "ementa": "resposta ao requerimento 111.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4818
 },
 {
 "id": 4944,
@@ -34188,7 +35171,8 @@
 "ementa": "Resposta ao requerimento 100.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4721
 },
 {
 "id": 4943,
@@ -34243,7 +35227,8 @@
 "ementa": "resposta ao requerimento 96.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4698
 },
 {
 "id": 4938,
@@ -34254,6 +35239,13 @@
 "ementa": "Requer  informações relativas aos recursos destinados à Atenção Básica de Saúde no município de Alfenas, no exercício de 2025.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4964,
+"data": "2025-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34265,6 +35257,13 @@
 "ementa": "Requer que sejam prestadas as seguintes *informações oficiais*sobre o serviço público funerário municipal:",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5032,
+"data": "2025-10-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34287,7 +35286,8 @@
 "ementa": "Resposta ao requerimento 100.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4721
 },
 {
 "id": 4934,
@@ -34309,7 +35309,8 @@
 "ementa": "Solicita prorrogação de prazo para resposta ao req 108.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4805
 },
 {
 "id": 4932,
@@ -34331,7 +35332,8 @@
 "ementa": "Resposta ao requerimento 90.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4616
 },
 {
 "id": 4930,
@@ -34525,7 +35527,8 @@
 "ementa": "resposta ao requerimento 101.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4747
 },
 {
 "id": 4915,
@@ -34536,7 +35539,8 @@
 "ementa": "resposta  ao requerimento 104.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4756
 },
 {
 "id": 4914,
@@ -34547,7 +35551,8 @@
 "ementa": "Solicita prorrogação de prazo aos req 102, 106 e 107",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4752
 },
 {
 "id": 4913,
@@ -34604,7 +35609,8 @@
 "ementa": "Resposta ao requerimento 116.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4858
 },
 {
 "id": 4908,
@@ -34615,7 +35621,8 @@
 "ementa": "Resposta a indicação 649/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4749
 },
 {
 "id": 4907,
@@ -34626,7 +35633,8 @@
 "ementa": "solicita prorrogação de prazo para resposta ao requerimento 110.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4815
 },
 {
 "id": 4906,
@@ -34637,7 +35645,8 @@
 "ementa": "resposta ao requerimento 95.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4676
 },
 {
 "id": 4905,
@@ -34648,7 +35657,8 @@
 "ementa": "Resposta ao requerimento 78.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4436
 },
 {
 "id": 4904,
@@ -34748,6 +35758,13 @@
 "ementa": "Requer informações acerca da situação das famílias do Conjunto Habitacional Jardim São Carlos, ainda assistidas pelo benefício de aluguel social.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 5368,
+"data": "2026-01-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34798,6 +35815,18 @@
 "ementa": "Informações relativas à aquisição recente de um aparelho de ultrassom instalado no Ambulatório Dr. Plínio:\r\n1.\tInformar se houve emenda parlamentar destinada à compra do referido aparelho de ultrassom. Em caso positivo, informar o valor total da emenda parlamentar efetivamente depositado na conta da Prefeitura Municipal de Alfenas. Enviar termo de recebimento da emenda parlamentar, caso a aquisição tenha sido realizada por meio desse recurso.\r\n2.\tEnviar cópia integral do processo de licitação referente à aquisição do aparelho de ultrassom;",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5011,
+"data": "2025-10-24",
+"k": "resposta"
+},
+{
+"id": 5147,
+"data": "2025-11-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34940,6 +35969,13 @@
 "ementa": "Requeiro informações junto a Prefeitura Municipal sobre o acordo firmado entre o Executivo e a cooperativa médica UNIMED na cidade de Alfenas – MG.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 5047,
+"data": "2025-10-30",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34973,6 +36009,13 @@
 "ementa": "Requer informações a respeito das Emendas  desse vereador",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 5034,
+"data": "2025-10-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -34984,7 +36027,8 @@
 "ementa": "resposta ao requerimento 98",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4708
 },
 {
 "id": 4878,
@@ -35143,7 +36187,8 @@
 "ementa": "Resposta ao requerimento 97.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4702
 },
 {
 "id": 4864,
@@ -35165,6 +36210,18 @@
 "ementa": "Solicita informações ao PL nº 62/2025",
 "autores": [
 "CCLJRF - Comissão de Constituição, Legislação, Justiça e Redação Final"
+],
+"resp": [
+{
+"id": 4967,
+"data": "2025-10-09",
+"k": "resposta"
+},
+{
+"id": 5316,
+"data": "2025-12-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -35264,6 +36321,13 @@
 "ementa": "Solicita esclarecimentos sobre o pagamento do vale alimentação dos servidores municipais, estabelecido na Lei 5.327, de 27 de maio de 2025",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4909,
+"data": "2025-09-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -35293,6 +36357,13 @@
 "ementa": "A Vereadora que este subscreve requer ao Excelentíssimo Senhor Prefeito Municipal, para que sejam prestadas as seguintes informações referente a obra do “Parque das Águas” no valor licitado de R$ 2.681.355,60, com início em agosto de 2024 e estimativa de finalização da obra em fevereiro de 2025..",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 5490,
+"data": "2026-02-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -35544,7 +36615,8 @@
 "ementa": "Resposta ao requerimento 77.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4432
 },
 {
 "id": 4829,
@@ -35697,6 +36769,13 @@
 "ementa": "Solicita  informações sobre o motivo da paralisação das obras de construção dos campos society nos bairros Jardim Boa Esperança e Tupã, considerando que já foram destinados recursos, por meio de emenda deste vereador, especificamente para a realização dessas obras.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 4945,
+"data": "2025-10-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -35735,6 +36814,18 @@
 "ementa": "Solicita-se que o Executivo Municipal encaminhe, de forma detalhada e organizada, as informações referentes ao orçamento do Município de Alfenas no período de 2017 a 2025.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4907,
+"data": "2025-09-26",
+"k": "prazo"
+},
+{
+"id": 5069,
+"data": "2025-11-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -35857,6 +36948,13 @@
 "ementa": "Solicita Informações Complementares sobre a obra de revitalização da Pça Getúlio Vargas.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 6651,
+"data": "2026-11-05",
+"k": "resposta"
+}
 ]
 },
 {
@@ -35886,6 +36984,18 @@
 "ementa": "Solicita esclarecimentos e informações sobre a execução da emenda impositiva destinada à construção de área de lazer na área verde situada na Rua Maria Deolinda Terra, no Bairro Santa Maria, neste município, que totalizou a quantia de R$ 140.000,00 e foi destinada no ano de 2023 para ser cumprida no ano de 2024:",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4933,
+"data": "2025-10-03",
+"k": "prazo"
+},
+{
+"id": 5031,
+"data": "2025-10-24",
+"k": "resposta"
+}
 ]
 },
 {
@@ -35937,7 +37047,8 @@
 "ementa": "Resposta ao requerimento 89.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4613
 },
 {
 "id": 4800,
@@ -36084,7 +37195,8 @@
 "ementa": "Resposta a indicação 630",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4696
 },
 {
 "id": 4788,
@@ -36095,7 +37207,8 @@
 "ementa": "resposta a indicação 624",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4686
 },
 {
 "id": 4787,
@@ -36106,7 +37219,8 @@
 "ementa": "resposta indicação 82",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3712
 },
 {
 "id": 4786,
@@ -36163,7 +37277,8 @@
 "ementa": "Resposta ao requerimento 99.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4713
 },
 {
 "id": 4781,
@@ -36366,6 +37481,13 @@
 "ementa": "Requeiro ao Executivo Municipal de Alfenas, para que sejam prestadas as devidas informações acerca do PROSAN – Programa de Saúde Animal, considerando sua relevância para a saúde pública, o bem-estar animal e a prevenção de zoonoses em nosso município.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 5033,
+"data": "2025-10-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -36462,6 +37584,18 @@
 "ementa": "Solicita as seguintes esclarecimentos e informações sobre a Secretaria Municipal de Educação de Alfenas, devido aos indícios de cortes financeiros esta área, mesmo que suspensos posteriormente pelo Executivo.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4915,
+"data": "2025-09-29",
+"k": "resposta"
+},
+{
+"id": 4955,
+"data": "2025-10-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -36512,6 +37646,13 @@
 "ementa": "Requeiro informações a Prefeitura Municipal, juntamente a Secretaria Municipal de Saúde, para o fornecimento das seguintes informações sobre os exames especializados citados abaixo, informando a quantidade que foram realizados por esta secretaria de janeiro de 2024 até os dias atuais na cidade de Alfenas – MG.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 4914,
+"data": "2025-09-29",
+"k": "prazo"
+}
 ]
 },
 {
@@ -36551,7 +37692,14 @@
 "Jardim São Carlos"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4908,
+"data": "2025-09-26",
+"k": "resposta"
 }
+]
 },
 {
 "id": 4748,
@@ -36573,6 +37721,18 @@
 "ementa": "Solicita esclarecimentos sobre a Lei Municipal nº 5.341, de 16 de julho de 2025, que criou cargos de apoio educacional.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4916,
+"data": "2025-09-30",
+"k": "resposta"
+},
+{
+"id": 4954,
+"data": "2025-10-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -36606,7 +37766,8 @@
 "ementa": "resposta a indicação 612.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4671
 },
 {
 "id": 4743,
@@ -36628,7 +37789,8 @@
 "ementa": "resposta a indicação 626.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4688
 },
 {
 "id": 4741,
@@ -36650,7 +37812,8 @@
 "ementa": "resposta a indicação 580.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4614
 },
 {
 "id": 4739,
@@ -36661,7 +37824,8 @@
 "ementa": "resposta ao requerimento 93.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4664
 },
 {
 "id": 4738,
@@ -36672,7 +37836,8 @@
 "ementa": "Resposta ao requerimento 84.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4522
 },
 {
 "id": 4737,
@@ -36683,7 +37848,8 @@
 "ementa": "resposta a indicações 596, 598 e 618/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4644
 },
 {
 "id": 4736,
@@ -36694,7 +37860,8 @@
 "ementa": "resposta a indicação 481.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4395
 },
 {
 "id": 4735,
@@ -36705,7 +37872,8 @@
 "ementa": "resposta a indicação 589.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4627
 },
 {
 "id": 4734,
@@ -36716,7 +37884,8 @@
 "ementa": "resposta a indicação 604.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4661
 },
 {
 "id": 4733,
@@ -36878,6 +38047,18 @@
 "ementa": "Requer informações sobre os serviços de transporte municipal coletivo e individual, a fim de verificar se a fiscalização municipal tem sido realizada de forma igualitária para todas as modalidades de transporte urbano.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 4935,
+"data": "2025-10-03",
+"k": "resposta"
+},
+{
+"id": 4944,
+"data": "2025-10-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -36989,6 +38170,13 @@
 "ementa": "Solicita informações sobre a ouvidoria do Município de Alfenas",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4782,
+"data": "2025-09-05",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37057,6 +38245,13 @@
 "ementa": "Requeiro informações junto a Prefeitura Municipal sobre o acordo firmado entre o Executivo e as pendências financeiras junto ao (HUAV) Hospital Universitário Alzira Velano na cidade de Alfenas – MG.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 4879,
+"data": "2025-09-24",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37124,6 +38319,13 @@
 "ementa": "Nos termos regimentais, requeiro, após ouvido o Plenário, que seja oficiado ao setor competente da Prefeitura Municipal de [nome do município], ou à Secretaria Municipal de Saúde, solicitando informações detalhadas sobre a situação dos repasses financeiros ao Hospital Alzira Velano, especificamente sobre a produção mensal ambulatorial e hospitalar referente ao ano de 2024.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4865,
+"data": "2025-09-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37177,6 +38379,13 @@
 "ementa": "Assunto: Solicitação de informações sobre o Conselho Municipal de Transporte e Trânsito",
 "autores": [
 "Cirlei"
+],
+"resp": [
+{
+"id": 4939,
+"data": "2025-10-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37199,6 +38408,13 @@
 "ementa": "Indica ao Poder Executivo que estude a possibilidade de fixar, de forma definitiva, o pagamento dos servidores públicos municipais para o 5º dia útil de cada mês, visando garantir previsibilidade e organização financeira aos servidores.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 4789,
+"data": "2025-09-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37277,6 +38493,13 @@
 "ementa": "Indico ao Executivo Municipal que realize o acerto da dívida com o Hospital Universitário Alzira Velano, considerando a importância da instituição para a saúde pública do município de Alfenas ou realize contato urgente com a diretoria do Hospital para que se possa acordar a melhor forma de realizar o pagamento e não interromper atendimentos importantes à população.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4742,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37302,6 +38525,13 @@
 "ementa": "Indica, com a máxima urgência, que esta Administração determine à secretaria competente que realize todos os acertos necessários nas prestações de contas do Município, visando a correção das informações atualmente disponibilizadas na base de dados do Tribunal de Contas do Estado de Minas Gerais (TCE-MG) entre outros portais, inclusive o portal de transparência do Município de Alfenas.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4788,
+"data": "2025-09-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37426,6 +38656,13 @@
 "ementa": "Assunto: Mutirão de Exames de Imagem e Consultas Especializadas - Informações e andamento.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4906,
+"data": "2025-09-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37494,6 +38731,13 @@
 "ementa": "Avaliar a possibilidade de que a entrada dos pacientes no CTA (Centro de Testagem e Aconselhamento) passe a ser realizada pela parte inferior da unidade, com acesso pela rua situada abaixo do prédio.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4744,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37535,6 +38779,13 @@
 "ementa": "Solicita informações referente a 3ª Festa de Peão do Município de Alfenas, realizado entre os dias 08 a 10 de agosto de 2025 e a arrecadação de alimentos realizada por meio da troca solidária.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4994,
+"data": "2025-10-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37595,6 +38846,13 @@
 "ementa": "Requeiro informações junto a Prefeitura Municipal para que encaminhe ao setor de competência, a solicitação da informação de quantas pessoas de Alfenas são cadastradas e atendidas pelo Sistema Único de Saúde (SUS) na nossa cidade e qual a demanda de atendimento a pessoas de outras cidades no nosso município.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 4739,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37635,6 +38893,13 @@
 "ementa": "Indica a intuição, no âmbito do Município de Alfenas/MG, o Programa Municipal de Telemedicina e Telessaúde, com a finalidade de aprimorar os atendimentos da atenção básica, especializada e Centro Municipal do Autismo, por meio do uso de tecnologias de informação e comunicação.",
 "autores": [
 "Rodolfo Inácio"
+],
+"resp": [
+{
+"id": 4734,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37675,7 +38940,8 @@
 "ementa": "Resposta ao requerimento 85.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4544
 },
 {
 "id": 4657,
@@ -37686,7 +38952,8 @@
 "ementa": "Resp req 74 complementar",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4413
 },
 {
 "id": 4656,
@@ -37697,7 +38964,8 @@
 "ementa": "Resposta requerimento 52.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4073
 },
 {
 "id": 4655,
@@ -37708,7 +38976,8 @@
 "ementa": "resposta ao requerimento 50.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4040
 },
 {
 "id": 4654,
@@ -37719,7 +38988,8 @@
 "ementa": "resposta ao requerimento 42.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3963
 },
 {
 "id": 4653,
@@ -37730,7 +39000,8 @@
 "ementa": "Resposta ao requerimento 31.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3836
 },
 {
 "id": 4652,
@@ -37741,7 +39012,8 @@
 "ementa": "Resposta ao requerimento 61.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4186
 },
 {
 "id": 4651,
@@ -37833,6 +39105,13 @@
 "ementa": "Indica a que seja realizada a entregar Vacimovel ao setor de vacinação, em caráter de urgência, a fim de não prejudicar o planejamento e a execução das ações de saúde preventiva.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4737,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -37968,6 +39247,13 @@
 "ementa": "Requeiro ao Senhor Prefeito Municipal, após ouvido o Plenário e com fulcro no artigo 106 da Resolução n° 04/2016, especialmente o que preconiza o §3°, inciso VI, do Regimento Interno desta Casa Legislativa, o seguinte acerca do fornecimento de medicamentos manipulados:",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4966,
+"data": "2025-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -38036,6 +39322,13 @@
 "ementa": "Indica ao Poder Executivo Municipal a necessidade de avaliar, com urgência, a possibilidade de contratação de profissionais de serviços gerais para atender os PSFS (Postos de Saúde da Família) mais necessitados deste serviço no município, utilizando-se, se possível, do último processo seletivo em vigor, diante da evidente carência desses profissionais nas unidades de saúde.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 4735,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -38093,6 +39386,13 @@
 "Gilmar Costa",
 "Idalina do Santa Rita",
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4965,
+"data": "2025-10-09",
+"k": "resposta"
+}
 ]
 },
 {
@@ -38192,6 +39492,23 @@
 "ementa": "REQUERER informações sobre execução da obra de asfaltamento da estrada vicinal que liga o município de Alfenas à cidade de Fama, principalmente sobre o motivo que levou a paralisação da obra de melhoria/pavimentação da referida estrada de terra.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 4931,
+"data": "2025-10-03",
+"k": "resposta"
+},
+{
+"id": 4949,
+"data": "2025-10-03",
+"k": "resposta"
+},
+{
+"id": 4950,
+"data": "2025-10-03",
+"k": "resposta"
+}
 ]
 },
 {
@@ -38214,6 +39531,13 @@
 "ementa": "Indica uma possível parceria entre a Secretária de Saúde e a UNIFAL para que busquem recursos ou aprovação do governo federal, a fim de viabilizar a criação de uma UPA (UNIDADE DE PRONTO ATENDIMENTO), para os alunos da UNIFAL possam participar do atendimento à população, em local próprio.",
 "autores": [
 "Braz da Máquina"
+],
+"resp": [
+{
+"id": 4740,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -38225,6 +39549,13 @@
 "ementa": "Requeiro informações junto a Prefeitura Municipal sobre o funcionamento do Aterro Municipal sob a gestão da empresa Alfenas Ambiental no Município de Alfenas - MG.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 4801,
+"data": "2025-09-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -38253,7 +39584,8 @@
 "ementa": "resp req 74.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4413
 },
 {
 "id": 4610,
@@ -38264,7 +39596,8 @@
 "ementa": "resposta requerimento 75.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4418
 },
 {
 "id": 4609,
@@ -38286,7 +39619,8 @@
 "ementa": "Resposta ao requerimento 88.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4559
 },
 {
 "id": 4607,
@@ -38297,7 +39631,8 @@
 "ementa": "Resposta ao requerimento 49.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4037
 },
 {
 "id": 4606,
@@ -38308,7 +39643,8 @@
 "ementa": "resposta ao requerimento 82.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4501
 },
 {
 "id": 4605,
@@ -38319,7 +39655,8 @@
 "ementa": "Resposta ao requerimento 86.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4546
 },
 {
 "id": 4604,
@@ -38330,7 +39667,8 @@
 "ementa": "resposta ao requerimento 83.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4508
 },
 {
 "id": 4603,
@@ -38341,7 +39679,8 @@
 "ementa": "resposta ao requerimento 68.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4355
 },
 {
 "id": 4602,
@@ -38352,7 +39691,8 @@
 "ementa": "Resposta ao requerimento 66.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4321
 },
 {
 "id": 4601,
@@ -38363,7 +39703,8 @@
 "ementa": "Resposta ao requerimento 81.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4484
 },
 {
 "id": 4600,
@@ -38374,7 +39715,8 @@
 "ementa": "resp a indicação 556.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4537
 },
 {
 "id": 4599,
@@ -38385,7 +39727,8 @@
 "ementa": "resp indicação 195.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3867
 },
 {
 "id": 4598,
@@ -38396,7 +39739,8 @@
 "ementa": "resposta a indicação 560.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4541
 },
 {
 "id": 4597,
@@ -38407,7 +39751,8 @@
 "ementa": "Resposta ao requerimento 69.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4357
 },
 {
 "id": 4596,
@@ -38418,7 +39763,8 @@
 "ementa": "resposta ao requerimento 65.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4303
 },
 {
 "id": 4595,
@@ -38429,7 +39775,8 @@
 "ementa": "resposta ao requerimento 81.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4484
 },
 {
 "id": 4594,
@@ -38452,7 +39799,8 @@
 "ementa": "resposta ao requerimento 70/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4362
 },
 {
 "id": 4592,
@@ -38463,7 +39811,8 @@
 "ementa": "Resposta ao requerimento 71.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4377
 },
 {
 "id": 4591,
@@ -38474,7 +39823,8 @@
 "ementa": "solicita prorrogação para resposta ao req 77",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4432
 },
 {
 "id": 4590,
@@ -38485,7 +39835,8 @@
 "ementa": "Continuação resposta requerimento 80.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4478
 },
 {
 "id": 4589,
@@ -38496,7 +39847,8 @@
 "ementa": "continuação resposta requerimento 80.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4478
 },
 {
 "id": 4588,
@@ -38507,7 +39859,8 @@
 "ementa": "Resposta ao requerimento 80.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4478
 },
 {
 "id": 4587,
@@ -38518,7 +39871,8 @@
 "ementa": "resposta as indicações 519 e 535.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4471
 },
 {
 "id": 4586,
@@ -38529,7 +39883,8 @@
 "ementa": "Indicações nºs 537 e 559/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4503
 },
 {
 "id": 4585,
@@ -38551,7 +39906,8 @@
 "ementa": "Resposta a indicação 516.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4468
 },
 {
 "id": 4583,
@@ -38562,7 +39918,8 @@
 "ementa": "resposta a indicação 552.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4525
 },
 {
 "id": 4582,
@@ -38573,7 +39930,8 @@
 "ementa": "resposta as indicações 525 e 540.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4480
 },
 {
 "id": 4581,
@@ -38584,7 +39942,8 @@
 "ementa": "Resposta as indicações 406 e 567",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4252
 },
 {
 "id": 4580,
@@ -38607,7 +39966,8 @@
 "ementa": "Resposta ao requerimento 67.025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4354
 },
 {
 "id": 4578,
@@ -38841,6 +40201,13 @@
 "Ednilson",
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4608,
+"data": "2025-08-05",
+"k": "resposta"
+}
 ]
 },
 {
@@ -38990,6 +40357,13 @@
 "ementa": "Solicitação de Providências para Implementação/Reativação de Linha de Transporte Coletivo no Distrito de Barranco Alto.",
 "autores": [
 "Cirlei"
+],
+"resp": [
+{
+"id": 4605,
+"data": "2025-07-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39012,6 +40386,13 @@
 "ementa": "Informações relacionadas ao Aeroporto Comandante Paschoal Patrocínio Filho",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4658,
+"data": "2025-08-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39045,6 +40426,13 @@
 "ementa": "Que o Poder Executivo, por meio da Secretaria Municipal de Saúde, realize estudo e planejamento para viabilizar o atendimento semanal no Distrito do Barranco Alto, com a presença de profissionais como enfermeiro, dentista, psicólogo e nutricionista.\r\nSolicita-se ainda que seja disponibilizado, ao menos uma vez por mês, o serviço de vacinação móvel, utilizando o Vacimóvel, com o objetivo de garantir a atualização do calendário vacinal dos moradores daquela localidade.",
 "autores": [
 "Cirlei"
+],
+"resp": [
+{
+"id": 4598,
+"data": "2025-07-23",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39099,6 +40487,13 @@
 "ementa": "Indica a reforma no PSF dos Barbaras, incluindo a pintura das paredes e das grades, bem como instalar dois quebra- molas, em locais estratégicos, na estrada está asfaltada e fazer manutenção nas estradas que não foram asfaltadas.",
 "autores": [
 "Braz da Máquina"
+],
+"resp": [
+{
+"id": 4600,
+"data": "2025-07-23",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39110,7 +40505,8 @@
 "ementa": "Resposta ao requerimento 73.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4407
 },
 {
 "id": 4531,
@@ -39201,6 +40597,13 @@
 "ementa": "O Vereador que esta subscreve, no uso de suas atribuições legais e regimentais, indica ao Excelentíssimo Senhor Prefeito Municipal de Alfenas/MG, a necessidade de providenciar a instalação do sistema de autorizações de exames no ESF Esteves, localizado na zona rural, bem como a disponibilização de um computador e de uma impressora para a referida unidade de saúde, além de manter de forma constante o acesso à internet no local.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4583,
+"data": "2025-07-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39244,6 +40647,13 @@
 "ementa": "Assunto: Solicita informações sobre o aluguel social e imóveis interditados.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4738,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39433,6 +40843,13 @@
 "ementa": "Solicita informações relacionadas ao transporte Público do Município de Alfenas, com base na Lei Municipal 5227.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4604,
+"data": "2025-07-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39455,7 +40872,8 @@
 "ementa": "Resposta ao requerimento 72.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4403
 },
 {
 "id": 4505,
@@ -39488,6 +40906,13 @@
 "ementa": "Indica a possibilidade de compra de uma Van Móvel equipada com aparelho de ultrassom e mamografia, para atender os bairros da nossa cidade, a fim de aumentar o números de procedimentos realizados, bem como facilitar para as pessoas que possuem dificuldade de se deslocarem até os locais que realizam tais procedimentos.",
 "autores": [
 "Braz da Máquina"
+],
+"resp": [
+{
+"id": 4586,
+"data": "2025-07-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39516,6 +40941,13 @@
 "ementa": "Solicitação de Informações sobre o Funcionamento Atual do Conservatório Municipal de Música.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4606,
+"data": "2025-07-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39784,6 +41216,18 @@
 "ementa": "Ref.: Solicita informações.\r\n                    \r\nOs membros da Comissão de Constituição, Legislação, Justiça e Redação Final solicitam informações referentes ao Projeto de Lei nº 18/2025, que cria o Estatuto Municipal da Pessoa com Transtorno do Espectro Autista (TEA), contendo as diretrizes, no âmbito do Município de Alfenas/MG e dá outras providências”, a fim de evitar que tantas normas tratem sobre o mesmo tema.",
 "autores": [
 "CCLJRF - Comissão de Constituição, Legislação, Justiça e Redação Final"
+],
+"resp": [
+{
+"id": 4595,
+"data": "2025-07-23",
+"k": "resposta"
+},
+{
+"id": 4601,
+"data": "2025-07-24",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39842,6 +41286,13 @@
 "ementa": "Realizar a implementação de uma Farmácia Móvel para atender os munícipes da zona rural e dos bairros mais afastados do centro urbano de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4582,
+"data": "2025-07-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39864,6 +41315,23 @@
 "ementa": "Solicita informações detalhadas acerca das Licitações nº 24/2025 e 26/2025, cujos processos de Inexigibilidade de Licitação correspondem aos de nº 126/2025 e 129/2025.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4588,
+"data": "2025-07-18",
+"k": "resposta"
+},
+{
+"id": 4589,
+"data": "2025-07-18",
+"k": "resposta"
+},
+{
+"id": 4590,
+"data": "2025-07-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39903,7 +41371,8 @@
 "ementa": "Resposta ao requerimento 59.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4160
 },
 {
 "id": 4474,
@@ -39950,6 +41419,13 @@
 "ementa": "Indica ao setor competente da Secretaria Municipal de Saúde que oriente os profissionais dos PSFs (Postos de Saúde da Família) e atendentes a adotarem práticas de atendimento humanizado e eficiente.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 4587,
+"data": "2025-07-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -39989,6 +41465,13 @@
 "ementa": "Estudar a viabilidade de instituir, por meio as Secretaria Municipal de Saúde ou da Secretaria Municipal de Assistência Social, o Programa Municipal de Apoio a Pessoas Acamadas e com Mobilidade Reduzida.",
 "autores": [
 "Rodolfo Inácio"
+],
+"resp": [
+{
+"id": 4584,
+"data": "2025-07-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -40062,7 +41545,8 @@
 "ementa": "resposta a indicação 448.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4338
 },
 {
 "id": 4461,
@@ -40073,7 +41557,8 @@
 "ementa": "resposta a indicação 430.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4300
 },
 {
 "id": 4460,
@@ -40084,7 +41569,8 @@
 "ementa": "resp ao req 60.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4185
 },
 {
 "id": 4459,
@@ -40189,7 +41675,8 @@
 "ementa": "solicita prorrogação de prazo para resposta ao requerimento 66",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4321
 },
 {
 "id": 4449,
@@ -40200,7 +41687,8 @@
 "ementa": "resposta ao req 64.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4267
 },
 {
 "id": 4448,
@@ -40351,6 +41839,13 @@
 "ementa": "Assunto: Repassar os valores das produções, mês a mês do ano de 2025, pagos com recursos próprios, estadual e Federal aos prestadores credenciados pelo SUS e particulares cadastrados no CNES - Cadastro Nacional de Estabelecimentos de Saúde.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4905,
+"data": "2025-09-26",
+"k": "resposta"
+}
 ]
 },
 {
@@ -40401,6 +41896,18 @@
 "ementa": "Informações sobre terrenos públicos e áreas verdes",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4591,
+"data": "2025-07-21",
+"k": "prazo"
+},
+{
+"id": 4830,
+"data": "2025-09-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -40600,6 +42107,13 @@
 "ementa": "Solicita informações referente a 2ª Festa de Peão do Município de Alfenas, realizada entre os dias 02 a 04 de agosto de 2024 e a arrecadação de alimentos realizada por meio da troca solidária.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4610,
+"data": "2025-08-05",
+"k": "resposta"
+}
 ]
 },
 {
@@ -40662,6 +42176,18 @@
 "ementa": "Requer do Executivo Municipal informações detalhadas dos valores gastos com aluguel e despesas referentes às máquinas pesadas tanto próprias quanto alugadas, no período de 01/01/2024 até a presente data, cem como cópia de todos os empenhos e Notas Fiscais emitidos no mesmo período.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4611,
+"data": "2025-08-05",
+"k": "resposta"
+},
+{
+"id": 4657,
+"data": "2025-08-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -40673,7 +42199,8 @@
 "ementa": "resposta a indicação 459.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4349
 },
 {
 "id": 4411,
@@ -40684,7 +42211,8 @@
 "ementa": "resposta a indicação 446/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4326
 },
 {
 "id": 4410,
@@ -40695,7 +42223,8 @@
 "ementa": "Resposta a indicação 448.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4338
 },
 {
 "id": 4409,
@@ -40736,6 +42265,13 @@
 "autores": [
 "Cirlei",
 "Ratinho"
+],
+"resp": [
+{
+"id": 4535,
+"data": "2025-07-08",
+"k": "resposta"
+}
 ]
 },
 {
@@ -40788,6 +42324,13 @@
 "autores": [
 "Ednilson",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4506,
+"data": "2025-07-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -40908,6 +42451,13 @@
 "ementa": "Viabilizar a criação de um canal oficial de comunicação direta com os usuários das Unidades de Saúde da Família (ESFs) e ambulatórios municipais, destinado ao recebimento de sugestões, reclamações, elogios e demais manifestações da população.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4736,
+"data": "2025-09-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41072,6 +42622,13 @@
 "ementa": "Assunto: Solicita informações sobre o Parque Municipal  Manoel Pedro Rodrigues (antigo zoológico).",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4592,
+"data": "2025-07-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41310,6 +42867,13 @@
 "ementa": "Nos termos regimentais, requeiro à Mesa Diretora, após ouvido o Plenário, que seja encaminhado ao Excelentíssimo Senhor Prefeito Municipal o presente requerimento, solicitando informações detalhadas acerca da licitação referente à contratação de materiais destinados à área da Educação no Município.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4593,
+"data": "2025-07-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41366,6 +42930,13 @@
 "ementa": "Informações acerca dos animais em situação de rua, bem como informações inerentes ao tema",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4597,
+"data": "2025-07-23",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41388,6 +42959,13 @@
 "ementa": "Solicita esclarecimentos e informações referentes aos Agentes Comunitários de Saúde (ACS) e Agentes de Combate as Endemias (ACE) e suas respectivas regulamentações no município:",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4603,
+"data": "2025-07-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41399,6 +42977,13 @@
 "ementa": "Solicita informações sobre o Albergue Municipal",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4579,
+"data": "2025-07-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41471,6 +43056,13 @@
 "ementa": "Aquisição de aparelhos de Eletrocardiograma (ECG).",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4412,
+"data": "2025-06-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41635,6 +43227,18 @@
 "ementa": "Indica a a realização de um mutirão de castração de animais de rua no Distrito do Barranco Alto e na comunidade rural dos Barbaras.",
 "autores": [
 "Braz da Máquina"
+],
+"resp": [
+{
+"id": 4410,
+"data": "2025-06-16",
+"k": "resposta"
+},
+{
+"id": 4462,
+"data": "2025-06-25",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41646,7 +43250,8 @@
 "ementa": "resposta a indicação 424.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4276
 },
 {
 "id": 4336,
@@ -41657,7 +43262,8 @@
 "ementa": "resposta a indicação 413.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4261
 },
 {
 "id": 4335,
@@ -41668,7 +43274,8 @@
 "ementa": "resposta a indicação 411.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4259
 },
 {
 "id": 4334,
@@ -41679,7 +43286,8 @@
 "ementa": "resposta a indicação 406.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4252
 },
 {
 "id": 4333,
@@ -41690,7 +43298,8 @@
 "ementa": "resposta ao requerimento 63.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4236
 },
 {
 "id": 4332,
@@ -41724,7 +43333,8 @@
 "ementa": "Solicita prorrogação de prazo - Req nº 61/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4186
 },
 {
 "id": 4329,
@@ -41735,7 +43345,8 @@
 "ementa": "Resposta ao requerimento 62/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4197
 },
 {
 "id": 4328,
@@ -41746,7 +43357,8 @@
 "ementa": "resposta ao requerimento 58/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4156
 },
 {
 "id": 4327,
@@ -41770,6 +43382,13 @@
 "ementa": "Senhor Presidente,\r\nO Vereador que esta subscreve, no uso de suas atribuições legais e regimentais, indica ao Excelentíssimo Senhor Prefeito Municipal que, por meio da Secretaria Municipal de Saúde, sejam realizadas manutenções e melhorias no CTA – Centro de Testagem e Aconselhamento, visando:\r\n1.\tA ativação do banheiro que atualmente encontra-se desativado;\r\n2.\tA instalação de placa de identificação externa do CTA;\r\n3.\tA fixação do número oficial do imóvel;\r\n4.\tA revisão do adicional de insalubridade da equipe de testagem;\r\n5.\tA instalação de mais uma cadeira de coleta, a fim de atender melhor à demanda.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4411,
+"data": "2025-06-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -41835,6 +43454,18 @@
 "ementa": "REQUERER, ao valor total da dívida do Município de Alfenas, discriminando os seguintes itens:\r\n1.\tDívidas de curto, médio e longo prazo;\r\n2.\tDívidas com fornecedores;\r\n3.\tEmpréstimos bancários e financiamentos;\r\n4.\tDébitos previdenciários;\r\n5.\tDívidas com a União, Estado e demais entes federativos;\r\n6.\tQualquer outro passivo relevante que componha o endividamento público municipal.\r\n7.\tRelação detalhada de Restos a Pagar Processados e Não Processados.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4450,
+"data": "2025-06-23",
+"k": "prazo"
+},
+{
+"id": 4602,
+"data": "2025-07-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -42027,7 +43658,8 @@
 "ementa": "Resposta a indicação 394.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4226
 },
 {
 "id": 4307,
@@ -42038,7 +43670,8 @@
 "ementa": "resposta a indicação 405.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4250
 },
 {
 "id": 4306,
@@ -42049,7 +43682,8 @@
 "ementa": "Resposta a indicação 406.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4252
 },
 {
 "id": 4305,
@@ -42060,7 +43694,8 @@
 "ementa": "resposta ao requerimento 32.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3849
 },
 {
 "id": 4304,
@@ -42071,7 +43706,8 @@
 "ementa": "Resposta ao requerimento 51.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4063
 },
 {
 "id": 4303,
@@ -42083,6 +43719,13 @@
 "autores": [
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4596,
+"data": "2025-07-23",
+"k": "resposta"
+}
 ]
 },
 {
@@ -42122,6 +43765,13 @@
 "ementa": "Indica a disponibilização de uma ambulância 24 horas no Distrito de Barranco Alto, para atender as emergências locais, dando mais acesso aos moradores do Distrito do Barranco Alto ,aos serviços  imediatos de socorro ao hospital na cidade.",
 "autores": [
 "Braz da Máquina"
+],
+"resp": [
+{
+"id": 4461,
+"data": "2025-06-25",
+"k": "resposta"
+}
 ]
 },
 {
@@ -42177,7 +43827,8 @@
 "ementa": "Resposta a indicação 304/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4032
 },
 {
 "id": 4294,
@@ -42210,7 +43861,8 @@
 "ementa": "Solicita prorrogação de prazo - requerimento 45",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3970
 },
 {
 "id": 4291,
@@ -42221,7 +43873,8 @@
 "ementa": "Resposta a indicação 381.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4196
 },
 {
 "id": 4290,
@@ -42232,7 +43885,8 @@
 "ementa": "Resposta a indicação 379.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4192
 },
 {
 "id": 4289,
@@ -42243,7 +43897,8 @@
 "ementa": "Resposta a indicação 371.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4177
 },
 {
 "id": 4288,
@@ -42254,7 +43909,8 @@
 "ementa": "Resposta a indicação 375.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4187
 },
 {
 "id": 4287,
@@ -42265,7 +43921,8 @@
 "ementa": "Resposta a indicação 366.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4172
 },
 {
 "id": 4286,
@@ -42399,6 +44056,13 @@
 "ementa": "Indica ao Poder Executivo Municipal que realize estudos técnicos visando à implantação de um Centro Municipal de Equoterapia, destinado ao atendimento de crianças e adolescentes com Transtorno do Espectro Autista (TEA), bem como à criação de um espaço de lazer e convivência para idosos, nas dependências do Zoológico Municipal de Alfenas, como forma de ampliar a oferta de terapias complementares no município, apoiar e desafogar a demanda atualmente concentrada na APAE de Alfenas — entidade que, apesar da relevância e excelência no serviço prestado, encontra-se sobrecarregada pela alta procura e limitações de estrutura e pessoal.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 4337,
+"data": "2025-06-04",
+"k": "resposta"
+}
 ]
 },
 {
@@ -42511,6 +44175,13 @@
 "ementa": "Reiteração do Requerimento 29/2025.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4449,
+"data": "2025-06-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -42599,6 +44270,13 @@
 "ementa": "Realizar estudos e a implementação das medidas necessárias para a construção e o funcionamento de uma Unidade de Pronto Atendimento (UPA) no município de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4336,
+"data": "2025-06-04",
+"k": "resposta"
+}
 ]
 },
 {
@@ -42627,7 +44305,14 @@
 "Gaspar Lopes"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4335,
+"data": "2025-06-04",
+"k": "resposta"
 }
+]
 },
 {
 "id": 4258,
@@ -42717,7 +44402,24 @@
 "Mandassaia"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4306,
+"data": "2025-05-29",
+"k": "resposta"
+},
+{
+"id": 4334,
+"data": "2025-06-04",
+"k": "resposta"
+},
+{
+"id": 4581,
+"data": "2025-07-18",
+"k": "resposta"
 }
+]
 },
 {
 "id": 4251,
@@ -42746,7 +44448,14 @@
 "Mandassaia"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4307,
+"data": "2025-05-29",
+"k": "resposta"
 }
+]
 },
 {
 "id": 4249,
@@ -42803,7 +44512,8 @@
 "ementa": "Resposta ao requerimento 54.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4095
 },
 {
 "id": 4244,
@@ -42814,7 +44524,8 @@
 "ementa": "Resposta ao requerimento 53.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4091
 },
 {
 "id": 4243,
@@ -42825,7 +44536,8 @@
 "ementa": "Resposta ao requerimento 35.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3877
 },
 {
 "id": 4242,
@@ -42929,6 +44641,13 @@
 "autores": [
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4333,
+"data": "2025-06-04",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43004,7 +44723,8 @@
 "ementa": "Resposta ao requerimento 46.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4008
 },
 {
 "id": 4229,
@@ -43057,6 +44777,13 @@
 "ementa": "Indica a que seja criado um mutirão ou um programa específico de atendimento aos pacientes que realizaram cirurgia bariátrica no município de Alfenas, com foco no acompanhamento pós-operatório e na realização de cirurgias plásticas reparadoras.",
 "autores": [
 "Cirlei"
+],
+"resp": [
+{
+"id": 4308,
+"data": "2025-05-29",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43121,7 +44848,8 @@
 "ementa": "resposta ao requerimento 30.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3835
 },
 {
 "id": 4221,
@@ -43257,7 +44985,8 @@
 "ementa": "Resposta ao requerimento 47.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4009
 },
 {
 "id": 4211,
@@ -43268,7 +44997,8 @@
 "ementa": "Resposta ao requerimento n. 42.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3963
 },
 {
 "id": 4210,
@@ -43319,7 +45049,8 @@
 "ementa": "Resposta ao requerimento 56/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4100
 },
 {
 "id": 4206,
@@ -43330,7 +45061,8 @@
 "ementa": "Solicita prorrogação de prazo - requerimento nº 49/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4037
 },
 {
 "id": 4205,
@@ -43341,7 +45073,8 @@
 "ementa": "resposta ao req 23.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3778
 },
 {
 "id": 4204,
@@ -43352,7 +45085,8 @@
 "ementa": "Resposta ao requerimento 57.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 4112
 },
 {
 "id": 4203,
@@ -43363,7 +45097,8 @@
 "ementa": "Resposta ao req. 44/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3969
 },
 {
 "id": 4202,
@@ -43432,6 +45167,13 @@
 "ementa": "Solicita informações ao Executivo ao Projeto de Lei nº 14/2025 - que “institui a Declaração Municipal de Direitos de Liberdade Econômica e regulamenta no Município de Alfenas, os dispositivos da Lei Federal n° 13.874, de 20 de setembro de 2019, da Lei Estadual n° 23.959 de 27 de setembro de 2021 e legislações correlatas que tratam da liberdade econômica”, de autoria dos Vereadores Thalles Silva Gomes e Edsnilson Francisco Neto, em tramitação ordinária, apresentado na Reunião Ordinária do dia 22.4.2025",
 "autores": [
 "CCLJRF - Comissão de Constituição, Legislação, Justiça e Redação Final"
+],
+"resp": [
+{
+"id": 4329,
+"data": "2025-06-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43443,6 +45185,13 @@
 "ementa": "Indico, na forma regimental, ao Senhor Prefeito, a criação da Brigada de reparos e reformas urgentes da Secretaria Municipal de Saúde, com a destinação de uma equipe de servidores com funções específicas para cuidar das unidades de saúde, de forma célere e desburocratizada. Além desta medida, caso haja possibilidade jurídica, que sejam criadas unidades de autogestão para os equipamentos públicos da saúde, de forma análoga às Caixas Escolares.",
 "autores": [
 "Rodolfo Inácio"
+],
+"resp": [
+{
+"id": 4291,
+"data": "2025-05-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43492,6 +45241,13 @@
 "ementa": "Nos termos regimentais, venho indicar ao Excelentíssimo Senhor Prefeito Municipal de Alfenas que sejam promovidas melhorias no Centro Odontológico Municipal, com o objetivo de melhorar o atendimento à população e melhorar as condições de trabalho dos servidores públicos que atuam no local.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4290,
+"data": "2025-05-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43571,6 +45327,13 @@
 "ementa": "Nos termos regimentais, indico ao Excelentíssimo Senhor Prefeito Municipal de Alfenas que sejam realizadas melhorias no CTA – Centro de Testagem e Aconselhamento, visando aprimorar o atendimento à população e garantir a dignidade e o cuidado integral aos usuários do serviço.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4288,
+"data": "2025-05-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43582,6 +45345,18 @@
 "ementa": "requerer, nos termos da legislação vigente, o envio das Notas Fiscais (NFs), documentos de Empenho, Atas e Processo Licitatório, planilhas orçamentárias e de execução referentes a reforma que está sendo realizada no Velório Municipal de Alfenas.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4330,
+"data": "2025-06-02",
+"k": "prazo"
+},
+{
+"id": 4652,
+"data": "2025-08-18",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43593,6 +45368,13 @@
 "ementa": "Solicita indagações relacionadas à Secretaria Municipal de Habitação.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4460,
+"data": "2025-06-25",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43604,7 +45386,8 @@
 "ementa": "Resposta ao requerimento 40.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3939
 },
 {
 "id": 4183,
@@ -43615,7 +45398,8 @@
 "ementa": "Resposta ao requerimento 34.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3876
 },
 {
 "id": 4182,
@@ -43626,7 +45410,8 @@
 "ementa": "Indicação 262.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3977
 },
 {
 "id": 4181,
@@ -43687,7 +45472,14 @@
 "Jardim São Carlos"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4289,
+"data": "2025-05-27",
+"k": "resposta"
 }
+]
 },
 {
 "id": 4176,
@@ -43755,6 +45547,13 @@
 "ementa": "Solicita a elaboração e implementação de um Plano de Ações Emergenciais voltados para a Saúde Mental no município de Alfenas, diante do aumento progressivo no número de pessoas que estão se suicidando, o que demanda uma resposta imediata e eficaz por parte do poder público.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4287,
+"data": "2025-05-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43766,7 +45565,8 @@
 "ementa": "Resposta ao requerimento 39.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3937
 },
 {
 "id": 4170,
@@ -43777,7 +45577,8 @@
 "ementa": "Resposta ao requerimento 41.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3940
 },
 {
 "id": 4169,
@@ -43788,7 +45589,8 @@
 "ementa": "Resposta ao requerimento 43.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3965
 },
 {
 "id": 4168,
@@ -43867,7 +45669,8 @@
 "ementa": "Resposta ao Requerimento 37.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3893
 },
 {
 "id": 4162,
@@ -43914,6 +45717,13 @@
 "ementa": "Instalação de Placas de identificação de Vias do bairro Vale Verde e os demais bairros que não possuem placas.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 4475,
+"data": "2025-06-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -43964,6 +45774,13 @@
 "ementa": "Informações sobre saneamento básico e infraestrutura;",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4328,
+"data": "2025-06-02",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44250,6 +46067,13 @@
 "ementa": "Solicita indagações relacionadas a Lei municipal 4.131/2009, que dispõe sobre medidas a serem tomadas no âmbito da Administração Pública Municipal em decorrência da prática de assédio moral.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4204,
+"data": "2025-05-13",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44376,7 +46200,8 @@
 "ementa": "Resposta ao Requerimento n.° 03/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3621
 },
 {
 "id": 4103,
@@ -44427,6 +46252,13 @@
 "ementa": "Solicitando esclarecimentos quanto à indisponibilidade dos telefones de contato de serviços públicos essenciais do município",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4207,
+"data": "2025-05-13",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44488,6 +46320,13 @@
 "ementa": "Requer informações sobre as das Emendas parlamentares destinadas para ampliações da Creche do Cemei Professor Leco, no  Pinheirinho.",
 "autores": [
 "Márcio Dunga"
+],
+"resp": [
+{
+"id": 4245,
+"data": "2025-05-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44536,6 +46375,13 @@
 "autores": [
 "Ednilson",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4244,
+"data": "2025-05-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44621,6 +46467,13 @@
 "ementa": "Requeiro informações detalhadas e atualizadas acerca do atendimento a pacientes cardiológicos na rede pública de saúde do município.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4656,
+"data": "2025-08-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44658,6 +46511,13 @@
 "ementa": "Indagações relacionadas a um terreno situado nas adjacências do Batalhão da Polícia Militar, no bairro Jardim São Carlos II.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4304,
+"data": "2025-05-29",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44854,7 +46714,8 @@
 "ementa": "Resposta ao Requerimento n.° 16/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3710
 },
 {
 "id": 4043,
@@ -44906,6 +46767,13 @@
 "ementa": "Que verifique algumas informações junto a Procuradoria Geral do Município, para que, posteriormente, seja encaminhada resposta a esta Casa de Leis, com relação aos processos judiciais e administrativos em desfavor da Companhia de Saneamento de Minas Gerais - COPASA, nos termos a seguir:",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 4655,
+"data": "2025-08-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -44948,6 +46816,18 @@
 "ementa": "que informe a esta Casa Legislativa as seguintes indagações à Secretaria Municipal da Criança, da Assistência e dos Direitos Sociais:\r\n1) levantamento atualizado do número de famílias em situação de vulnerabilidade beneficiadas com aluguel social no município.\r\na) informar o valor gasto mensal com pagamento dos alugueis e qual recurso utilizado.\r\nb) as tarifas de água e luz desses imóveis liberados para aluguel social são custeadas pelo Município? Se sim, qual recurso utilizado?\r\n2) quais os critérios utilizados para a concessão do aluguel social e o tempo de permanência no mesmo?\r\na) estas famílias estão inseridas no PAIF _Serviço de Proteção e Atendimento Integral à Família e sendo acompanhadas pela equipe técnica dos Cras?\r\n3) qual a política pública que está sendo aplicada pelo serviço social para a redução desses aluguéis e possíveis gastos, se houver com as tarifas de água e luz?\r\n4) qual o prazo estipulado para o recebimento do benefício por parte das famílias contempladas;",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4206,
+"data": "2025-05-13",
+"k": "prazo"
+},
+{
+"id": 4607,
+"data": "2025-08-04",
+"k": "resposta"
+}
 ]
 },
 {
@@ -45021,7 +46901,14 @@
 "Residencial Oliveira"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4296,
+"data": "2025-05-28",
+"k": "resposta"
 }
+]
 },
 {
 "id": 4031,
@@ -45133,7 +47020,8 @@
 "ementa": "Resposta ao Requerimento n.° 38/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3924
 },
 {
 "id": 4025,
@@ -45162,6 +47050,13 @@
 "ementa": "Reitera o Requerimento 12/2025 sobre indagações relacionadas ao serviço de iluminação pública do Município de Alfenas",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 6020,
+"data": "2026-06-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -45347,6 +47242,13 @@
 "ementa": "Solicita informações relacionadas a recomendação 01/2025, de autoria da 6ª Promotoria de Justiça da Comarca de Alfenas-MG.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4212,
+"data": "2025-05-14",
+"k": "resposta"
+}
 ]
 },
 {
@@ -45358,6 +47260,13 @@
 "ementa": "Solicita - se detalhamento da aplicação dos recursos provenientes da Emenda Parlamentar Especial no valor de R$ 50.000,00 (cinquenta mil reais), recebida no ano de 2022, destinados à aquisição de equipamentos antimotim.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4230,
+"data": "2025-05-15",
+"k": "resposta"
+}
 ]
 },
 {
@@ -45380,7 +47289,8 @@
 "ementa": "Solicita prorrogação de prazo Requerimento n° 27/2025,",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3814
 },
 {
 "id": 4147,
@@ -45391,7 +47301,8 @@
 "ementa": "Resposta ao Requerimento n.° 33/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3875
 },
 {
 "id": 4006,
@@ -45659,7 +47570,8 @@
 "ementa": "Resposta ao Requerimento n.º 36/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3884
 },
 {
 "id": 3988,
@@ -45826,6 +47738,13 @@
 "ementa": "Reitera Indicação 19/2025 – Capacitação servidores da saúde.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4182,
+"data": "2025-05-08",
+"k": "resposta"
+}
 ]
 },
 {
@@ -45910,6 +47829,18 @@
 "ementa": "O inventário completo do Restaurante Popular do Município de Alfenas, abrangendo todos os equipamentos, móveis e utensílios presentes no referido estabelecimento.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4292,
+"data": "2025-05-27",
+"k": "prazo"
+},
+{
+"id": 6176,
+"data": "2026-07-23",
+"k": "resposta"
+}
 ]
 },
 {
@@ -45921,6 +47852,13 @@
 "ementa": "Assunto: Reitera requerimento 15/2025- pessoas em situação de rua.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4203,
+"data": "2025-05-13",
+"k": "resposta"
+}
 ]
 },
 {
@@ -45980,6 +47918,13 @@
 "autores": [
 "Gilmar Costa",
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4169,
+"data": "2025-05-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -46009,6 +47954,18 @@
 "ementa": "Requeiro ao Senhor Prefeito Municipal, após ouvido o Plenário e com fulcro no artigo 106 da Resolução n° 04/2016, especialmente o que preconiza o §3°, inciso VI, do Regimento Interno desta Casa Legislativa, o seguinte:\r\n\r\nQue seja informado, no que diz respeito ao tratamento de esgoto da nossa cidade realizado pela COPASA:\r\n\r\nI-\tQual a porcentagem do esgoto que é, de fato, tratado na nossa cidade?\r\n\r\nII-\tQuais procedimentos a Prefeitura adota para fiscalizar e acompanhar o controle desse serviço? \r\n\r\nIII-\tHavendo ineficiência, ou a não totalidade do tratamento, existe a possibilidade de renegociar o valor da taxa de esgoto com a COPASA?\r\n\r\nIV-\tQual a porcentagem de esgoto tratado foi estabelecida no contrato com a COPASA? \r\n\r\n\r\nJUSTIFICATIVA\r\n\r\nFaz-se necessário obter informações detalhadas sobre o percentual de esgoto efetivamente tratado na cidade, garantindo que o serviço prestado esteja em conformidade com os padrões exigidos. Além disso, é fundamental compreender quais mecanismos a Prefeitura utiliza para fiscalizar e acompanhar a execução desse serviço, assegurando transparência e qualidade na prestação.\r\nCaso se constate que o tratamento do esgoto não ocorre de forma plena ou satisfatória, é imprescindível avaliar a possibilidade de renegociação da taxa de esgoto cobrada dos munícipes, uma vez que a contraprestação do serviço deve estar alinhada à sua efetiva execução.\r\nAnte o exposto, o presente requerimento busca trazer esclarecimentos à população e viabilizar medidas que garantam a eficiência dos serviços prestados pela COPASA, promovendo justiça tarifária e respeito aos direitos dos cidadãos\r\n\r\nNesta oportunidade, renovo votos de estima e apreço.",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4211,
+"data": "2025-05-14",
+"k": "resposta"
+},
+{
+"id": 4654,
+"data": "2025-08-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -46192,7 +48149,8 @@
 "ementa": "Resposta à Indicação nº 176/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3846
 },
 {
 "id": 3951,
@@ -46293,7 +48251,8 @@
 "ementa": "Resposta ao Requerimento n.° 29/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3827
 },
 {
 "id": 4143,
@@ -46304,7 +48263,8 @@
 "ementa": "Resposta à Indicação nº 147/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3802
 },
 {
 "id": 3944,
@@ -46362,6 +48322,13 @@
 "ementa": "Requer informações sobre a organização da Feira Noturna de Alfenas.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4170,
+"data": "2025-05-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -46373,6 +48340,13 @@
 "ementa": "Requer informações e documentos relacionados  à empresa Alfetur",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4184,
+"data": "2025-05-08",
+"k": "resposta"
+}
 ]
 },
 {
@@ -46395,6 +48369,13 @@
 "ementa": "Solicita informações e convida representantes do Executivo.",
 "autores": [
 "CCLJRF - Comissão de Constituição, Legislação, Justiça e Redação Final"
+],
+"resp": [
+{
+"id": 4171,
+"data": "2025-05-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -46459,7 +48440,8 @@
 "ementa": "Resposta Indicação nº 90/2025,",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3724
 },
 {
 "id": 3933,
@@ -46598,6 +48580,13 @@
 "ementa": "Informações sobre a obra de revitalização da Praça Getúlio Vargas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4149,
+"data": "2025-04-14",
+"k": "resposta"
+}
 ]
 },
 {
@@ -46959,7 +48948,8 @@
 "ementa": "Resposta à Indicação n° 141/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3795
 },
 {
 "id": 4141,
@@ -46970,7 +48960,8 @@
 "ementa": "Resposta ao Requerimento n.º 19/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3728
 },
 {
 "id": 4140,
@@ -46981,7 +48972,8 @@
 "ementa": "Resposta à Indicação nº 136/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3790
 },
 {
 "id": 4139,
@@ -46992,7 +48984,8 @@
 "ementa": "Resposta à Indicação nº 172/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3840
 },
 {
 "id": 4138,
@@ -47003,7 +48996,8 @@
 "ementa": "Resposta as Indicações n°s 158 e 170/2025,",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3819
 },
 {
 "id": 3895,
@@ -47037,6 +49031,13 @@
 "ementa": "Que seja informado, pela Secretaria de Educação, a forma de funcionamento e acolhida às crianças com  Transtornos do Espectro Autista (TEA) no Centro Municipal do Autismo (CMA). As informações pertinentes e que necessitam de esclarecimentos são:\r\nI - Qual a forma de encaminhamento para o CMA? Quais as instituições que mantém contato direto com o CMA?\r\nII - Quantas pessoas/crianças, atualmente, são atendidas?\r\nIII - Quantos profissionais - e de quais especialidades - dispõe, atualmente, o CMA?\r\nIV - Quantos núcleos existem e qual a quantidade de atendimento por núcleo?\r\nV - Como se dá o funcionamento no que concerne à gestão, organização e ao atendimento ao público?\r\nVI - Qual é a frequência com a qual o CMA se insere nas escolas do Município,  considerando a necessidade",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4163,
+"data": "2025-05-06",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47161,6 +49162,13 @@
 "ementa": "Excelentíssimo Sr Prefeito, Venho, por meio deste, solicitar informações acerca dos percentuais de gastos com educação e saúde previstos na CF de 1988, além das informações sobre o teto de gastos com pessoal previsto na LRF 101-2000.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4146,
+"data": "2025-04-08",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47216,7 +49224,8 @@
 "ementa": "Resposta ao Requerimento n.° 28/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3823
 },
 {
 "id": 4136,
@@ -47227,7 +49236,8 @@
 "ementa": "Resposta ao Requerimento n.° 13/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3706
 },
 {
 "id": 4135,
@@ -47238,7 +49248,8 @@
 "ementa": "Resposta Indicação nº 138/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3792
 },
 {
 "id": 3880,
@@ -47282,6 +49293,13 @@
 "ementa": "Solicitação de levantamento de procedimentos de média e alta complexidade aguardando agendamento.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4243,
+"data": "2025-05-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47293,6 +49311,13 @@
 "ementa": "Solicita infiormações relacionadas ao Programa de Bônus Social no Município de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4183,
+"data": "2025-05-08",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47304,6 +49329,13 @@
 "ementa": "Informações acerca da Alfetur, Horários, frota, contrato..",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4147,
+"data": "2025-04-10",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47422,7 +49454,14 @@
 "Distrito Industrial"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4599,
+"data": "2025-07-23",
+"k": "resposta"
 }
+]
 },
 {
 "id": 3866,
@@ -47467,7 +49506,8 @@
 "ementa": "Resposta ao Requerimento n.º 26/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3804
 },
 {
 "id": 4133,
@@ -47478,7 +49518,8 @@
 "ementa": "Resposta ao Requerimento n.° 21/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3750
 },
 {
 "id": 3864,
@@ -47645,7 +49686,8 @@
 "ementa": "Resposta ao Requerimento n.º 04/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3631
 },
 {
 "id": 4131,
@@ -47656,7 +49698,8 @@
 "ementa": "Resposta ao Requerimento n.° 03/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3621
 },
 {
 "id": 3852,
@@ -47708,6 +49751,13 @@
 "autores": [
 "Gilmar Costa",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4305,
+"data": "2025-05-29",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47754,7 +49804,14 @@
 "Vila Esperança"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4145,
+"data": "2025-04-02",
+"k": "resposta"
 }
+]
 },
 {
 "id": 3845,
@@ -47835,7 +49892,8 @@
 "ementa": "Resposta ao Requerimento n.° 25/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3784
 },
 {
 "id": 4088,
@@ -47846,7 +49904,8 @@
 "ementa": "Resposta Indicação nº 147/2025,",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3802
 },
 {
 "id": 4087,
@@ -47857,7 +49916,8 @@
 "ementa": "Resposta ao Requerimento n.° 14/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3707
 },
 {
 "id": 4086,
@@ -47868,7 +49928,8 @@
 "ementa": "Resposta ao Requerimento n.° 15/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3708
 },
 {
 "id": 4085,
@@ -47879,7 +49940,8 @@
 "ementa": "Resposta ao Requerimento n.° 10/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3680
 },
 {
 "id": 3840,
@@ -47890,6 +49952,13 @@
 "ementa": "Solicita análise da possibilidade da expedição de carteirinhas de identificação para pessoas portadoras de Fibromialgia na cidade de Alfenas – MG.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 4139,
+"data": "2025-03-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47942,6 +50011,13 @@
 "ementa": "Melhorias na fiscalização dos atos da Companhia de Saneamento de Minas Gerais - COPASA",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4653,
+"data": "2025-08-19",
+"k": "resposta"
+}
 ]
 },
 {
@@ -47953,6 +50029,13 @@
 "ementa": "Requer informações acerca do contrato com a copasa;",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4222,
+"data": "2025-05-15",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48053,6 +50136,13 @@
 "ementa": "Solicita informações relacionadas a Lei n. 4.767 de 28 de novembro de 2017 (que autoriza equipar os parques e áreas de lazer com brinquedos adaptados ás crianças com deficiência motora), no Município de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4144,
+"data": "2025-04-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48079,7 +50169,8 @@
 "ementa": "Resposta Indicação nº 150/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3807
 },
 {
 "id": 3825,
@@ -48115,6 +50206,13 @@
 "ementa": "Solicita informações sobre agendamento e a realização de consultas especializadas, exames por imagem e cirurgias eletivas.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4137,
+"data": "2025-03-20",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48169,6 +50267,13 @@
 "ementa": "Obra de revitalização de manutenção de espaço público;",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4138,
+"data": "2025-03-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48219,7 +50324,8 @@
 "ementa": "Resposta ao Requerimento n.° 05/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3640
 },
 {
 "id": 4082,
@@ -48230,7 +50336,8 @@
 "ementa": "Resposta ao Requerimento n.º 11/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3681
 },
 {
 "id": 4081,
@@ -48241,7 +50348,8 @@
 "ementa": "Resposta ao Requerimento n.° 20/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3729
 },
 {
 "id": 4077,
@@ -48252,7 +50360,8 @@
 "ementa": "Resposta ao Requerimento n.° 02/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3619
 },
 {
 "id": 4076,
@@ -48263,7 +50372,8 @@
 "ementa": "Solicita prorrogação de prazo  para resposta ao Requerimento n.° 03/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3621
 },
 {
 "id": 4075,
@@ -48274,7 +50384,8 @@
 "ementa": "Resposta ao Requerimento n.° 18/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3719
 },
 {
 "id": 3815,
@@ -48296,6 +50407,13 @@
 "ementa": "Venho, por meio deste, solicitar que seja disponibilizada a relação completa dos servidores comissionados e contratados por portaria do município de Alfenas.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4148,
+"data": "2025-04-10",
+"k": "prazo"
+}
 ]
 },
 {
@@ -48307,7 +50425,8 @@
 "ementa": "Resposta Indicação nº 83/2025,",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3713
 },
 {
 "id": 4071,
@@ -48318,7 +50437,8 @@
 "ementa": "Resposta Indicação nº 109/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3754
 },
 {
 "id": 4070,
@@ -48329,7 +50449,8 @@
 "ementa": "Resposta ao Requerimento n.° 22/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3764
 },
 {
 "id": 3813,
@@ -48429,6 +50550,13 @@
 "ementa": "Indica investigações e providências quanto a queixa de moradores sobre um suposto chiqueiro de porcos nas imediações da ponte da união fundos da Alberto de Oliveira .",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4084,
+"data": "2025-03-06",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48440,7 +50568,8 @@
 "ementa": "Resposta ao Requerimento n.° 02/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3619
 },
 {
 "id": 3806,
@@ -48480,6 +50609,13 @@
 "ementa": "Solicito informações sobre a área de terreno, localizada na Rua Carmo do Rio Claro, em frente ao Nº32, no bairro Residencial Oliveira,  a fim de esclarecer se sua utilização esta de acordo com os fins para os quais esta área foi destinada.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4134,
+"data": "2025-03-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48502,6 +50638,18 @@
 "ementa": "Encaminhar ao setor competente a indicação para que sejam realizados e organizados mutirões de exames de Ultrassonografia e Ecocardiograma pela Secretaria Municipal de Saúde na cidade de Alfenas - MG.",
 "autores": [
 "Ratinho"
+],
+"resp": [
+{
+"id": 4088,
+"data": "2025-03-07",
+"k": "resposta"
+},
+{
+"id": 4143,
+"data": "2025-04-01",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48608,6 +50756,13 @@
 "ementa": "Que verifique a possibilidade de disponibilizar o serviço de Castramóvel no município, com a frequência de uma vez por mês.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4142,
+"data": "2025-03-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48654,6 +50809,13 @@
 "ementa": "Solicita o funcionamento do Hospital Veterinário no Náutico Clube para Exames e Pequenas Cirurgias",
 "autores": [
 "Rodolfo Inácio"
+],
+"resp": [
+{
+"id": 4135,
+"data": "2025-03-20",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48682,6 +50844,13 @@
 "ementa": "Solicita a criação e emissão de carteirinhas de identificação para pessoas portadoras de fibromialgia no município de Alfenas, visando garantir os direitos assegurados na Lei n. 5.222 de 19 de julho de 2023.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4140,
+"data": "2025-03-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48693,7 +50862,8 @@
 "ementa": "Resposta ao Requerimento n.° 8/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3674
 },
 {
 "id": 3789,
@@ -48715,7 +50885,8 @@
 "ementa": "Resposta ao Requerimento n.a 5/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3640
 },
 {
 "id": 4065,
@@ -48726,7 +50897,8 @@
 "ementa": "Ref.: Resposta ao Requerimento n.º 04/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3631
 },
 {
 "id": 3788,
@@ -48786,6 +50958,13 @@
 "autores": [
 "Ednilson",
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4130,
+"data": "2025-03-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -48858,6 +51037,13 @@
 "ementa": "Indagações referentes à Lei nº 5.222, de 19 de julho de 2023 que “Institui a Política Municipal de Proteção dos Direitos da Pessoa com Fibromialgia, garante prioridade no atendimento dos portadores da referida patologia e dá outras providências”:",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4205,
+"data": "2025-05-13",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49055,6 +51241,13 @@
 "ementa": "Informações sobre funcionamento da Feira noturna e Feira semanal, a fim de promover um melhor entendimento e melhorias de condições tanto para os comerciantes, quanto para os feirantes e, consequentemente, para a comunidade.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4070,
+"data": "2025-02-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49114,7 +51307,8 @@
 "ementa": "resp ao req 12.2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3687
 },
 {
 "id": 4056,
@@ -49125,7 +51319,8 @@
 "ementa": "Resposta ao req 01",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3610
 },
 {
 "id": 3760,
@@ -49169,7 +51364,8 @@
 "ementa": "Resposta ao requerimento 06/2025",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3644
 },
 {
 "id": 3757,
@@ -49223,6 +51419,13 @@
 "ementa": "Solicitação de manutenção da ponte na Zona Rural de Gaspar Lopes, que apresenta riscos à segurança de moradores e motoristas. A indicação busca atenção urgente para a manutenção ou substituição da estrutura, garantindo a integridade e o bem-estar da comunidade local.",
 "autores": [
 "Jefferson Guigui"
+],
+"resp": [
+{
+"id": 4071,
+"data": "2025-02-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49267,6 +51470,13 @@
 "ementa": "Requer  a relação dos percentuais anuais de recomposição salarial dos servidores públicos municipais do ano de 2005 até o ano de 2024.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4133,
+"data": "2025-03-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49425,7 +51635,8 @@
 "ementa": "Resposta Requerimento 03/2025 - solicita prorrogação do prazo de resposta por mais 15 (quinze) dias a fim de levantar a documentação",
 "autores": [
 "Fábio Marques Florêncio"
-]
+],
+"de": 3621
 },
 {
 "id": 3734,
@@ -49479,6 +51690,13 @@
 "ementa": "Requer, da Secretaria Municipal da Saúde, informações quanto à questões relacionadas aos casos dependências químicas no Município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4081,
+"data": "2025-02-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49490,6 +51708,13 @@
 "ementa": "- quais providências foram tomadas pelo Poder Executivo em relação à ex-coordenadora dos cemitérios, servidora Kátia Regina Alvarez Rodriguez, quanto à possível prática do crime de peculato (possível uso de veículo oficial para descarregar material de construção em obra particular). Em anexo, fotos, video, nota de esclarecimento e BO);\r\n- caso nenhuma ação tenha sido adotada até o momento, solicito os motivos que ensejam a possível omissão do Prefeito Municipal, uma vez que sua inércia poderá ser interpretada como conivência e prevaricação diante de um crime contra o patrimônio público.",
 "autores": [
 "Pedrinho Minas Acontece"
+],
+"resp": [
+{
+"id": 4141,
+"data": "2025-03-21",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49548,7 +51773,14 @@
 "Jardim Aeroporto"
 ],
 "como": "texto"
+},
+"resp": [
+{
+"id": 4074,
+"data": "2025-03-27",
+"k": "resposta"
 }
+]
 },
 {
 "id": 3723,
@@ -49610,6 +51842,13 @@
 "ementa": "Informações sobre a estrutura e os serviços de atendimento em saúde mental no município",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4075,
+"data": "2025-02-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49683,6 +51922,13 @@
 "ementa": "Indico ao Executivo a possibilidade de apoiar e incentivar a reativação do Matadouro Municipal.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4072,
+"data": "2025-02-27",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49701,7 +51947,14 @@
 ],
 "como": "número",
 "rua": "Avenida Lincoln Westin da Silveira"
+},
+"resp": [
+{
+"id": 4787,
+"data": "2025-09-11",
+"k": "resposta"
 }
+]
 },
 {
 "id": 3711,
@@ -49723,6 +51976,13 @@
 "ementa": "Requer informações sobre a poda de árvores na pista de caminhada do bairro Jardim Aeroporto, bem como a previsão para instalação de bebedouros e banheiros químicos nas pistas de caminhada dos bairros Jardim Aeroporto e Primavera.",
 "autores": [
 "Pedrinho Minas Acontece"
+],
+"resp": [
+{
+"id": 4150,
+"data": "2025-04-16",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49752,6 +52012,13 @@
 "ementa": "Assunto: Solicita informações sobre a população em situação de rua em nosso município.",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4086,
+"data": "2025-03-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49763,6 +52030,13 @@
 "ementa": "junto ao setor competente, para que, posteriormente, seja encaminhada resposta a esta Casa de Leis, com relação ao cumprimento da Lei Municipal nº 4.879, de 24 de outubro de 2019, que “Dispõe sobre a oficialização da Língua Brasileira de Sinais - Libras, no Município de Alfenas e dá outras providências”, nos seguintes termos:\r\n\r\nI - Quais medidas já foram adotadas pela Secretaria Municipal de Educação e pelo Conselho Municipal de Educação para o efetivo cumprimento da mencionada Lei e do Decreto nº 2.516, de 2 de março de 2020 que a regulamentou?\r\n\r\nII - Quais percentuais das escolas já estabeleceram o ensino de Libras, como disciplina curricular obrigatória (optativa) para estudantes surdos e mudos ouvintes matriculados na rede pública do sistema de ensino do Município de Alfenas? Vide prazos e percentuais mínimos definidos no artigo 4º do Decreto.\r\n\r\nIII - Quais medidas têm sido adotadas pela rede pública de ensino para garantir às pessoas surdas acesso à comunicação, à informação e à educação, no desenvolvimento de suas atividades?\r\n\r\nIV - Quantas escolas possuem professor de Libras ou instrutor de Libras? Quantas escolas possuem tradutor e intérprete de Libras - Língua Portuguesa? Quantas escolas possuem professor para o ensino de Língua Portuguesa como segunda língua para pessoas surdas? Quantas escolas possuem professor regente de classe com conhecimento acerca da singularidade linguística manifestada pelos alunos surdos? \r\n\r\nV - Já existe algum cronograma próprio e/ou qualquer medida em andamento para difusão da Libras e da Língua Portuguesa no acesso das pessoas surdas à educação?",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4087,
+"data": "2025-03-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -49774,6 +52048,13 @@
 "ementa": "Solicita  detalhes sobre a frota de veículos alugados, bem como sobre a frota própria da prefeitura Municipal de Alfenas.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4136,
+"data": "2025-03-20",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50036,6 +52317,13 @@
 "ementa": "Solicita indagações relacionadas ao serviço de iluminação pública do Município de Alfenas.",
 "autores": [
 "Gilmar Costa"
+],
+"resp": [
+{
+"id": 4057,
+"data": "2025-02-12",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50117,6 +52405,13 @@
 "ementa": "O Vereador Thalles Silva Gomes, no uso de suas atribuições regimentais, vem respeitosamente requerer que seja encaminhado ao Excelentíssimo Senhor Prefeito Municipal e à Secretaria Municipal de Saúde o presente REQUERIMENTO, solicitando informações detalhadas sobre a realização de cirurgias eletivas no município.",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4082,
+"data": "2025-02-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50128,6 +52423,13 @@
 "ementa": "Requer informações sobre a Secretaria de Ação Social",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4085,
+"data": "2025-03-07",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50206,6 +52508,13 @@
 "ementa": "Solicita a elaboração do Plano de Carreira dos Servidores da Secretaria de Saúde da Prefeitura Municipal de Alfenas.",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 6062,
+"data": "2026-06-22",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50217,6 +52526,13 @@
 "ementa": "Assunto: Solicitação de informações sobre o atraso nas obras de reforma da CEMEI Prof. José Vieira Rodrigues (Prof. Leco), no bairro Pinheirinho.\r\nJustificativa:  A comunidade do bairro Pinheirinho manifesta grande preocupação com o atraso nas obras de reforma da creche, que deveria ter sido concluída em novembro de 2024. O atraso causa transtornos e incertezas para a comunidade escolar, especialmente com a proximidade do início do ano letivo. É dever do Poder Legislativo fiscalizar a aplicação dos recursos públicos e garantir a transparência das ações da Administração Pública, buscando informações sobre os motivos do atraso e as medidas que estão sendo tomadas para solucionar o problema.",
 "autores": [
 "Pedrinho Minas Acontece"
+],
+"resp": [
+{
+"id": 4068,
+"data": "2025-02-17",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50623,6 +52939,13 @@
 "ementa": "Assunto: Cumprimento da lei de Sociologia e Filosofia nº 5.129",
 "autores": [
 "Matheus Paccini"
+],
+"resp": [
+{
+"id": 4053,
+"data": "2025-02-11",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50663,6 +52986,18 @@
 "ementa": "Assunto: Melhorias nos Cemitérios Municipais de Alfenas.\r\nJustificativa: Atender às demandas da população por meio da instalação de sirenes para aviso de fechamento, placas informativas com horários de funcionamento e serviços de limpeza e manutenção nos cemitérios municipais, garantindo organização, comunicação eficiente e um ambiente limpo e respeitoso.",
 "autores": [
 "Pedrinho Minas Acontece"
+],
+"resp": [
+{
+"id": 4066,
+"data": "2025-02-14",
+"k": "resposta"
+},
+{
+"id": 4083,
+"data": "2025-02-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50781,6 +53116,18 @@
 "ementa": "Solicita Informações Referentes à obra localizada à Rua João de Souza Sobrinho, nº 170",
 "autores": [
 "Ednilson"
+],
+"resp": [
+{
+"id": 4065,
+"data": "2025-02-14",
+"k": "resposta"
+},
+{
+"id": 4132,
+"data": "2025-03-13",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50909,6 +53256,28 @@
 "ementa": "Requer informações da Secretaria de Saúde sobre o programa de Saúde da Família",
 "autores": [
 "Thalles Gomes"
+],
+"resp": [
+{
+"id": 4055,
+"data": "2025-02-06",
+"k": "prazo"
+},
+{
+"id": 4076,
+"data": "2025-02-28",
+"k": "prazo"
+},
+{
+"id": 4131,
+"data": "2025-03-13",
+"k": "resposta"
+},
+{
+"id": 4151,
+"data": "2025-04-25",
+"k": "resposta"
+}
 ]
 },
 {
@@ -50931,6 +53300,18 @@
 "ementa": "Requerimento de informações relacionadas a CDM de autoria dos vereadores Maria Idalina da Silva e Gilmar Costa da Silva",
 "autores": [
 "Idalina do Santa Rita"
+],
+"resp": [
+{
+"id": 4069,
+"data": "2025-02-20",
+"k": "resposta"
+},
+{
+"id": 4077,
+"data": "2025-02-28",
+"k": "resposta"
+}
 ]
 },
 {
@@ -51055,6 +53436,13 @@
 "ementa": "Requerimento Solicitando a Relação de Imóveis Locados pelo Município de Alfenas",
 "autores": [
 "Zé Batista"
+],
+"resp": [
+{
+"id": 4056,
+"data": "2025-02-12",
+"k": "resposta"
+}
 ]
 },
 {

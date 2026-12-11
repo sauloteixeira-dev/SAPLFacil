@@ -115,8 +115,9 @@
     const maxA = Math.max(1, ...anos.map(total));
     alvo.querySelector(".cid-anos-graf").innerHTML = `
       <h3>Por ano${s.mensal ? " <small>toque num ano para ver os meses</small>" : ""}</h3>
-      <div class="barras" role="list">${anos.map(a => `
-        <button class="barra ${parcial(a) ? "parcial" : ""}" role="listitem" data-ano="${a}" aria-pressed="${a === ano}"
+      <div class="barras" role="group" aria-label="Total por ano">${anos.map(a => `
+        <button class="barra ${parcial(a) ? "parcial" : ""}" data-ano="${a}" aria-pressed="${a === ano}"
+          aria-label="${a}${parcial(a) ? ` até ${MESES[b.ate.mes - 1]}` : ""}: ${fmt(total(a))} ${esc(palavra)}"
           data-dica="${a}${parcial(a) ? ` (até ${MESES[b.ate.mes - 1]})` : ""}: ${fmt(total(a))}" ${s.mensal ? "" : "tabindex='-1'"}>
           <span class="area"><span class="valor">${fmt(total(a))}</span>
           <span class="coluna" style="height:${alt(total(a) / maxA, 2)}"></span></span>
@@ -132,12 +133,12 @@
       caixa.innerHTML = `<div class="cid-grafico">
         <h3>Mês a mês em ${ano}</h3>
         <div class="barras meses" role="list">${meses.map((v, i) => i < ate ? `
-          <div class="barra" role="listitem" tabindex="0" data-dica="${MESES[i]} de ${ano}: ${fmt(v)}">
+          <div class="barra" role="listitem" tabindex="0" aria-label="${MESES[i]} de ${ano}: ${fmt(v)}" data-dica="${MESES[i]} de ${ano}: ${fmt(v)}">
             <span class="area"><span class="valor">${fmt(v)}</span>
             <span class="coluna" style="height:${alt(v / maxM, v ? 2 : 0)}"></span></span>
             <span class="rotulo">${MES[i]}</span>
           </div>` : `
-          <div class="barra vazio" role="listitem"><span class="area"><span class="valor">–</span></span><span class="rotulo">${MES[i]}</span></div>`).join("")}</div>
+          <div class="barra vazio" role="listitem" aria-label="${MESES[i]}: ainda não publicado"><span class="area"><span class="valor">–</span></span><span class="rotulo">${MES[i]}</span></div>`).join("")}</div>
         ${ate < 12 ? `<p class="cid-legenda">Os meses depois de ${MESES[ate - 1]} ainda não foram publicados.</p>` : ""}
       </div>`;
     } else caixa.innerHTML = "";

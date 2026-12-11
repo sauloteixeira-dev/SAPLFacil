@@ -360,3 +360,27 @@ html{scroll-padding-top:64px}
 /* balão do glossário legível nos dois temas: fundo na cor do texto, letra na cor do fundo */
 .termo:hover::after,.termo:focus::after{background:var(--ink);color:var(--bg);box-shadow:0 6px 18px rgba(0,0,0,.35)}
 [data-tema=escuro] .termo:focus{background:color-mix(in srgb, var(--brand) 22%, transparent)}
+/* resposta da Prefeitura no cartão do pedido */
+.resposta{margin:8px 0 2px;font-size:14px;line-height:1.4;padding:7px 10px;border-radius:10px;display:inline-block}
+.resposta.ok{background:color-mix(in srgb,#2E8B57 14%,transparent);color:var(--ink)}
+.resposta.ok b::before{content:"✓ ";color:#2E8B57}
+.resposta.prazo{background:color-mix(in srgb,#D9822B 14%,transparent);color:var(--ink)}
+.resposta.nada{background:var(--soft);color:var(--muted)}
+.resposta a{margin-left:4px}
+/* acessibilidade */
+.so-leitor{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.pular{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:var(--bg);padding:10px 14px;border-radius:10px;font-weight:700}
+.pular:focus{top:12px}
+/* etiquetas coloridas: fundo escurecido para o texto branco ter contraste suficiente */
+.etq{background-color:transparent}
+/* no tema escuro, números coloridos ficam mais claros para dar contraste */
+.tile b{color:var(--c,var(--ink))}
+[data-tema="escuro"] .tile b{color:color-mix(in srgb,var(--c,var(--ink)) 55%,#fff)}
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+/* números e links coloridos com contraste: mais escuros no tema claro, mais claros no escuro */
+.tipo-card b,.tipo-card em{color:color-mix(in srgb,var(--c) 62%,#000)}
+[data-tema="escuro"] .tipo-card b,[data-tema="escuro"] .tipo-card em{color:color-mix(in srgb,var(--c) 50%,#fff)}
+.tile b{color:color-mix(in srgb,var(--c,var(--ink)) 80%,#000)}
+[data-tema="escuro"] .tile b{color:color-mix(in srgb,var(--c,var(--ink)) 55%,#fff)}
+.prop > .resposta{grid-column:2;justify-self:start}
+.prop p.resposta{font-weight:500}

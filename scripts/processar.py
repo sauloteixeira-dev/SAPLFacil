@@ -11,6 +11,7 @@ Regras de prudência (veja a página "De onde vêm os números"):
 - Antes de publicar, confere se os totais não caíram de forma estranha em relação
   à versão já publicada. Se caíram, para com erro e o site fica como está.
 """
+import unicodedata
 import json
 import os
 import re
@@ -41,6 +42,52 @@ TEMAS = [
 def carregar(pasta, nome):
     return json.load(open(os.path.join(pasta, nome + ".json"), encoding="utf-8"))
 
+
+
+# ---------- respostas da Prefeitura ----------
+# A Prefeitura responde requerimentos (e às vezes indicações) com uma matéria do tipo RESP cuja ementa
+# cita o número: "Resposta ao requerimento de n.º 103/2026 ...". Ligamos as duas pelo número citado.
+# Se a resposta cita um vereador que não é autor do pedido, a ligação é descartada (número errado no texto).
+PADRAO_RESP = re.compile(r"(requerimento|req\.?|indicac\w*)s?\b[^0-9]{0,40}?(\d{1,4})(?:\s*[/.\-]\s*(\d{4}))?")
+
+
+def _sem_acento(t):
+    return unicodedata.normalize("NFKD", t or "").encode("ascii", "ignore").decode().lower()
+
+
+def ligar_respostas(busca, fichas):
+    alvo = {"REQ": {}, "IND": {}}
+    for m in busca:
+        if m["tipo"] in alvo:
+            alvo[m["tipo"]][(int(m["numero"]), int(m["ano"]))] = m
+    # como cada vereador pode aparecer escrito na resposta: nome parlamentar ou nome + sobrenome
+    jeitos = {}
+    for f in fichas:
+        partes = _sem_acento(f.get("nome_completo") or "").split()
+        jeitos[f["nome"]] = [_sem_acento(f["nome"])] + ([f"{partes[0]} {partes[1]}"] if len(partes) > 1 else [])
+    ligados = 0
+    for r in busca:
+        if r["tipo"] != "RESP":
+            continue
+        e = _sem_acento(r["ementa"])
+        citados = {nome for nome, js in jeitos.items() if any(j and j in e for j in js)}
+        for pal, num, ano in PADRAO_RESP.findall(e):
+            tipo = "REQ" if pal.startswith("req") else "IND"
+            for a in ([int(ano)] if ano else [int(r["ano"]), int(r["ano"]) - 1]):
+                m = alvo[tipo].get((int(num), a))
+                if not m:
+                    continue
+                if citados and not (citados & set(m["autores"])):
+                    break  # cita outro vereador: provável número errado, melhor não ligar
+                m.setdefault("resp", []).append({"id": r["id"], "data": r["data"],
+                                                 "k": "prazo" if ("prorroga" in e or "dilacao" in e) else "resposta"})
+                r["de"] = m["id"]
+                ligados += 1
+                break
+    for m in busca:
+        if "resp" in m:
+            m["resp"].sort(key=lambda x: x["data"] or "")
+    print(f"respostas da Prefeitura ligadas a pedidos: {ligados}")
 
 def main():
     pasta = sys.argv[1] if len(sys.argv) > 1 else "raw"
@@ -336,6 +383,7 @@ def main():
         "materias": {k: sorted(v, key=lambda i: -i) for k, v in pref_mats.items()},
     }
 
+    ligar_respostas(busca, fichas)
     dados = {
         "resumo": resumo,
         "gerado_em": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
