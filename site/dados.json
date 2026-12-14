@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-12T08:18:31-0300",
+"gerado_em": "2026-12-14T06:43:00-0300",
 "coleta": {
-"coletado_em": "2026-12-12T08:18:30-0300"
+"coletado_em": "2026-12-14T06:43:00-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6078,7 +6078,7 @@
 "fim": "2028-12-31"
 },
 "sessoes": {
-"total": 92,
+"total": 93,
 "com_presenca": 88,
 "datas": [
 "2025-01-20",
@@ -6194,6 +6194,12 @@
 "sessao": "1ª Extraordinária 1º Periodo da 1ª Sessão Legislativa da 17ª Legislatura",
 "tipo": "Extraordinária 1º Periodo",
 "link": "https://sapl.alfenas.mg.leg.br/sessao/94"
+},
+{
+"data": "2026-12-14",
+"sessao": "17ª Ordinária 2º Periodo da 2ª Sessão Legislativa da 17ª Legislatura",
+"tipo": "Ordinária 2º Periodo",
+"link": "https://sapl.alfenas.mg.leg.br/sessao/170"
 }
 ],
 "por_tipo": {
