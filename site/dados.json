@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-14T06:43:00-0300",
+"gerado_em": "2026-12-15T03:56:41-0300",
 "coleta": {
-"coletado_em": "2026-12-14T06:43:00-0300"
+"coletado_em": "2026-12-15T03:55:44-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6079,7 +6079,7 @@
 },
 "sessoes": {
 "total": 93,
-"com_presenca": 88,
+"com_presenca": 89,
 "datas": [
 "2025-01-20",
 "2025-01-27",
@@ -6168,7 +6168,8 @@
 "2026-11-16",
 "2026-11-23",
 "2026-11-30",
-"2026-12-07"
+"2026-12-07",
+"2026-12-14"
 ],
 "sem_lancamento": [
 {
@@ -6194,18 +6195,12 @@
 "sessao": "1ª Extraordinária 1º Periodo da 1ª Sessão Legislativa da 17ª Legislatura",
 "tipo": "Extraordinária 1º Periodo",
 "link": "https://sapl.alfenas.mg.leg.br/sessao/94"
-},
-{
-"data": "2026-12-14",
-"sessao": "17ª Ordinária 2º Periodo da 2ª Sessão Legislativa da 17ª Legislatura",
-"tipo": "Ordinária 2º Periodo",
-"link": "https://sapl.alfenas.mg.leg.br/sessao/170"
 }
 ],
 "por_tipo": {
 "Ordinária 1º Periodo": 49,
 "Extraordinária 2º Periodo": 4,
-"Ordinária 2º Periodo": 33,
+"Ordinária 2º Periodo": 34,
 "Extraordinária 1º Periodo": 2
 }
 },
@@ -6232,8 +6227,8 @@
 "2026": []
 },
 "votacoes": {
-"total": 899,
-"votos": 10517,
+"total": 907,
+"votos": 10613,
 "divergentes": []
 },
 "tipos_materia": {
@@ -6282,13 +6277,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 87,
+"presente": 88,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111011111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111110111111",
 "sem_presenca": [
 {
 "data": "2026-11-03",
@@ -6298,7 +6293,7 @@
 ]
 },
 "votos": {
-"votou": 897,
+"votou": 905,
 "nao_votou": 0
 },
 "materias": {
@@ -6597,17 +6592,17 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 88,
+"presente": 89,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 899,
+"votou": 907,
 "nao_votou": 0
 },
 "materias": {
@@ -6844,17 +6839,17 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 88,
+"presente": 89,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 899,
+"votou": 907,
 "nao_votou": 0
 },
 "materias": {
@@ -7108,13 +7103,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 87,
+"presente": 88,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111111111101111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111011111111111111",
 "sem_presenca": [
 {
 "data": "2026-09-09",
@@ -7124,7 +7119,7 @@
 ]
 },
 "votos": {
-"votou": 896,
+"votou": 904,
 "nao_votou": 1
 },
 "materias": {
@@ -7492,13 +7487,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 86,
+"presente": 87,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111110111101111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111101111011111111111111",
 "sem_presenca": [
 {
 "data": "2026-07-15",
@@ -7513,7 +7508,7 @@
 ]
 },
 "votos": {
-"votou": 892,
+"votou": 900,
 "nao_votou": 0
 },
 "materias": {
@@ -7730,13 +7725,13 @@
 }
 ],
 "presenca": {
-"presente": 87,
+"presente": 88,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111101111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111011111111111111111111111111111111111111111111111111111111",
 "sem_presenca": [
 {
 "data": "2025-09-29",
@@ -7746,7 +7741,7 @@
 ]
 },
 "votos": {
-"votou": 879,
+"votou": 887,
 "nao_votou": 3
 },
 "materias": {
@@ -8002,17 +7997,17 @@
 "inicio_ajustado": "2026-07-15",
 "cargos_mesa": [],
 "presenca": {
-"presente": 19,
+"presente": 20,
 "primeira": "2026-07-15",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 19,
-"mapa": "---------------------------------------------------------------------1111111111111111111",
+"sessoes_no_periodo": 20,
+"mapa": "---------------------------------------------------------------------11111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 225,
+"votou": 233,
 "nao_votou": 0
 },
 "materias": {
@@ -8113,18 +8108,18 @@
 }
 ],
 "presenca": {
-"presente": 88,
+"presente": 89,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
 "votou": 2,
-"nao_votou": 896
+"nao_votou": 904
 },
 "materias": {
 "IND": [
@@ -8401,17 +8396,17 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 79,
+"presente": 80,
 "primeira": "2025-03-31",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 79,
-"mapa": "---------1111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 80,
+"mapa": "---------11111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 825,
+"votou": 833,
 "nao_votou": 0
 },
 "materias": {
@@ -8741,13 +8736,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 86,
+"presente": 87,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111110110111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111101101111111111111111111111111111111111111111111",
 "sem_presenca": [
 {
 "data": "2025-12-15",
@@ -8762,7 +8757,7 @@
 ]
 },
 "votos": {
-"votou": 867,
+"votou": 875,
 "nao_votou": 0
 },
 "materias": {
@@ -8987,17 +8982,17 @@
 }
 ],
 "presenca": {
-"presente": 88,
+"presente": 89,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 899,
+"votou": 907,
 "nao_votou": 0
 },
 "materias": {
@@ -9275,13 +9270,13 @@
 }
 ],
 "presenca": {
-"presente": 87,
+"presente": 88,
 "primeira": "2025-01-20",
-"ultima": "2026-12-07",
+"ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 88,
-"mapa": "1111111111111111111111111111111111111111111111111111111111111111111111111111111111011111",
+"sessoes_no_periodo": 89,
+"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111110111111",
 "sem_presenca": [
 {
 "data": "2026-11-03",
@@ -9291,7 +9286,7 @@
 ]
 },
 "votos": {
-"votou": 896,
+"votou": 904,
 "nao_votou": 1
 },
 "materias": {
@@ -9802,6 +9797,17 @@
 ],
 "data_futura": true,
 "de": 6681
+},
+{
+"id": 6863,
+"tipo": "MSG",
+"numero": 58,
+"ano": 2026,
+"data": "2026-12-14",
+"ementa": "Apresenta alteração ao Projeto de Lei nº 92/2026, de autoria do Poder Executivo Municipal, encaminhado por intermédio da Mensagem nº 056, de 4 de dezembro de 2026, mediante o acréscimo de dispositivo que dispõe sobre a extinção de cargos vagos de Agente Operacional.",
+"autores": [
+"Fábio Marques Florêncio"
+]
 },
 {
 "id": 6862,
