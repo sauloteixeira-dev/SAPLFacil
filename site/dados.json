@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-16T16:43:23-0300",
+"gerado_em": "2026-12-17T13:04:32-0300",
 "coleta": {
-"coletado_em": "2026-12-16T16:41:22-0300"
+"coletado_em": "2026-12-17T13:03:05-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -9787,17 +9787,6 @@
 ],
 "materias": [
 {
-"id": 6864,
-"tipo": "PDL",
-"numero": 68,
-"ano": 2026,
-"data": "2026-12-16",
-"ementa": "Concede Diploma de Honra ao Mérito ao Sr. Affonso Maria Furtado da Silva, em reconhecimento à sua relevante contribuição à preservação, valorização e divulgação da cultura popular brasileira, especialmente das tradições dos Santos Reis, e dá outras providências.",
-"autores": [
-"Jefferson Guigui"
-]
-},
-{
 "id": 6789,
 "tipo": "RESP",
 "numero": 140,
@@ -9809,6 +9798,17 @@
 ],
 "data_futura": true,
 "de": 6681
+},
+{
+"id": 6864,
+"tipo": "PDL",
+"numero": 68,
+"ano": 2026,
+"data": "2026-12-16",
+"ementa": "Concede Diploma de Honra ao Mérito ao Sr. Affonso Maria Furtado da Silva.",
+"autores": [
+"Jefferson Guigui"
+]
 },
 {
 "id": 6863,
