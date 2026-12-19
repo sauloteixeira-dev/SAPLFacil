@@ -1,7 +1,7 @@
 {
 "fonte": "Sejusp-MG, dados abertos: Vítimas de Acidente de Trânsito (REDS)",
 "fonte_url": "https://dados.mg.gov.br/dataset/sejusp_vitimas_acidentes_transito",
-"coletado_em": "2026-12-18T13:03:44-0300",
+"coletado_em": "2026-12-19T12:14:44-0300",
 "anos": [
 2024,
 2025,
@@ -9548,8 +9548,8 @@
 {
 "lat": -21.42267,
 "lon": -45.95371,
-"rua": "",
-"bairro": "",
+"rua": "Rua Afonso Arinos",
+"bairro": "Aparecida",
 "acidentes": 2,
 "vitimas": 2,
 "fatais": 0,
