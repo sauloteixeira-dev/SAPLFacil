@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-17T13:04:32-0300",
+"gerado_em": "2026-12-20T21:36:24-0300",
 "coleta": {
-"coletado_em": "2026-12-17T13:03:05-0300"
+"coletado_em": "2026-12-20T21:36:24-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6206,24 +6206,7 @@
 },
 "justificativas_registradas": 0,
 "mesa": {
-"2025": [
-{
-"cargo": "Presidente",
-"nome": "Matheus Paccini"
-},
-{
-"cargo": "Vice-Presidente",
-"nome": "Jefferson Guigui"
-},
-{
-"cargo": "Primeiro-Secretário",
-"nome": "Thalles Gomes"
-},
-{
-"cargo": "Segundo-Secretário",
-"nome": "Rodolfo Inácio"
-}
-],
+"2025": [],
 "2026": []
 },
 "votacoes": {
@@ -7718,12 +7701,7 @@
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
-"cargos_mesa": [
-{
-"ano": "2025",
-"cargo": "Vice-Presidente"
-}
-],
+"cargos_mesa": [],
 "presenca": {
 "presente": 88,
 "primeira": "2025-01-20",
@@ -8102,12 +8080,7 @@
 "fonte": "https://sapl.alfenas.mg.leg.br/mesa-diretora/",
 "fonte_nome": "mesa diretora no sistema da Câmara",
 "inicio_ajustado": "",
-"cargos_mesa": [
-{
-"ano": "2025",
-"cargo": "Presidente"
-}
-],
+"cargos_mesa": [],
 "presenca": {
 "presente": 89,
 "primeira": "2025-01-20",
@@ -8976,12 +8949,7 @@
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
-"cargos_mesa": [
-{
-"ano": "2025",
-"cargo": "Segundo-Secretário"
-}
-],
+"cargos_mesa": [],
 "presenca": {
 "presente": 89,
 "primeira": "2025-01-20",
@@ -9264,12 +9232,7 @@
 "fonte": "",
 "fonte_nome": "",
 "inicio_ajustado": "",
-"cargos_mesa": [
-{
-"ano": "2025",
-"cargo": "Primeiro-Secretário"
-}
-],
+"cargos_mesa": [],
 "presenca": {
 "presente": 88,
 "primeira": "2025-01-20",
