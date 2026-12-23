@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-22T22:37:03-0300",
+"gerado_em": "2026-12-23T13:55:19-0300",
 "coleta": {
-"coletado_em": "2026-12-22T22:37:02-0300"
+"coletado_em": "2026-12-23T13:53:47-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6078,7 +6078,7 @@
 "fim": "2028-12-31"
 },
 "sessoes": {
-"total": 93,
+"total": 94,
 "com_presenca": 89,
 "datas": [
 "2025-01-20",
@@ -6195,6 +6195,12 @@
 "sessao": "1ª Extraordinária 1º Periodo da 1ª Sessão Legislativa da 17ª Legislatura",
 "tipo": "Extraordinária 1º Periodo",
 "link": "https://sapl.alfenas.mg.leg.br/sessao/94"
+},
+{
+"data": "2026-12-23",
+"sessao": "3ª Extraordinária 2º Periodo da 2ª Sessão Legislativa da 17ª Legislatura",
+"tipo": "Extraordinária 2º Periodo",
+"link": "https://sapl.alfenas.mg.leg.br/sessao/171"
 }
 ],
 "por_tipo": {
@@ -9750,6 +9756,19 @@
 ],
 "materias": [
 {
+"id": 6789,
+"tipo": "RESP",
+"numero": 140,
+"ano": 2026,
+"data": "2026-12-30",
+"ementa": "Resposta ao requerimento de n.º 103/2026 de autoria do vereador: Márcio Fernando Costa oriunda da Secretaria Municipal de Defesa Social / setor de trânsito.",
+"autores": [
+"Fábio Marques Florêncio"
+],
+"data_futura": true,
+"de": 6681
+},
+{
 "id": 6866,
 "tipo": "PLO",
 "numero": 95,
@@ -9770,19 +9789,6 @@
 "autores": [
 "Fábio Marques Florêncio"
 ]
-},
-{
-"id": 6789,
-"tipo": "RESP",
-"numero": 140,
-"ano": 2026,
-"data": "2026-12-30",
-"ementa": "Resposta ao requerimento de n.º 103/2026 de autoria do vereador: Márcio Fernando Costa oriunda da Secretaria Municipal de Defesa Social / setor de trânsito.",
-"autores": [
-"Fábio Marques Florêncio"
-],
-"data_futura": true,
-"de": 6681
 },
 {
 "id": 6864,
