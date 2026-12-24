@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-23T22:42:17-0300",
+"gerado_em": "2026-12-24T13:47:52-0300",
 "coleta": {
-"coletado_em": "2026-12-23T22:42:16-0300"
+"coletado_em": "2026-12-24T13:46:27-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -9765,6 +9765,19 @@
 ],
 "materias": [
 {
+"id": 6789,
+"tipo": "RESP",
+"numero": 140,
+"ano": 2026,
+"data": "2026-12-30",
+"ementa": "Resposta ao requerimento de n.º 103/2026 de autoria do vereador: Márcio Fernando Costa oriunda da Secretaria Municipal de Defesa Social / setor de trânsito.",
+"autores": [
+"Fábio Marques Florêncio"
+],
+"data_futura": true,
+"de": 6681
+},
+{
 "id": 6868,
 "tipo": "EME",
 "numero": 73,
@@ -9786,19 +9799,6 @@
 "autores": [
 "Ednilson"
 ]
-},
-{
-"id": 6789,
-"tipo": "RESP",
-"numero": 140,
-"ano": 2026,
-"data": "2026-12-30",
-"ementa": "Resposta ao requerimento de n.º 103/2026 de autoria do vereador: Márcio Fernando Costa oriunda da Secretaria Municipal de Defesa Social / setor de trânsito.",
-"autores": [
-"Fábio Marques Florêncio"
-],
-"data_futura": true,
-"de": 6681
 },
 {
 "id": 6866,
