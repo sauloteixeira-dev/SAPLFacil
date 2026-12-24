@@ -825,7 +825,7 @@
 "id": 9,
 "nome": "Márcio Dunga",
 "partido": "UNIÃO",
-"total": 286
+"total": 287
 },
 {
 "id": 19,
@@ -861,7 +861,7 @@
 "id": 23,
 "nome": "Ednilson",
 "partido": "NOVO",
-"total": 208
+"total": 210
 },
 {
 "id": 20,
@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-23T13:55:19-0300",
+"gerado_em": "2026-12-23T22:42:17-0300",
 "coleta": {
-"coletado_em": "2026-12-23T13:53:47-0300"
+"coletado_em": "2026-12-23T22:42:16-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6079,7 +6079,7 @@
 },
 "sessoes": {
 "total": 94,
-"com_presenca": 89,
+"com_presenca": 90,
 "datas": [
 "2025-01-20",
 "2025-01-27",
@@ -6169,7 +6169,8 @@
 "2026-11-23",
 "2026-11-30",
 "2026-12-07",
-"2026-12-14"
+"2026-12-14",
+"2026-12-23"
 ],
 "sem_lancamento": [
 {
@@ -6195,17 +6196,11 @@
 "sessao": "1ª Extraordinária 1º Periodo da 1ª Sessão Legislativa da 17ª Legislatura",
 "tipo": "Extraordinária 1º Periodo",
 "link": "https://sapl.alfenas.mg.leg.br/sessao/94"
-},
-{
-"data": "2026-12-23",
-"sessao": "3ª Extraordinária 2º Periodo da 2ª Sessão Legislativa da 17ª Legislatura",
-"tipo": "Extraordinária 2º Periodo",
-"link": "https://sapl.alfenas.mg.leg.br/sessao/171"
 }
 ],
 "por_tipo": {
 "Ordinária 1º Periodo": 49,
-"Extraordinária 2º Periodo": 4,
+"Extraordinária 2º Periodo": 5,
 "Ordinária 2º Periodo": 34,
 "Extraordinária 1º Periodo": 2
 }
@@ -6216,8 +6211,8 @@
 "2026": []
 },
 "votacoes": {
-"total": 907,
-"votos": 10613,
+"total": 912,
+"votos": 10663,
 "divergentes": []
 },
 "tipos_materia": {
@@ -6271,13 +6266,18 @@
 "ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111110111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111111111111111101111110",
 "sem_presenca": [
 {
 "data": "2026-11-03",
 "sessao": "2ª Extraordinária 2º Periodo da 2ª Sessão Legislativa da 17ª Legislatura",
 "link": "https://sapl.alfenas.mg.leg.br/sessao/164"
+},
+{
+"data": "2026-12-23",
+"sessao": "3ª Extraordinária 2º Periodo da 2ª Sessão Legislativa da 17ª Legislatura",
+"link": "https://sapl.alfenas.mg.leg.br/sessao/171"
 }
 ]
 },
@@ -6581,17 +6581,17 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 89,
+"presente": 90,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 907,
+"votou": 912,
 "nao_votou": 0
 },
 "materias": {
@@ -6828,17 +6828,17 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 89,
+"presente": 90,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 907,
+"votou": 912,
 "nao_votou": 0
 },
 "materias": {
@@ -7058,6 +7058,8 @@
 4800
 ],
 "EME": [
+6868,
+6867,
 6377,
 6376,
 6375,
@@ -7092,13 +7094,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 88,
+"presente": 89,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111011111111111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111111110111111111111111",
 "sem_presenca": [
 {
 "data": "2026-09-09",
@@ -7108,7 +7110,7 @@
 ]
 },
 "votos": {
-"votou": 904,
+"votou": 909,
 "nao_votou": 1
 },
 "materias": {
@@ -7476,13 +7478,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 87,
+"presente": 88,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111101111011111111111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111011110111111111111111",
 "sem_presenca": [
 {
 "data": "2026-07-15",
@@ -7497,7 +7499,7 @@
 ]
 },
 "votos": {
-"votou": 900,
+"votou": 905,
 "nao_votou": 0
 },
 "materias": {
@@ -7709,13 +7711,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 88,
+"presente": 89,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111011111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111110111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": [
 {
 "data": "2025-09-29",
@@ -7726,7 +7728,7 @@
 },
 "votos": {
 "votou": 887,
-"nao_votou": 3
+"nao_votou": 8
 },
 "materias": {
 "IND": [
@@ -7982,17 +7984,17 @@
 "inicio_ajustado": "2026-07-15",
 "cargos_mesa": [],
 "presenca": {
-"presente": 20,
+"presente": 21,
 "primeira": "2026-07-15",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 20,
-"mapa": "---------------------------------------------------------------------11111111111111111111",
+"sessoes_no_periodo": 21,
+"mapa": "---------------------------------------------------------------------111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 233,
+"votou": 238,
 "nao_votou": 0
 },
 "materias": {
@@ -8093,9 +8095,15 @@
 "ultima": "2026-12-14",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
-"sem_presenca": []
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111110",
+"sem_presenca": [
+{
+"data": "2026-12-23",
+"sessao": "3ª Extraordinária 2º Periodo da 2ª Sessão Legislativa da 17ª Legislatura",
+"link": "https://sapl.alfenas.mg.leg.br/sessao/171"
+}
+]
 },
 "votos": {
 "votou": 2,
@@ -8376,17 +8384,17 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 80,
+"presente": 81,
 "primeira": "2025-03-31",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 80,
-"mapa": "---------11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 81,
+"mapa": "---------111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 833,
+"votou": 838,
 "nao_votou": 0
 },
 "materias": {
@@ -8685,6 +8693,7 @@
 4378
 ],
 "EME": [
+6868,
 6377,
 6376,
 6375,
@@ -8716,13 +8725,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 87,
+"presente": 88,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111101101111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111011011111111111111111111111111111111111111111111",
 "sem_presenca": [
 {
 "data": "2025-12-15",
@@ -8737,7 +8746,7 @@
 ]
 },
 "votos": {
-"votou": 875,
+"votou": 880,
 "nao_votou": 0
 },
 "materias": {
@@ -8957,17 +8966,17 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 89,
+"presente": 90,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
 "sem_presenca": []
 },
 "votos": {
-"votou": 907,
+"votou": 912,
 "nao_votou": 0
 },
 "materias": {
@@ -9240,13 +9249,13 @@
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
-"presente": 88,
+"presente": 89,
 "primeira": "2025-01-20",
-"ultima": "2026-12-14",
+"ultima": "2026-12-23",
 "periodo_confiavel": true,
 "motivos": [],
-"sessoes_no_periodo": 89,
-"mapa": "11111111111111111111111111111111111111111111111111111111111111111111111111111111110111111",
+"sessoes_no_periodo": 90,
+"mapa": "111111111111111111111111111111111111111111111111111111111111111111111111111111111101111111",
 "sem_presenca": [
 {
 "data": "2026-11-03",
@@ -9256,7 +9265,7 @@
 ]
 },
 "votos": {
-"votou": 904,
+"votou": 909,
 "nao_votou": 1
 },
 "materias": {
@@ -9755,6 +9764,29 @@
 }
 ],
 "materias": [
+{
+"id": 6868,
+"tipo": "EME",
+"numero": 73,
+"ano": 2026,
+"data": "2026-12-23",
+"ementa": "EMENDA ADITIVA \n\nAo Projeto de Lei encaminhado por meio da Mensagem nº 059, de 22 de dezembro de 2026.\n\nAcrescenta o art. 2º ao Projeto de Lei, renumerando-se os demais dispositivos, com a seguinte redação:\n\nArt. 2º A ampliação do limite de abertura de créditos adicionais suplementares de 30% (trinta por cento) para 35% (trinta e cinco por cento), de que trata esta Lei, destina-se exclusivamente ao atendimento das seguintes finalidades:",
+"autores": [
+"Ednilson",
+"Márcio Dunga"
+]
+},
+{
+"id": 6867,
+"tipo": "EME",
+"numero": 72,
+"ano": 2026,
+"data": "2026-12-23",
+"ementa": "Parágrafo único do Art 113 do Regimento Interno",
+"autores": [
+"Ednilson"
+]
+},
 {
 "id": 6789,
 "tipo": "RESP",
