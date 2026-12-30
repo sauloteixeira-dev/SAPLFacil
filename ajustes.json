@@ -1,6 +1,11 @@
 {
   "_leia": "Fatos que o sistema da Câmara não registra direito. Cada ajuste precisa de fonte pública registrada aqui. Só 'selo', 'nota' e 'nota_votos' aparecem no site; a fonte fica registrada neste arquivo.",
   "parlamentares": {
+    "17": {
+      "selo": "Presidente eleito 2027/2028",
+      "fonte": "https://jornalregiaosul.com.br/noticia/22046/monitoramento-de-cameras-e-ampliado-pela-arteris-na-fernao-dias.html",
+      "fonte_nome": "notícia da eleição da mesa"
+    },
     "15": {
       "selo": "Presidente da Câmara",
       "fonte": "https://sapl.alfenas.mg.leg.br/mesa-diretora/",

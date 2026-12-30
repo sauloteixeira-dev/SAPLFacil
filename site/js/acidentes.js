@@ -16,7 +16,8 @@
     if(Array.isArray(A.criticos)) return filtro === "todos" && ano === "todos" ? A.criticos : [];
     return A.criticos[`${ano}|${filtro}`] || [];
   }
-  function textoPeriodo(){ return ano === "todos" ? `de ${A.anos[0]} até hoje` : `em ${ano}`; }
+  function ultimoMes(){ const a = A.anos[A.anos.length-1]; return new Date(a, A.totais[a].ultimo_mes-1).toLocaleDateString("pt-BR",{month:"long",year:"numeric"}); }
+  function textoPeriodo(){ return ano === "todos" ? `de ${A.anos[0]} até ${ultimoMes()}` : `em ${ano}`; }
 
   function listar(){
     const lista = criticosAtuais();
@@ -107,7 +108,7 @@
     $("acid-filtros").querySelectorAll("[data-f]").forEach(b => b.setAttribute("aria-pressed", b.dataset.f === filtro));
     const anos = ano === "todos" ? A.anos.map(String) : [ano];
     const soma = k => anos.reduce((s,a) => s + (A.totais[a] ? A.totais[a][k] : 0), 0);
-    const periodo = ano === "todos" ? `de ${A.anos[0]} até hoje` : `em ${ano}`;
+    const periodo = ano === "todos" ? `de ${A.anos[0]} até ${ultimoMes()}` : `em ${ano}`;
     $("acid-numeros").innerHTML = [
       [soma("acidentes"), "acidentes com vítima", ""],
       [soma("vitimas"), "pessoas feridas ou mortas", ""],
