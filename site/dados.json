@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-30T14:19:56-0300",
+"gerado_em": "2026-12-30T22:55:19-0300",
 "coleta": {
-"coletado_em": "2026-12-30T14:16:48-0300"
+"coletado_em": "2026-12-30T22:55:18-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -8956,13 +8956,13 @@
 "telefone_gabinete": "(35) 3292-9106",
 "email": "rodolfoinacio@alfenas.mg.leg.br",
 "link": "https://sapl.alfenas.mg.leg.br/parlamentar/17",
-"selo": "",
+"selo": "Presidente eleito 2027/2028",
 "nota": "",
 "nota_votos": "",
 "ocultar_votos": false,
 "votos_presidente": false,
-"fonte": "",
-"fonte_nome": "",
+"fonte": "https://jornalregiaosul.com.br/noticia/22046/monitoramento-de-cameras-e-ampliado-pela-arteris-na-fernao-dias.html",
+"fonte_nome": "notícia da eleição da mesa",
 "inicio_ajustado": "",
 "cargos_mesa": [],
 "presenca": {
