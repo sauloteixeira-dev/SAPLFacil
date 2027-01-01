@@ -6067,9 +6067,9 @@
 },
 "ruas_consultadas": 317
 },
-"gerado_em": "2026-12-30T22:55:19-0300",
+"gerado_em": "2027-01-01T14:44:32-0300",
 "coleta": {
-"coletado_em": "2026-12-30T22:55:18-0300"
+"coletado_em": "2027-01-01T14:42:30-0300"
 },
 "fonte": "https://sapl.alfenas.mg.leg.br",
 "legislatura": {
@@ -6208,7 +6208,8 @@
 "justificativas_registradas": 0,
 "mesa": {
 "2025": [],
-"2026": []
+"2026": [],
+"2027": []
 },
 "votacoes": {
 "total": 912,
